@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T17:18:33.612767+00:00",
+  "updated_at": "2026-11-28T16:00:31.405411+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10545,6 +10545,15 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-11-27T16:55:33.993627+00:00"
+    },
+    "ateneum": {
+      "name": "Ateneum, 2, Stefana Jaracza, Powiśle-Skarpa, Powiśle, Śródmieście, Warszawa, województwo mazowieckie, 00-378, Polska",
+      "district": "Śródmieście",
+      "address": "Ateneum, 2, Stefana Jaracza, Powiśle-Skarpa, Powiśle, Śródmieście, Warszawa, województwo mazowieckie, 00-378, Polska",
+      "normalized": "ateneum",
+      "lat": 52.2371963,
+      "lng": 21.032906,
+      "updated_at": "2026-11-28T15:32:22.072162+00:00"
     }
   }
 }

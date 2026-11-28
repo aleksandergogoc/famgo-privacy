@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T17:18:34.997194+00:00",
+  "updated_at": "2026-11-28T16:00:33.290680+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5719,6 +5719,15 @@
       "lat": 50.0745649,
       "lng": 19.9359045,
       "updated_at": "2026-11-27T16:44:14.786595+00:00"
+    },
+    "krakowski szkolny ośrodek sportowy": {
+      "name": "6, Aleja Powstania Warszawskiego, Grzegórzki, Kraków, województwo małopolskie, 31-549, Polska",
+      "district": "Grzegórzki",
+      "address": "6, Aleja Powstania Warszawskiego, Grzegórzki, Kraków, województwo małopolskie, 31-549, Polska",
+      "normalized": "krakowski szkolny ośrodek sportowy",
+      "lat": 50.0607536,
+      "lng": 19.9616009,
+      "updated_at": "2026-11-28T15:11:48.870254+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:13:07.417694+00:00",
+  "updated_at": "2026-11-29T15:35:28.442051+00:00",
   "events": {
     "nutkosfera-cezik-dzieciom-2027-09-21": {
       "source_url": "https://karnet.krakowculture.pl/63596-krakow-nutkosfera-cezik-dzieciom",
@@ -824,45 +824,49 @@
       "updated_at": "2026-09-26T11:14:15.082663+00:00"
     },
     "kidsy-targi-dzieci-ce-jakich-jeszcze-nie-by-o-2026-12-05T10:00:00+01:00": {
-      "title": "KIDSY- Targi dziecięce, jakich jeszcze nie było!",
+      "title": "KIDSY – targi dziecięce, jakich jeszcze nie było",
       "date": "2026-12-05T10:00:00+01:00",
       "end_date": "2026-12-05T10:00:00+01:00",
       "startTimeKnown": true,
-      "description": "KIDSY - Targi dziecięce, jakich jeszcze nie było! Dla dzieci i rodziców. Kiedy: 5-6 grudnia Gdzie: EXPO Kraków, Galicyjska 9 Zgłoś markę Otwórz formularz DO 15.09 -10% OD CEN WYJŚCIOWYCH. Szczegóły wkrótce! Więcej informacji",
-      "image": "https://gojammin.com/_next/image?url=https%3A%2F%2Fmedia-jammin-prod.s3.eu-central-1.amazonaws.com%2Fprocessed_events%2Fe341ed3f-074e-4e56-b74a-a712156d6db0.jpg&w=3840&q=60",
-      "url": "https://gojammin.com/pl-PL/events/e341ed3f-074e-4e56-b74a-a712156d6db0",
-      "source": "gojammin.com",
-      "district": "Czyżyny",
+      "description": "Targi dziecięce dla dzieci i rodziców, które odbędą się 5-6 grudnia w EXPO Kraków, przy ul. Galicyjskiej 9.\n\nNa targach znajdziesz 8 stref tematycznych, a także znane firmy polskiej branży dziecięcej i premierowe marki. Program obejmuje zajęcia dla dzieci oraz warsztaty dla rodziców.\n\nWydarzenie skierowane jest do kobiet w ciąży i po porodzie, rodzin z dziećmi w wieku od 0 do 8 lat oraz wszystkich zainteresowanych tematyką parentingową.\n\nSzczegóły:\n• Termin: 5-6 grudnia\n• Miejsce: EXPO Kraków, Galicyjska 9\n• Do 10 października obowiązuje -10% od cen wyjściowych\n\nMarkę można zgłosić przez formularz: https://tally.so/r/QKkz2p\n\nWięcej informacji: http://targikidsy.pl/",
+      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/f74e499b-52b8-4845-88c5-01b440d8ce89/1dc95ac1-5b37-4605-bc22-26f22af84869.jpg",
       "location": {
-        "name": "Galicyjska 9, 31-586 Kraków, Poland",
+        "name": "EXPO Kraków",
         "district": "Czyżyny"
       },
-      "scrapped_url": "https://gojammin.com/pl-PL/events/e341ed3f-074e-4e56-b74a-a712156d6db0",
-      "scrapped_timestamp": "2026-11-28T15:28:34.939025+00:00",
-      "category": "Family Fun",
+      "url": "https://simplygo.pl/wydarzenia/krakow/dla-dzieci/wydarzenie/kidsy-targi-dzieciece-jakich-jeszcze-nie-bylo-f74e499b-52b8-4845-88c5-01b440d8ce89",
+      "source": "simplygo.pl",
+      "age_hint": "0-8",
       "age_range": {
-        "min": 3,
-        "max": 12
+        "min": 0,
+        "max": 8
       },
+      "scrapped_url": "https://simplygo.pl/wydarzenia/krakow/dla-dzieci/wydarzenie/kidsy-targi-dzieciece-jakich-jeszcze-nie-bylo-f74e499b-52b8-4845-88c5-01b440d8ce89",
+      "scrapped_timestamp": "2026-11-29T15:35:19.782772+00:00",
+      "category": "Family Fun",
+      "additional_categories": [
+        "Workshops"
+      ],
       "location_type": "indoor",
       "translations": {
         "pl": {
-          "title": "KIDSY- Targi dziecięce, jakich jeszcze nie było!",
-          "description": "KIDSY - Targi dziecięce, jakich jeszcze nie było! Dla dzieci i rodziców. Kiedy: 5-6 grudnia Gdzie: EXPO Kraków, Galicyjska 9 Zgłoś markę Otwórz formularz DO 15.09 -10% OD CEN WYJŚCIOWYCH. Szczegóły wkrótce! Więcej informacji"
+          "title": "KIDSY – targi dziecięce, jakich jeszcze nie było",
+          "description": "Targi dziecięce dla dzieci i rodziców, które odbędą się 5-6 grudnia w EXPO Kraków, przy ul. Galicyjskiej 9.\n\nNa targach znajdziesz 8 stref tematycznych, a także znane firmy polskiej branży dziecięcej i premierowe marki. Program obejmuje zajęcia dla dzieci oraz warsztaty dla rodziców.\n\nWydarzenie skierowane jest do kobiet w ciąży i po porodzie, rodzin z dziećmi w wieku od 0 do 8 lat oraz wszystkich zainteresowanych tematyką parentingową.\n\nSzczegóły:\n• Termin: 5-6 grudnia\n• Miejsce: EXPO Kraków, Galicyjska 9\n• Do 10 października obowiązuje -10% od cen wyjściowych\n\nMarkę można zgłosić przez formularz: https://tally.so/r/QKkz2p\n\nWięcej informacji: http://targikidsy.pl/"
         },
         "en": {
-          "title": "KIDSY - A children's fair like no other!",
-          "description": "KIDSY - A children's fair like no other! For children and parents. When: December 5-6 Where: EXPO Kraków, Galicyjska 9 Register your brand Open the form UNTIL 15.09 -10% OFF STARTING PRICES. Details coming soon! More information"
+          "title": "KIDSY – a children's fair unlike any other",
+          "description": "A children's fair for kids and parents, taking place on December 5–6 at EXPO Kraków, at 9 Galicyjska Street.\n\nAt the fair, you'll find 8 themed zones, as well as well-known companies from Poland's children's industry and exciting new brands. The program includes activities for children and workshops for parents.\n\nThe event is aimed at women who are pregnant or have recently given birth, families with children aged 0 to 8, and anyone interested in parenting.\n\nDetails:\n• Date: December 5–6\n• Venue: EXPO Kraków, 9 Galicyjska Street\n• Until October 10, enjoy 10% off the standard prices\n\nBrands can apply using the form: https://tally.so/r/QKkz2p\n\nMore information: http://targikidsy.pl/"
         },
         "uk": {
-          "title": "KIDSY — дитячий ярмарок, якого ще не було!",
-          "description": "KIDSY — дитячий ярмарок, якого ще не було! Для дітей і батьків. Коли: 5-6 грудня Де: EXPO Kraków, Galicyjska 9 Зареєструйте бренд Відкрити форму ДО 15.09 -10% ВІД ПОЧАТКОВИХ ЦІН. Деталі незабаром! Більше інформації"
+          "title": "KIDSY – дитячий ярмарок, якого ще не було",
+          "description": "Дитячий ярмарок для дітей і батьків, який відбудеться 5-6 грудня в EXPO Kraków, за адресою вул. Galicyjska 9.\n\nНа ярмарку ви знайдете 8 тематичних зон, а також відомі компанії польської індустрії дитячих товарів і бренди, що дебютують. Програма включає заняття для дітей та майстер-класи для батьків.\n\nЗахід призначений для вагітних жінок і жінок після пологів, сімей із дітьми віком від 0 до 8 років, а також усіх, хто цікавиться темою батьківства.\n\nДеталі:\n• Дата: 5-6 грудня\n• Місце: EXPO Kraków, Galicyjska 9\n• До 10 жовтня діє знижка -10% від початкових цін\n\nЗаявку на участь бренду можна подати через форму: https://tally.so/r/QKkz2p\n\nБільше інформації: http://targikidsy.pl/"
         }
       },
       "admission": {
         "is_free": true
       },
-      "updated_at": "2026-11-28T15:30:25.943136+00:00"
+      "district": "Czyżyny",
+      "updated_at": "2026-11-29T15:35:28.328169+00:00"
     },
     "y-sobie-pies-2026-12-21T15:00:00+01:00": {
       "title": "„Żył sobie Pies”",
@@ -3042,49 +3046,50 @@
       "updated_at": "2026-11-02T15:14:49.929273+00:00"
     },
     "fabryka-niegu-spektakle-miko-ajowe-2026-12-03T09:00:00+01:00": {
-      "title": "„Fabryka śniegu” – spektakle mikołajowe",
+      "title": "Fabryka śniegu – spektakle mikołajowe",
       "date": "2026-12-03T09:00:00+01:00",
       "end_date": "2026-12-03T09:00:00+01:00",
       "startTimeKnown": true,
-      "description": "Kup bilet\n\n•\n\n„Fabryka śniegu” – spektakle mikołajowe\n\n**Teatr Trip**\n\nHen, daleko nad głowami, gdzie mróz szczypie za uszami, w podniebnym świecie nad chmurami, codziennie wrze praca. Pracowite Obłoczka i Sopelka odbierają z Ziemi zamówienia na śnieg. Niestety na wielką maszynę do produkcji śniegu czai się zagrożenie w postaci pewnego tajemniczego Francuza… Przez jego działania maszyna nagle przestaje działać. Nikt nie potrafi sobie poradzić z jej naprawą, nawet inżynier Złota Łapka. Czy dzielni pracownicy Fabryki poradzą sobie z tą sytuacją? Na pewno przyda się im pomoc dzieci zasiadających na widowni.\n\nSpektakl zakończony spotkaniem ze Świętym Mikołajem, który rozda zakupione przez opiekunów prezenty.\n\n**sugerowany wiek: dla dzieci w wieku przedszkolnym i wczesnoszkolnym**\n\n**czas trwania: 55 minut + rozdawanie prezentów**\n\n                        Czwartek, 03.12.2026, Scena NCK\n                                                        godz.  **09:00**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n                                godz.  **11:45**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n\n                        Piątek, 04.12.2026, Scena NCK\n                                                        godz.  **09:00**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n                                godz.  **11:45**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n                                godz.  **17:00**\n                                 - Sprzedaż online oraz za pośrednictwem Biura Organizacji NCK.\n\n                        Niedziela, 06.12.2026, Scena NCK\n                                                        godz.  **17:00**\n                                 - Sprzedaż online oraz za pośrednictwem Biura Organizacji NCK.\n\n                                        Bilet indywidualny - 55 zł\nBilet grupowy - 45 zł\n\nInformacje i rezerwacja:\n\nBiuro Organizacji Widowni\n\ntelefon: 12 644 02 66 wew. 55\n\ne-mail: REZERWACJA@NCK.KRAKOW.PL\n\nOsoby z niepełnosprawnością ruchową prosimy o wcześniejszy kontakt z Biurem Organizacji Widowni w celu wyznaczenia miejsc.\n\nPierwszy i drugi rząd widowni Sceny NCK jest wyposażony w pętlę indukcyjną dla osób słabosłyszących.",
-      "image": "https://nck.krakow.pl/wp-content/uploads/2020/10/fabryka-śniegu-850.jpg",
+      "description": "Teatr Trip zaprasza dzieci w wieku przedszkolnym i wczesnoszkolnym na spektakl „Fabryka śniegu” na Scenie NCK. Obłoczka i Sopelka odbierają zamówienia na śnieg, ale tajemniczy Francuz zagraża maszynie do jego produkcji. W naprawie mogą pomóc dzieci na widowni. Po spektaklu odbędzie się spotkanie ze Świętym Mikołajem, który rozda prezenty zakupione przez opiekunów. Czas trwania: 55 minut oraz rozdawanie prezentów.\n\nScena NCK:\n• 3 grudnia 2026, godz. 09:00 i 11:45 – rezerwacja wyłącznie za pośrednictwem Biura Organizacji NCK\n• 4 grudnia 2026, godz. 09:00 i 11:45 – rezerwacja wyłącznie za pośrednictwem Biura Organizacji NCK\n• 4 grudnia 2026, godz. 17:00 – sprzedaż online oraz za pośrednictwem Biura Organizacji NCK\n• 6 grudnia 2026, godz. 17:00 – sprzedaż online oraz za pośrednictwem Biura Organizacji NCK\n\nBilet indywidualny kosztuje 55 zł, a grupowy 45 zł. Informacje i rezerwacje prowadzi Biuro Organizacji Widowni NCK: telefon 12 644 02 66 wew. 55, e-mail REZERWACJA@NCK.KRAKOW.PL.\n\nOsoby z niepełnosprawnością ruchową proszone są o wcześniejszy kontakt z Biurem Organizacji Widowni w celu wyznaczenia miejsc. Pierwszy i drugi rząd widowni Sceny NCK jest wyposażony w pętlę indukcyjną dla osób słabosłyszących.",
+      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/47fca23c-2c90-4f64-b8b0-4b8f0d55a7de/794066f9-710a-4f98-af6c-4c4a8343c9e9.jpg",
       "location": {
-        "name": "Nowohuckie Centrum Kultury",
-        "district": "Nowa Huta"
+        "name": "Scena NCK, Nowohuckie Centrum Kultury, al. Jana Pawła II 232, 31-913 Kraków",
+        "district": "Grzegórzki"
       },
-      "url": "https://nck.krakow.pl/fabryka-sniegu-spektakle-mikolajowe-2026/",
-      "source": "nck.krakow.pl",
-      "scrapped_url": "https://nck.krakow.pl/fabryka-sniegu-spektakle-mikolajowe-2026/",
-      "scrapped_timestamp": "2026-11-28T15:20:56.614317+00:00",
-      "category": "Theater",
-      "additional_categories": [
-        "Family Fun",
-        "Seasonal Festival"
-      ],
+      "url": "https://simplygo.pl/wydarzenia/krakow/dla-dzieci/wydarzenie/fabryka-sniegu-spektakle-mikolajowe-47fca23c-2c90-4f64-b8b0-4b8f0d55a7de",
+      "source": "simplygo.pl",
+      "age_hint": "3-10",
       "age_range": {
         "min": 3,
         "max": 10
       },
+      "scrapped_url": "https://simplygo.pl/wydarzenia/krakow/dla-dzieci/wydarzenie/fabryka-sniegu-spektakle-mikolajowe-47fca23c-2c90-4f64-b8b0-4b8f0d55a7de",
+      "scrapped_timestamp": "2026-11-29T15:35:07.537659+00:00",
+      "category": "Theater",
+      "additional_categories": [
+        "Family Fun"
+      ],
       "location_type": "indoor",
       "translations": {
         "pl": {
-          "title": "„Fabryka śniegu” – spektakle mikołajowe",
-          "description": "Kup bilet\n\n•\n\n„Fabryka śniegu” – spektakle mikołajowe\n\n**Teatr Trip**\n\nHen, daleko nad głowami, gdzie mróz szczypie za uszami, w podniebnym świecie nad chmurami, codziennie wrze praca. Pracowite Obłoczka i Sopelka odbierają z Ziemi zamówienia na śnieg. Niestety na wielką maszynę do produkcji śniegu czai się zagrożenie w postaci pewnego tajemniczego Francuza… Przez jego działania maszyna nagle przestaje działać. Nikt nie potrafi sobie poradzić z jej naprawą, nawet inżynier Złota Łapka. Czy dzielni pracownicy Fabryki poradzą sobie z tą sytuacją? Na pewno przyda się im pomoc dzieci zasiadających na widowni.\n\nSpektakl zakończony spotkaniem ze Świętym Mikołajem, który rozda zakupione przez opiekunów prezenty.\n\n**sugerowany wiek: dla dzieci w wieku przedszkolnym i wczesnoszkolnym**\n\n**czas trwania: 55 minut + rozdawanie prezentów**\n\n                        Czwartek, 03.12.2026, Scena NCK\n                                                        godz.  **09:00**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n                                godz.  **11:45**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n\n                        Piątek, 04.12.2026, Scena NCK\n                                                        godz.  **09:00**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n                                godz.  **11:45**\n                                 - Rezerwacja tylko za pośrednictwem Biura Organizacji NCK.\n                                godz.  **17:00**\n                                 - Sprzedaż online oraz za pośrednictwem Biura Organizacji NCK.\n\n                        Niedziela, 06.12.2026, Scena NCK\n                                                        godz.  **17:00**\n                                 - Sprzedaż online oraz za pośrednictwem Biura Organizacji NCK.\n\n                                        Bilet indywidualny - 55 zł\nBilet grupowy - 45 zł\n\nInformacje i rezerwacja:\n\nBiuro Organizacji Widowni\n\ntelefon: 12 644 02 66 wew. 55\n\ne-mail: REZERWACJA@NCK.KRAKOW.PL\n\nOsoby z niepełnosprawnością ruchową prosimy o wcześniejszy kontakt z Biurem Organizacji Widowni w celu wyznaczenia miejsc.\n\nPierwszy i drugi rząd widowni Sceny NCK jest wyposażony w pętlę indukcyjną dla osób słabosłyszących."
+          "title": "Fabryka śniegu – spektakle mikołajowe",
+          "description": "Teatr Trip zaprasza dzieci w wieku przedszkolnym i wczesnoszkolnym na spektakl „Fabryka śniegu” na Scenie NCK. Obłoczka i Sopelka odbierają zamówienia na śnieg, ale tajemniczy Francuz zagraża maszynie do jego produkcji. W naprawie mogą pomóc dzieci na widowni. Po spektaklu odbędzie się spotkanie ze Świętym Mikołajem, który rozda prezenty zakupione przez opiekunów. Czas trwania: 55 minut oraz rozdawanie prezentów.\n\nScena NCK:\n• 3 grudnia 2026, godz. 09:00 i 11:45 – rezerwacja wyłącznie za pośrednictwem Biura Organizacji NCK\n• 4 grudnia 2026, godz. 09:00 i 11:45 – rezerwacja wyłącznie za pośrednictwem Biura Organizacji NCK\n• 4 grudnia 2026, godz. 17:00 – sprzedaż online oraz za pośrednictwem Biura Organizacji NCK\n• 6 grudnia 2026, godz. 17:00 – sprzedaż online oraz za pośrednictwem Biura Organizacji NCK\n\nBilet indywidualny kosztuje 55 zł, a grupowy 45 zł. Informacje i rezerwacje prowadzi Biuro Organizacji Widowni NCK: telefon 12 644 02 66 wew. 55, e-mail REZERWACJA@NCK.KRAKOW.PL.\n\nOsoby z niepełnosprawnością ruchową proszone są o wcześniejszy kontakt z Biurem Organizacji Widowni w celu wyznaczenia miejsc. Pierwszy i drugi rząd widowni Sceny NCK jest wyposażony w pętlę indukcyjną dla osób słabosłyszących."
         },
         "en": {
-          "title": "“The Snow Factory” – St. Nicholas performances",
-          "description": "Buy a ticket\n\n•\n\n“The Snow Factory” – St. Nicholas performances\n\n**Teatr Trip**\n\nFar away above our heads, where the frost nips at your ears, in the sky above the clouds, work is in full swing every day. The hardworking Little Cloud and Icicle take orders for snow from Earth. Unfortunately, a certain mysterious Frenchman is lurking around the great snow-making machine… Because of his actions, the machine suddenly stops working. No one can manage to repair it, not even Engineer Golden Paw. Will the brave factory workers cope with the situation? They could certainly use some help from the children in the audience.\n\nThe performance ends with a meeting with Santa Claus, who will hand out the presents purchased by the children’s guardians.\n\n**suggested age: for preschool and early school-age children**\n\n**duration"
+          "title": "Snow Factory – Santa Claus performances",
+          "description": "The Trip Theatre invites preschool and early primary school children to the performance “Snow Factory” at the NCK Stage. Obłoczka and Sopelka take orders for snow, but a mysterious Frenchman threatens the machine that produces it. The children in the audience can help repair it. After the performance, there will be a meeting with Santa Claus, who will hand out gifts purchased by the adults accompanying the children. Duration: 55 minutes plus gift distribution.\n\nNCK Stage:\n• December 3, 2026, 9:00 a.m. and 11:45 a.m. – reservations exclusively through the NCK Organization Office\n• December 4, 2026, 9:00 a.m. and 11:45 a.m. – reservations exclusively through the NCK Organization Office\n• December 4, 2026, 5:00 p.m. – online sales and sales through the NCK Organization Office\n• December 6, 2026, 5:00 p.m. – online sales and sales through the NCK Organization Office"
         },
         "uk": {
-          "title": "«Фабрика снігу» – вистави до Святого Миколая",
-          "description": "Купити квиток\n\n•\n\n«Фабрика снігу» – вистави до Святого Миколая\n\n**Театр Trip**\n\nТам, далеко над головами, де мороз щипає за вуха, у небесному світі над хмарами щодня кипить робота. Працьовиті Хмаринка й Бурулька приймають із Землі замовлення на сніг. На жаль, велику машину для виробництва снігу підстерігає небезпека у вигляді одного таємничого француза… Через його дії машина раптом перестає працювати. Ніхто не може впоратися з її ремонтом, навіть інженер Золота Лапка. Чи дадуть раду цій ситуації відважні працівники Фабрики? Їм неодмінно стане в пригоді допомога дітей у глядацькій залі.\n\nВистава завершується зустріччю зі Святим Миколаєм, який роздасть подарунки, придбані дорослими.\n\n**рекомендований вік: для дітей дошкільного та молодшого шкільного віку**\n\n**триваліст"
+          "title": "Фабрика снігу – вистави до Дня святого Миколая",
+          "description": "Театр Trip запрошує дітей дошкільного та молодшого шкільного віку на виставу «Фабрика снігу» на сцені NCK. Хмаринка і Бурулька приймають замовлення на сніг, але таємничий француз загрожує машині для його виробництва. У ремонті можуть допомогти діти в залі. Після вистави відбудеться зустріч зі Святим Миколаєм, який роздасть подарунки, придбані опікунами. Тривалість: 55 хвилин і роздавання подарунків.\n\nСцена NCK:\n• 3 грудня 2026 року, о 09:00 та 11:45 – бронювання виключно через Бюро організації NCK\n• 4 грудня 2026 року, о 09:00 та 11:45 – бронювання виключно через Бюро організації NCK\n• 4 грудня 2026 року, о 17:00 – онлайн-продаж і продаж через Бюро організації NCK\n• 6 грудня 2026 року, о 17:00 – онлайн-продаж і продаж через Бюро орг"
         }
       },
       "admission": {
-        "is_free": false
+        "is_free": false,
+        "ticket_url": "https://biletyna.pl/spektakl/Fabryka-sniegu-spektakl-mikolajowy"
       },
-      "district": "Nowa Huta",
-      "updated_at": "2026-11-28T15:30:25.942848+00:00"
+      "district": "Grzegórzki",
+      "updated_at": "2026-11-29T15:35:28.328147+00:00"
     },
     "adonis-ma-go-cia-2026-11-30T09:00:00+01:00": {
       "title": "Adonis ma gościa",
@@ -11384,46 +11389,47 @@
       "updated_at": "2026-11-20T15:32:12.755566+00:00"
     },
     "opowie-ci-z-laponii-spektakl-i-zabawa-miko-ajkowa-dla-dzieci-2026-12-01T17:00:00+01:00": {
-      "description": "Świąteczna przygoda, teatralna opowieść i mikołajkowa zabawa czekają na najmłodszych **1 grudnia** w Klubie Dukat. Dzieci wyruszą na poszukiwanie Świętego Mikołaja i odkryją, co tak naprawdę tworzy magię świąt.\n\nFot. materiały prasowe\n\nW mikołajowym miasteczku panuje wielkie poruszenie – zniknęło świąteczne ciepło, a wraz z nim sam Święty Mikołaj! Rozpoczynają się poszukiwania, w które zaangażowani zostaną najmłodsi uczestnicy wydarzenia. Wspólnie będą odkrywać tajemnicę zniknięcia i przekonywać się, że prawdziwa magia świąt nie kryje się wyłącznie w prezentach.\n\nSpektakl przypomni, jak ważne są obecność bliskich, wzajemna życzliwość i wspólnie spędzony czas. Na dzieci czeka pełna świątecznej atmosfery opowieść oraz mikołajkowa zabawa.\n\nWydarzenie odbędzie się 1 grudnia, w godz. 17.00–18.30, w Klubie Dukat Ośrodka Kultury Kraków-Nowa Huta przy ul. Stycznej 1.\n\nObowiązują zapisy telefoniczne pod numerem **504 418 929**.\n\nProwadzenie: ART-FUN-TEATR",
-      "image": "https://plikimpi.krakow.pl/zalacznik/646528/4.webp",
-      "url": "https://krakow.pl/krakow_dla_dzieci/347224,2431,komunikat,_opowiesci_z_laponii____spektakl_i_zabawa_mikolajkowa_dla_dzieci.html",
-      "source": "krakow.pl",
-      "location": {
-        "name": "Klub Dukat Ośrodka Kultury Kraków-Nowa Huta, ul. Styczna 1, Kraków",
-        "address": "Klub Dukat Ośrodka Kultury Kraków-Nowa Huta, ul. Styczna 1, Kraków"
-      },
-      "title": "„Opowieści z Laponii” – spektakl i zabawa mikołajkowa dla dzieci",
+      "title": "„Opowieści z Laponii” - spektakl i zabawa mikołajkowa dla dzieci",
       "date": "2026-12-01T17:00:00+01:00",
       "end_date": "2026-12-01T17:00:00+01:00",
       "startTimeKnown": true,
-      "source_url": "https://krakow.pl/krakow_dla_dzieci/347224,2431,komunikat,_opowiesci_z_laponii____spektakl_i_zabawa_mikolajkowa_dla_dzieci.html",
-      "scrapped_url": "https://krakow.pl/krakow_dla_dzieci/347224,2431,komunikat,_opowiesci_z_laponii____spektakl_i_zabawa_mikolajkowa_dla_dzieci.html",
-      "scrapped_timestamp": "2026-11-28T15:19:51.113345+00:00",
+      "description": "W mikołajowym miasteczku panuje poruszenie - zniknęło świąteczne ciepło, a wraz z nim zniknął sam Święty Mikołaj! Podczas poszukiwań dzieci uczą się, że nastrój świąteczny tworzą nie tylko prezenty, ale również obecność bliskich oraz wzajemna życzliwość.\n\nProwadzenie/partnerzy: ART-FUN-TEATR\n\n**Masz pytania? Skontaktuj się z Klubem Dukat!**",
+      "image": "https://krakownh.pl/media/event/mikoaj_9db2b484b51dfde17d18dcd374862107_detail.png?v=1",
+      "location": {
+        "name": "Klub Dukat, os. Grębałów ul. Styczna 1",
+        "district": "Wzgórza Krzesławickie"
+      },
+      "url": "https://krakownh.pl/wydarzenia/opowiesci-z-laponii-spektakl-i-zabawa-mikolajkowa-dla-dzieci",
+      "source": "krakownh.pl",
+      "age_hint": null,
+      "age_range": null,
+      "scrapped_url": "https://krakownh.pl/wydarzenia/opowiesci-z-laponii-spektakl-i-zabawa-mikolajkowa-dla-dzieci",
+      "scrapped_timestamp": "2026-11-29T15:34:37.794530+00:00",
       "category": "Theater",
       "additional_categories": [
         "Family Fun",
         "Seasonal Festival"
       ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
       "location_type": "indoor",
       "translations": {
         "pl": {
-          "title": "„Opowieści z Laponii” – spektakl i zabawa mikołajkowa dla dzieci",
-          "description": "Świąteczna przygoda, teatralna opowieść i mikołajkowa zabawa czekają na najmłodszych **1 grudnia** w Klubie Dukat. Dzieci wyruszą na poszukiwanie Świętego Mikołaja i odkryją, co tak naprawdę tworzy magię świąt.\n\nFot. materiały prasowe\n\nW mikołajowym miasteczku panuje wielkie poruszenie – zniknęło świąteczne ciepło, a wraz z nim sam Święty Mikołaj! Rozpoczynają się poszukiwania, w które zaangażowani zostaną najmłodsi uczestnicy wydarzenia. Wspólnie będą odkrywać tajemnicę zniknięcia i przekonywać się, że prawdziwa magia świąt nie kryje się wyłącznie w prezentach.\n\nSpektakl przypomni, jak ważne są obecność bliskich, wzajemna życzliwość i wspólnie spędzony czas. Na dzieci czeka pełna świątecznej atmosfery opowieść oraz mikołajkowa zabawa.\n\nWydarzenie odbędzie się 1 grudnia, w godz. 17.00–18.30, w Klubie Dukat Ośrodka Kultury Kraków-Nowa Huta przy ul. Stycznej 1.\n\nObowiązują zapisy telefoniczne pod numerem **504 418 929**.\n\nProwadzenie: ART-FUN-TEATR"
+          "title": "„Opowieści z Laponii” - spektakl i zabawa mikołajkowa dla dzieci",
+          "description": "W mikołajowym miasteczku panuje poruszenie - zniknęło świąteczne ciepło, a wraz z nim zniknął sam Święty Mikołaj! Podczas poszukiwań dzieci uczą się, że nastrój świąteczny tworzą nie tylko prezenty, ale również obecność bliskich oraz wzajemna życzliwość.\n\nProwadzenie/partnerzy: ART-FUN-TEATR\n\n**Masz pytania? Skontaktuj się z Klubem Dukat!**"
         },
         "en": {
-          "title": "“Tales from Lapland” – a performance and St. Nicholas Day party for children",
-          "description": "A festive adventure, a theatrical story, and a St. Nicholas Day party await the youngest visitors on **December 1** at Dukat Club. The children will set off in search of Santa Claus and discover what truly creates the magic of the holidays.\n\nPhoto: press materials\n\nThere is great commotion in Santa’s town – the warmth of the holidays has disappeared, and with it Santa Claus himself! The search begins, and the youngest event participants will join in. Together, they will uncover the mystery of his disappearance and discover that the true magic of the holidays lies in more than just presents.\n\nThe performance will remind us how important it is to be there for loved ones, show kindness to one another, and spend time together. The children can look forward to a story filled with festive spirit and a St. Nicholas Day party.\n\nThe event will take place on December 1, from 17:00 to 18:3"
+          "title": "“Tales from Lapland” - a performance and St. Nicholas Day party for children",
+          "description": "Santa’s town is in an uproar — the Christmas spirit has disappeared, and with it, Santa Claus himself! As they search for him, the children learn that the holiday spirit is created not only by presents, but also by the presence of loved ones and mutual kindness.\n\nHosted by/partners: ART-FUN-TEATR\n\n**Have questions? Contact Klub Dukat!**"
         },
         "uk": {
-          "title": "«Казки з Лапландії» – вистава та миколайська розвага для дітей",
-          "description": "На наймолодших **1 грудня** у клубі Dukat чекають різдвяна пригода, театральна історія та миколайська розвага. Діти вирушать на пошуки Святого Миколая і дізнаються, що насправді створює магію свят.\n\nФото: пресматеріали\n\nУ містечку Святого Миколая панує велике сум’яття – зникло різдвяне тепло, а разом із ним і сам Святий Миколай! Розпочинаються пошуки, до яких долучаться наймолодші учасники заходу. Разом вони розкриватимуть таємницю зникнення і переконаються, що справжня магія свят криється не лише в подарунках.\n\nВистава нагадає, наскільки важливі присутність близьких, взаємна доброзичливість і час, проведений разом. На дітей чекає сповнена різдвяної атмосфери історія та миколайська розвага.\n\nЗахід відбудеться 1 грудня, з 17.00 до 18.3"
+          "title": "«Оповіді з Лапландії» — вистава та розваги до Дня Святого Миколая для дітей",
+          "description": "У містечку Святого Миколая панує метушня — зникло святкове тепло, а разом із ним зник і сам Святий Миколай! Під час пошуків діти вчаться, що святковий настрій створюють не лише подарунки, а й присутність близьких та взаємна доброзичливість.\n\nПроведення/партнери: ART-FUN-TEATR\n\n**Маєте запитання? Зв’яжіться з клубом Dukat!**"
         }
       },
-      "updated_at": "2026-11-28T15:30:25.942760+00:00"
+      "admission": {
+        "is_free": true
+      },
+      "district": "Wzgórza Krzesławickie",
+      "updated_at": "2026-11-29T15:35:28.328096+00:00"
     },
     "miko-ajkowa-zumba-w-kasztanach-2026-12-02T17:30:00+01:00": {
       "title": "Mikołajkowa Zumba w Kasztanach",
@@ -21498,6 +21504,830 @@
       },
       "district": "Stare Miasto",
       "updated_at": "2026-11-28T15:30:25.943282+00:00"
+    },
+    "magiczny-bal-dla-najm-odszych-czas-na-ta-ce-zabaw-i-minidisco-2026-11-29T16:00:00+01:00": {
+      "description": "Kolorowe stroje, muzyka, taniec i mnóstwo dobrej zabawy – Krakowskie Forum Kultury zaprasza dzieci na wyjątkowy bal, podczas którego każde magiczne przebranie będzie mile widziane. Na najmłodszych czekają tańce, gry i zabawy integracyjne, dziecięca zumba oraz minidisco.\n\nFot. materiały prasowe\n\nBal odbędzie się **29 listopada** w godz. 16.00–17.30 w Sali Teatralnej Krakowskiego Forum Kultury przy ul. Mikołajskiej 2. Organizatorzy zachęcają dzieci do przygotowania wyjątkowych, tematycznych strojów. Mile widziane będą również przebrania rodziców i opiekunów – im więcej kolorów i fantazji, tym lepiej!\n\nPodczas spotkania nie zabraknie atrakcji, które pozwolą dzieciom wspólnie się bawić i integrować. W programie znalazły się m.in. gry i zabawy integracyjne, zabawy z chustą animacyjną, dziecięca zumba, tańce oraz minidisco.\n\nZa prowadzenie i dobrą atmosferę odpowiadać będzie Monika Lisak z Move Art.\n\nSpotkanie skierowane jest do dzieci w wieku 6–10 lat.\n\nBilety można kupić **online** oraz w Krakowskim Forum Kultury przy ul. Mikołajskiej 2.\n\nInformacje: **12 422 08 14**, wew. 16, **wiktoria.jez@krakowskieforum.pl**.",
+      "image": "https://plikimpi.krakow.pl/zalacznik/646423/4.webp",
+      "url": "https://krakow.pl/krakow_dla_dzieci/347188,2431,komunikat,magiczny_bal_dla_najmlodszych__czas_na_tance__zabawe_i_minidisco.html",
+      "source": "krakow.pl",
+      "location": {
+        "name": "Sala Teatralna Krakowskiego Forum Kultury, ul. Mikołajska 2, Kraków",
+        "address": "Sala Teatralna Krakowskiego Forum Kultury, ul. Mikołajska 2, Kraków",
+        "district": "Stare Miasto"
+      },
+      "district": "Stare Miasto",
+      "title": "Magiczny bal dla najmłodszych. Czas na tańce, zabawę i minidisco",
+      "date": "2026-11-29T16:00:00+01:00",
+      "end_date": "2026-11-29T16:00:00+01:00",
+      "startTimeKnown": true,
+      "source_url": "https://krakow.pl/krakow_dla_dzieci/347188,2431,komunikat,magiczny_bal_dla_najmlodszych__czas_na_tance__zabawe_i_minidisco.html",
+      "scrapped_url": "https://krakow.pl/krakow_dla_dzieci/347188,2431,komunikat,magiczny_bal_dla_najmlodszych__czas_na_tance__zabawe_i_minidisco.html",
+      "scrapped_timestamp": "2026-11-29T15:27:14.713788+00:00",
+      "category": "Music & Dance",
+      "additional_categories": [
+        "Family Fun",
+        "Games"
+      ],
+      "age_range": {
+        "min": 6,
+        "max": 10
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Magiczny bal dla najmłodszych. Czas na tańce, zabawę i minidisco",
+          "description": "Kolorowe stroje, muzyka, taniec i mnóstwo dobrej zabawy – Krakowskie Forum Kultury zaprasza dzieci na wyjątkowy bal, podczas którego każde magiczne przebranie będzie mile widziane. Na najmłodszych czekają tańce, gry i zabawy integracyjne, dziecięca zumba oraz minidisco.\n\nFot. materiały prasowe\n\nBal odbędzie się **29 listopada** w godz. 16.00–17.30 w Sali Teatralnej Krakowskiego Forum Kultury przy ul. Mikołajskiej 2. Organizatorzy zachęcają dzieci do przygotowania wyjątkowych, tematycznych strojów. Mile widziane będą również przebrania rodziców i opiekunów – im więcej kolorów i fantazji, tym lepiej!\n\nPodczas spotkania nie zabraknie atrakcji, które pozwolą dzieciom wspólnie się bawić i integrować. W programie znalazły się m.in. gry i zabawy integracyjne, zabawy z chustą animacyjną, dziecięca zumba, tańce oraz minidisco.\n\nZa prowadzenie i dobrą atmosferę odpowiadać będzie Monika Lisak z Move Art.\n\nSpotkanie skierowane jest do dzieci w wieku 6–10 lat.\n\nBilety można kupić **online** oraz w Krakowskim Forum Kultury przy ul. Mikołajskiej 2.\n\nInformacje: **12 422 08 14**, wew. 16, **wiktoria.jez@krakowskieforum.pl**."
+        },
+        "en": {
+          "title": "A magical ball for the little ones. Time for dancing, fun and a minidisco",
+          "description": "Colorful costumes, music, dancing and lots of fun – Krakowskie Forum Kultury invites children to a special ball where every magical costume is welcome. The little ones can look forward to dancing, games and activities that bring everyone together, kids’ zumba and a minidisco.\n\nPhoto: press materials\n\nThe ball will take place on **November 29** from 4:00 to 5:30 p.m. in the Theater Hall at Krakowskie Forum Kultury, at 2 Mikołajska Street. The organizers encourage children to prepare unique, themed costumes. Parents and guardians are also welcome to dress up – the more color and imagination, the better!\n\nThere will be plenty of attractions to help children have fun and bond with one another. The program includes, among other things, games and activities that bring everyone together, parachute games, kids’"
+        },
+        "uk": {
+          "title": "Чарівний бал для найменших. Час танцювати, веселитися й вирушати на мінідискотеку",
+          "description": "Яскраві костюми, музика, танці та безліч веселощів — Краківський форум культури запрошує дітей на особливий бал, де кожне чарівне вбрання буде доречним. На найменших чекають танці, ігри та розваги для знайомства й згуртування, дитяча зумба та мінідискотека.\n\nФото: пресматеріали\n\nБал відбудеться **29 листопада** з 16:00 до 17:30 у Театральній залі Краківського форуму культури за адресою: вул. Миколайська, 2. Організатори заохочують дітей підготувати особливі тематичні костюми. Вбрання батьків і опікунів також вітаються — що більше кольорів і фантазії, то краще!\n\nПід час зустрічі не бракуватиме розваг, які допоможуть дітям гратися разом і гуртуватися. У програмі, зокрема, ігри та розваги для знайомства й згуртування, ігри з ігровим парашутом, дитяча"
+        }
+      },
+      "updated_at": "2026-11-29T15:35:28.327772+00:00"
+    },
+    "pi-ksi-ek-jedna-statuetka-poznajmy-finalist-w-nagrody-im-ferdynanda-wspania-ego-gala-nagrody-im-ferdynanda-wspania-ego-2026-11-29T00:00:00+01:00": {
+      "description": "Już 29 listopada poznamy najlepszą polską książkę dla dzieci 2025 roku. W Teatrze Groteska odbędzie się gala Nagrody im. Ferdynanda Wspaniałego, przyznawanej podczas Festiwalu Literatury dla Dzieci. Zanim jury ogłosi zwycięzcę, przedstawiamy pięcioro finalistów tegorocznej edycji.\n\nFot. materiały prasowe\n\nNagroda im. Ferdynanda Wspaniałego to wyróżnienie dla najlepszej polskiej książki dla dzieci, przyznawane przez Fundację Burza Mózgów podczas Festiwalu Literatury dla Dzieci. Jej patronem jest Ferdynand Wspaniały – kultowy bohater opowiadań Ludwika Jerzego Kerna, który od lat inspiruje kolejne pokolenia młodych czytelników.\n\nW tym roku o statuetkę zaprojektowaną przez Stanisława Juszczaka oraz nagrodę finansową w wysokości 20 tys. zł rywalizuje pięć książek. Jury w składzie: Anna Czernow, Georgina Gryboś-Szczepanik, Joanna Olech oraz członkowie rady programowej Festiwalu – Szymon Kloska i Łukasz Dębski – wybiera najlepszy tytuł spośród książek polskich twórców wydanych w 2025 roku i skierowanych do dzieci do 12. roku życia.\n\nPrzy ocenie jury bierze pod uwagę m.in. aktualność podejmowanych tematów, wartości i wzorce prezentowane w książkach, a także warstwę wizualną i to, jak ilustracje współgrają z tekstem.\n\nOto tegoroczni finaliści:\n\n[if gte vml 1]><v:shapetype\n id=\"_x0000_t75\" coordsize=\"21600,21600\" o:spt=\"75\" o:preferrelative=\"t\"\n path=\"m@4@5l@4@11@9@11@9@5xe\" filled=\"f\" stroked=\"f\">\n <v:stroke joinstyle=\"miter\"/>\n <v:formulas>\n  <v:f eqn=\"if lineDrawn pixelLineWidth 0\"/>\n  <v:f eqn=\"sum @0 1 0\"/>\n  <v:f eqn=\"sum 0 0 @1\"/>\n  <v:f eqn=\"prod @2 1 2\"/>\n  <v:f eqn=\"prod @3 21600 pixelWidth\"/>\n  <v:f eqn=\"prod @3 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @0 0 1\"/>\n  <v:f eqn=\"prod @6 1 2\"/>\n  <v:f eqn=\"prod @7 21600 pixelWidth\"/>\n  <v:f eqn=\"sum @8 21600 0\"/>\n  <v:f eqn=\"prod @7 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @10 21600 0\"/>\n </v:formulas>\n <v:path o:extrusionok=\"f\" gradientshapeok=\"t\" o:connecttype=\"rect\"/>\n <o:lock v:ext=\"edit\" aspectratio=\"t\"/>\n</v:shapetype><v:shape id=\"Picture_x0020_2\" o:spid=\"_x0000_s1026\" type=\"#_x0000_t75\"\n style='position:absolute;margin-left:0;margin-top:0;width:90.45pt;height:116.55pt;\n z-index:251658240;visibility:visible;mso-wrap-style:square;\n mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;\n mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;\n mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;\n mso-position-horizontal-relative:text;mso-position-vertical:absolute;\n mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;\n mso-width-relative:page;mso-height-relative:page'>\n <v:imagedata src=\"file:///C:/Users/MANIEC~1/AppData/Local/Temp/msohtmlclip1/01/clip_image001.jpg\"\n  o:title=\"\"/>\n <w:wrap type=\"square\"/>\n</v:shape><![endif]**„Bajtowe wersety”, Marcin Szczygielski, il. Jacek Ambrożewski, Wydawnictwo Dwie Siostry**\n\nKsiążka doceniona za znakomity warsztat pisarski: kompozycję, budującą napięcie narrację, złożony świat przedstawiony. Tematy jak najbardziej poważne zostały w niej podjęte z wyjątkową lekkością w oparciu o humor i dopracowane portrety psychologiczne postaci.\n\n**„Wodyseja, czyli prawdziwa historia Kory z Wierzbowej Łąki”, Adam Robiński, il. Bartek Glaza, Wydawnictwo Widnokrąg**\n\nAutorzy książki udowodnili, że z odrobiną wyobraźni połączenie bobrów, „Odysei” i współczesnego obrazu polskiej przyrody może okazać się porywającą i prawdziwie przekonującą historią o poszukiwaniu swojego miejsca w stale zmieniającym się i pełnym zagrożeń świecie. Śledząc zmagania małej bobrzycy, czytelnicy zyskują okazję do refleksji nad potrzebą ochrony natury w trosce o los naszych „braci mniejszych”.\n\n[if gte vml 1]><v:shapetype\n id=\"_x0000_t75\" coordsize=\"21600,21600\" o:spt=\"75\" o:preferrelative=\"t\"\n path=\"m@4@5l@4@11@9@11@9@5xe\" filled=\"f\" stroked=\"f\">\n <v:stroke joinstyle=\"miter\"/>\n <v:formulas>\n  <v:f eqn=\"if lineDrawn pixelLineWidth 0\"/>\n  <v:f eqn=\"sum @0 1 0\"/>\n  <v:f eqn=\"sum 0 0 @1\"/>\n  <v:f eqn=\"prod @2 1 2\"/>\n  <v:f eqn=\"prod @3 21600 pixelWidth\"/>\n  <v:f eqn=\"prod @3 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @0 0 1\"/>\n  <v:f eqn=\"prod @6 1 2\"/>\n  <v:f eqn=\"prod @7 21600 pixelWidth\"/>\n  <v:f eqn=\"sum @8 21600 0\"/>\n  <v:f eqn=\"prod @7 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @10 21600 0\"/>\n </v:formulas>\n <v:path o:extrusionok=\"f\" gradientshapeok=\"t\" o:connecttype=\"rect\"/>\n <o:lock v:ext=\"edit\" aspectratio=\"t\"/>\n</v:shapetype><v:shape id=\"Picture_x0020_4\" o:spid=\"_x0000_s1026\" type=\"#_x0000_t75\"\n style='position:absolute;margin-left:-.15pt;margin-top:.25pt;width:89.05pt;\n height:137.45pt;z-index:251660288;visibility:visible;mso-wrap-style:square;\n mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;\n mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;\n mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;\n mso-position-horizontal-relative:text;mso-position-vertical:absolute;\n mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;\n mso-width-relative:page;mso-height-relative:page'>\n <v:imagedata src=\"file:///C:/Users/MANIEC~1/AppData/Local/Temp/msohtmlclip1/01/clip_image001.jpg\"\n  o:title=\"\"/>\n <w:wrap type=\"square\"/>\n</v:shape><![endif]**„Choćby i na księżyc”, Agnieszka Dąbrowska, il. Marta Ruszkowska, Wydawnictwo Agora dla dzieci**\n\nMimo tematyki oscylującej wokół zagadnień biedy, wykluczenia czy dysfunkcji rodzinnych, „Choćby na księżyc” jest książką daleką od popadnięcia w patos. Poruszająca historia Radka podniesie na duchu każdego, kto potrzebuje uwierzyć, że wbrew okolicznościom może zostać kowalem własnego losu.\n\n**„Wylinka”, Wit Szostak, il. Aleksandra Krzanowska, Wydawnictwo Powergraph**\n\nDebiut w literaturze dziecięcej znanego skądinąd autora dostrzeżony został ze względu na oryginalny zamysł fabularny, podsycający ciekawość czytelników aż do ostatniej strony. Zawieszony w czasie świat pełen tajemnic stanowi przestrzeń konfrontacji z własnymi lękami i próbą zrozumienia trudnych mechanik świata dorosłych. Pozbawiona patetyzmu i zbędnego dydaktyzmu „Wylinka” jest znakomitym przykładem udanej, współczesnej baśni dla dzieci.\n\n**„Zemsta karalucha”, tekst: Justyna Bednarek, ilustracje: Bartek Brosz, Wydawnictwo Nasza Księgarnia.**\n\nPełna humoru opowieść o ekscentrycznej rodzinie Wieczorków zachwyciła jurorów swoją dynamiką, błyskotliwością i nieprzewidywalnością. Kolejne zwroty akcji i dowcipne dialogi „Zemsty karalucha” skutecznie porywają na przygodę małych i dużych czytelników, którzy wraz z bohaterami mają szansę lepiej zrozumieć swoje emocje i potrzeby na rzecz kontrastu z zaskakującym światem owadów.\n\nZwycięzcę poznamy podczas uroczystej gali Nagrody im. Ferdynanda Wspaniałego, która odbędzie się 29 listopada w Teatrze Groteska. Gala będzie zwieńczeniem sześciodniowego Festiwalu Literatury dla Dzieci.",
+      "image": "https://plikimpi.krakow.pl/zalacznik/645286/4.webp",
+      "url": "https://krakow.pl/krakow_dla_dzieci/346738,2431,komunikat,piec_ksiazek__jedna_statuetka__poznajmy_finalistow_nagrody_im__ferdynanda_wspanialego.html",
+      "source": "krakow.pl",
+      "location": {
+        "name": "Teatr Groteska, Kraków",
+        "address": "Teatr Groteska, Kraków",
+        "district": "Stare Miasto"
+      },
+      "district": "Stare Miasto",
+      "title": "Pięć książek, jedna statuetka. Poznajmy finalistów Nagrody im. Ferdynanda Wspaniałego: Gala Nagrody im. Ferdynanda Wspaniałego",
+      "date": "2026-11-29T00:00:00+01:00",
+      "end_date": "2026-11-29T00:00:00+01:00",
+      "startTimeKnown": false,
+      "source_url": "https://krakow.pl/krakow_dla_dzieci/346738,2431,komunikat,piec_ksiazek__jedna_statuetka__poznajmy_finalistow_nagrody_im__ferdynanda_wspanialego.html",
+      "scrapped_url": "https://krakow.pl/krakow_dla_dzieci/346738,2431,komunikat,piec_ksiazek__jedna_statuetka__poznajmy_finalistow_nagrody_im__ferdynanda_wspanialego.html",
+      "scrapped_timestamp": "2026-11-29T15:27:22.994276+00:00",
+      "category": "Arts",
+      "additional_categories": [
+        "Educational"
+      ],
+      "age_range": {
+        "min": 5,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Pięć książek, jedna statuetka. Poznajmy finalistów Nagrody im. Ferdynanda Wspaniałego: Gala Nagrody im. Ferdynanda Wspaniałego",
+          "description": "Już 29 listopada poznamy najlepszą polską książkę dla dzieci 2025 roku. W Teatrze Groteska odbędzie się gala Nagrody im. Ferdynanda Wspaniałego, przyznawanej podczas Festiwalu Literatury dla Dzieci. Zanim jury ogłosi zwycięzcę, przedstawiamy pięcioro finalistów tegorocznej edycji.\n\nFot. materiały prasowe\n\nNagroda im. Ferdynanda Wspaniałego to wyróżnienie dla najlepszej polskiej książki dla dzieci, przyznawane przez Fundację Burza Mózgów podczas Festiwalu Literatury dla Dzieci. Jej patronem jest Ferdynand Wspaniały – kultowy bohater opowiadań Ludwika Jerzego Kerna, który od lat inspiruje kolejne pokolenia młodych czytelników.\n\nW tym roku o statuetkę zaprojektowaną przez Stanisława Juszczaka oraz nagrodę finansową w wysokości 20 tys. zł rywalizuje pięć książek. Jury w składzie: Anna Czernow, Georgina Gryboś-Szczepanik, Joanna Olech oraz członkowie rady programowej Festiwalu – Szymon Kloska i Łukasz Dębski – wybiera najlepszy tytuł spośród książek polskich twórców wydanych w 2025 roku i skierowanych do dzieci do 12. roku życia.\n\nPrzy ocenie jury bierze pod uwagę m.in. aktualność podejmowanych tematów, wartości i wzorce prezentowane w książkach, a także warstwę wizualną i to, jak ilustracje współgrają z tekstem.\n\nOto tegoroczni finaliści:\n\n[if gte vml 1]><v:shapetype\n id=\"_x0000_t75\" coordsize=\"21600,21600\" o:spt=\"75\" o:preferrelative=\"t\"\n path=\"m@4@5l@4@11@9@11@9@5xe\" filled=\"f\" stroked=\"f\">\n <v:stroke joinstyle=\"miter\"/>\n <v:formulas>\n  <v:f eqn=\"if lineDrawn pixelLineWidth 0\"/>\n  <v:f eqn=\"sum @0 1 0\"/>\n  <v:f eqn=\"sum 0 0 @1\"/>\n  <v:f eqn=\"prod @2 1 2\"/>\n  <v:f eqn=\"prod @3 21600 pixelWidth\"/>\n  <v:f eqn=\"prod @3 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @0 0 1\"/>\n  <v:f eqn=\"prod @6 1 2\"/>\n  <v:f eqn=\"prod @7 21600 pixelWidth\"/>\n  <v:f eqn=\"sum @8 21600 0\"/>\n  <v:f eqn=\"prod @7 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @10 21600 0\"/>\n </v:formulas>\n <v:path o:extrusionok=\"f\" gradientshapeok=\"t\" o:connecttype=\"rect\"/>\n <o:lock v:ext=\"edit\" aspectratio=\"t\"/>\n</v:shapetype><v:shape id=\"Picture_x0020_2\" o:spid=\"_x0000_s1026\" type=\"#_x0000_t75\"\n style='position:absolute;margin-left:0;margin-top:0;width:90.45pt;height:116.55pt;\n z-index:251658240;visibility:visible;mso-wrap-style:square;\n mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;\n mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;\n mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;\n mso-position-horizontal-relative:text;mso-position-vertical:absolute;\n mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;\n mso-width-relative:page;mso-height-relative:page'>\n <v:imagedata src=\"file:///C:/Users/MANIEC~1/AppData/Local/Temp/msohtmlclip1/01/clip_image001.jpg\"\n  o:title=\"\"/>\n <w:wrap type=\"square\"/>\n</v:shape><![endif]**„Bajtowe wersety”, Marcin Szczygielski, il. Jacek Ambrożewski, Wydawnictwo Dwie Siostry**\n\nKsiążka doceniona za znakomity warsztat pisarski: kompozycję, budującą napięcie narrację, złożony świat przedstawiony. Tematy jak najbardziej poważne zostały w niej podjęte z wyjątkową lekkością w oparciu o humor i dopracowane portrety psychologiczne postaci.\n\n**„Wodyseja, czyli prawdziwa historia Kory z Wierzbowej Łąki”, Adam Robiński, il. Bartek Glaza, Wydawnictwo Widnokrąg**\n\nAutorzy książki udowodnili, że z odrobiną wyobraźni połączenie bobrów, „Odysei” i współczesnego obrazu polskiej przyrody może okazać się porywającą i prawdziwie przekonującą historią o poszukiwaniu swojego miejsca w stale zmieniającym się i pełnym zagrożeń świecie. Śledząc zmagania małej bobrzycy, czytelnicy zyskują okazję do refleksji nad potrzebą ochrony natury w trosce o los naszych „braci mniejszych”.\n\n[if gte vml 1]><v:shapetype\n id=\"_x0000_t75\" coordsize=\"21600,21600\" o:spt=\"75\" o:preferrelative=\"t\"\n path=\"m@4@5l@4@11@9@11@9@5xe\" filled=\"f\" stroked=\"f\">\n <v:stroke joinstyle=\"miter\"/>\n <v:formulas>\n  <v:f eqn=\"if lineDrawn pixelLineWidth 0\"/>\n  <v:f eqn=\"sum @0 1 0\"/>\n  <v:f eqn=\"sum 0 0 @1\"/>\n  <v:f eqn=\"prod @2 1 2\"/>\n  <v:f eqn=\"prod @3 21600 pixelWidth\"/>\n  <v:f eqn=\"prod @3 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @0 0 1\"/>\n  <v:f eqn=\"prod @6 1 2\"/>\n  <v:f eqn=\"prod @7 21600 pixelWidth\"/>\n  <v:f eqn=\"sum @8 21600 0\"/>\n  <v:f eqn=\"prod @7 21600 pixelHeight\"/>\n  <v:f eqn=\"sum @10 21600 0\"/>\n </v:formulas>\n <v:path o:extrusionok=\"f\" gradientshapeok=\"t\" o:connecttype=\"rect\"/>\n <o:lock v:ext=\"edit\" aspectratio=\"t\"/>\n</v:shapetype><v:shape id=\"Picture_x0020_4\" o:spid=\"_x0000_s1026\" type=\"#_x0000_t75\"\n style='position:absolute;margin-left:-.15pt;margin-top:.25pt;width:89.05pt;\n height:137.45pt;z-index:251660288;visibility:visible;mso-wrap-style:square;\n mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;\n mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;\n mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;\n mso-position-horizontal-relative:text;mso-position-vertical:absolute;\n mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;\n mso-width-relative:page;mso-height-relative:page'>\n <v:imagedata src=\"file:///C:/Users/MANIEC~1/AppData/Local/Temp/msohtmlclip1/01/clip_image001.jpg\"\n  o:title=\"\"/>\n <w:wrap type=\"square\"/>\n</v:shape><![endif]**„Choćby i na księżyc”, Agnieszka Dąbrowska, il. Marta Ruszkowska, Wydawnictwo Agora dla dzieci**\n\nMimo tematyki oscylującej wokół zagadnień biedy, wykluczenia czy dysfunkcji rodzinnych, „Choćby na księżyc” jest książką daleką od popadnięcia w patos. Poruszająca historia Radka podniesie na duchu każdego, kto potrzebuje uwierzyć, że wbrew okolicznościom może zostać kowalem własnego losu.\n\n**„Wylinka”, Wit Szostak, il. Aleksandra Krzanowska, Wydawnictwo Powergraph**\n\nDebiut w literaturze dziecięcej znanego skądinąd autora dostrzeżony został ze względu na oryginalny zamysł fabularny, podsycający ciekawość czytelników aż do ostatniej strony. Zawieszony w czasie świat pełen tajemnic stanowi przestrzeń konfrontacji z własnymi lękami i próbą zrozumienia trudnych mechanik świata dorosłych. Pozbawiona patetyzmu i zbędnego dydaktyzmu „Wylinka” jest znakomitym przykładem udanej, współczesnej baśni dla dzieci.\n\n**„Zemsta karalucha”, tekst: Justyna Bednarek, ilustracje: Bartek Brosz, Wydawnictwo Nasza Księgarnia.**\n\nPełna humoru opowieść o ekscentrycznej rodzinie Wieczorków zachwyciła jurorów swoją dynamiką, błyskotliwością i nieprzewidywalnością. Kolejne zwroty akcji i dowcipne dialogi „Zemsty karalucha” skutecznie porywają na przygodę małych i dużych czytelników, którzy wraz z bohaterami mają szansę lepiej zrozumieć swoje emocje i potrzeby na rzecz kontrastu z zaskakującym światem owadów.\n\nZwycięzcę poznamy podczas uroczystej gali Nagrody im. Ferdynanda Wspaniałego, która odbędzie się 29 listopada w Teatrze Groteska. Gala będzie zwieńczeniem sześciodniowego Festiwalu Literatury dla Dzieci."
+        },
+        "en": {
+          "title": "Five books, one statuette. Meet the finalists for the Ferdinand the Magnificent Award: Ferdinand the Magnificent Award Gala",
+          "description": "On November 29, we will find out which is the best Polish children's book of 2025. The Ferdinand the Magnificent Award gala, presented during the Children’s Literature Festival, will take place at the Groteska Theatre. Before the jury announces the winner, we present this year’s five finalists.\n\nPhoto: press materials\n\nThe Ferdinand the Magnificent Award recognizes the best Polish children's book and is presented by the Burza Mózgów Foundation during the Children’s Literature Festival. Its namesake is Ferdinand the Magnificent, the iconic hero of Ludwik Jerzy Kern’s stories, who has inspired successive generations of young readers for years.\n\nThis year, five books are competing for the statuette designed by Stanisław Juszczak and a cash prize of PLN 20,000. The jury consists of: Anna Czernow,"
+        },
+        "uk": {
+          "title": "П’ять книжок, одна статуетка. Знайомтеся з фіналістами Премії імені Фердинанда Чудового: Гала Премії імені Фердинанда Чудового",
+          "description": "Уже 29 листопада ми дізнаємося, яка польська книжка для дітей стала найкращою у 2025 році. У театрі «Гротеска» відбудеться гала Премії імені Фердинанда Чудового, яку присуджують під час Фестивалю літератури для дітей. Перш ніж журі оголосить переможця, представляємо п’ятьох фіналістів цьогорічного конкурсу.\n\nФото: пресматеріали\n\nПремія імені Фердинанда Чудового — це відзнака за найкращу польську книжку для дітей, яку присуджує Фонд «Буря мізків» під час Фестивалю літератури для дітей. Її патроном є Фердинанд Чудовий — культовий герой оповідань Людвіка Єжи Керна, який уже багато років надихає нові покоління юних читачів.\n\nЦього року за статуетку, розроблену Станіславом Ющаком, і грошову нагороду в розмірі 20 тис. злотих змагаються п’ять книжок. До складу журі входять: Анна Чернов,"
+        }
+      },
+      "updated_at": "2026-11-29T15:35:28.327804+00:00"
+    },
+    "czytanie-na-dywanie-rodzinne-warsztaty-literackie-czytanie-na-dywanie-rodzinne-warsztaty-literackie-2026-12-19T10:00:00+01:00": {
+      "description": "Wspólne czytanie, kreatywne zabawy i plastyczne inspiracje czekają na najmłodszych w Pedagogicznej Bibliotece Wojewódzkiej im. Hugona Kołłątaja. 19 grudnia odbędą się kolejne zajęcia z cyklu „Czytanie na dywanie”, skierowane do dzieci w wieku 4–7 lat i ich bliskich.\n\nFot. materiały prasowe\n\nSobotnie spotkanie połączy lekturę książki z warsztatami plastycznymi. To okazja, by wspólnie z rodzicami, opiekunami lub dziadkami odkrywać świat literatury, rozwijać wyobraźnię i twórczo spędzić czas.\n\nW zajęciach mogą uczestniczyć dzieci w wieku 4–7 lat wraz z dorosłymi. Warsztaty przeznaczone są dla czytelników biblioteki. Bezpłatnego zapisu można dokonać na miejscu lub **online**.\n\nKolejne spotkanie odbędzie się 19 grudnia w godz. 10.00–11.00 w Pedagogicznej Bibliotece Wojewódzkiej im. Hugona Kołłątaja.",
+      "image": "https://plikimpi.krakow.pl/zalacznik/640198/4.webp",
+      "url": "https://krakow.pl/krakow_dla_dzieci/344791,2431,komunikat,_czytanie_na_dywanie____rodzinne_warsztaty_literackie.html",
+      "source": "krakow.pl",
+      "title": "„Czytanie na dywanie” – rodzinne warsztaty literackie: „Czytanie na dywanie” – rodzinne warsztaty literackie",
+      "date": "2026-12-19T10:00:00+01:00",
+      "end_date": "2026-12-19T10:00:00+01:00",
+      "startTimeKnown": true,
+      "source_url": "https://krakow.pl/krakow_dla_dzieci/344791,2431,komunikat,_czytanie_na_dywanie____rodzinne_warsztaty_literackie.html",
+      "location": {
+        "name": "Pedagogiczna Biblioteka Wojewódzka im. Hugona Kołłątaja",
+        "address": "Pedagogiczna Biblioteka Wojewódzka im. Hugona Kołłątaja",
+        "district": "Zwierzyniec"
+      },
+      "scrapped_url": "https://krakow.pl/krakow_dla_dzieci/344791,2431,komunikat,_czytanie_na_dywanie____rodzinne_warsztaty_literackie.html",
+      "scrapped_timestamp": "2026-11-29T15:27:39.933345+00:00",
+      "category": "Storytime",
+      "additional_categories": [
+        "Workshops",
+        "Arts"
+      ],
+      "age_range": {
+        "min": 4,
+        "max": 7
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "„Czytanie na dywanie” – rodzinne warsztaty literackie: „Czytanie na dywanie” – rodzinne warsztaty literackie",
+          "description": "Wspólne czytanie, kreatywne zabawy i plastyczne inspiracje czekają na najmłodszych w Pedagogicznej Bibliotece Wojewódzkiej im. Hugona Kołłątaja. 19 grudnia odbędą się kolejne zajęcia z cyklu „Czytanie na dywanie”, skierowane do dzieci w wieku 4–7 lat i ich bliskich.\n\nFot. materiały prasowe\n\nSobotnie spotkanie połączy lekturę książki z warsztatami plastycznymi. To okazja, by wspólnie z rodzicami, opiekunami lub dziadkami odkrywać świat literatury, rozwijać wyobraźnię i twórczo spędzić czas.\n\nW zajęciach mogą uczestniczyć dzieci w wieku 4–7 lat wraz z dorosłymi. Warsztaty przeznaczone są dla czytelników biblioteki. Bezpłatnego zapisu można dokonać na miejscu lub **online**.\n\nKolejne spotkanie odbędzie się 19 grudnia w godz. 10.00–11.00 w Pedagogicznej Bibliotece Wojewódzkiej im. Hugona Kołłątaja."
+        },
+        "en": {
+          "title": "“Reading on the Rug” – family literary workshops: “Reading on the Rug” – family literary workshops",
+          "description": "Shared reading, creative games and artistic inspiration await the youngest visitors at the Hugon Kołłątaj Provincial Pedagogical Library. On December 19, another session in the “Reading on the Rug” series will take place, aimed at children aged 4–7 and their loved ones.\n\nPhoto: press materials\n\nThe Saturday gathering will combine a book reading with an art workshop. It is an opportunity to discover the world of literature together with parents, guardians or grandparents, develop imagination and spend time creatively.\n\nChildren aged 4–7 may take part in the activities together with an adult. The workshops are intended for library members. Free registration is available in person or **online**.\n\nThe next session will take place on December 19 from 10:00 to 11:00 at the Hugon Kołłątaj Provincial Pedagogical Library"
+        },
+        "uk": {
+          "title": "„Читання на килимі” – сімейні літературні майстер-класи: „Читання на килимі” – сімейні літературні майстер-класи",
+          "description": "На наймолодших у Воєводській педагогічній бібліотеці ім. Гугона Коллонтая чекають спільне читання, творчі забави та мистецькі натхнення. 19 грудня відбудуться чергові заняття з циклу «Читання на килимі», призначені для дітей віком 4–7 років та їхніх близьких.\n\nФото: пресматеріали\n\nСуботня зустріч поєднає читання книжки з творчими майстер-класами. Це нагода разом із батьками, опікунами чи дідусями й бабусями відкривати світ літератури, розвивати уяву та творчо проводити час.\n\nУ заняттях можуть брати участь діти віком 4–7 років разом із дорослими. Майстер-класи призначені для читачів бібліотеки. Безкоштовно записатися можна на місці або **онлайн**.\n\nНаступна зустріч відбудеться 19 грудня з 10:00 до 11:00 у Воєводській педагогічній бібліотеці ім. Гугона Коллонтая"
+        }
+      },
+      "admission": {
+        "is_free": true
+      },
+      "district": "Zwierzyniec",
+      "updated_at": "2026-11-29T15:35:28.327829+00:00"
+    },
+    "rozta-czone-rodziny-contakids-familijne-zaj-cia-blisko-ciowe-monika-w-grzynowicz-2026-11-29T11:00:00+01:00": {
+      "title": "Roztańczone Rodziny: „ContaKids – familijne zajęcia bliskościowe” Monika Węgrzynowicz",
+      "date": "2026-11-29T11:00:00+01:00",
+      "end_date": "2026-11-29T11:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "Roztańczone Rodziny: „ContaKids – familijne zajęcia bliskościowe” Monika Węgrzynowicz\n\n**warsztat  dla rodzin z dziećmi w wieku 1,5 – 5 lat**\n\nContakids to ruchowe zajęcia bliskościowe, które opierają się na idei wykorzystania kontaktu fizycznego do rozwoju głębszej formy komunikacji między dorosłymi, a dziećmi. Poprzez pracę z ruchem ciała dziecko może rozwijać swoje umiejętności motoryczne i pewność siebie, podczas gdy rodzic/opiekun buduje zaufanie zarówno do siebie, jak i do dziecka.\n\nprowadzenie – **Monika Węgrzynowicz**\n\nZalecamy założenie wygodnego stroju, który nie będzie krępował ruchów, z możliwością zdjęcia skarpetek.\n\n**Czytaj więcej, poznaj harmonogram warsztatów ROZTAŃCZONE RODZINY <kliknij>**\n\n                        Niedziela, 29.11.2026, Studio KCC\n                                                        godz.  **11:00 - 11:45**\n\n                                godz.  **12:30 - 13:15**\n\n                                        60 zł - 1 opiekun + 1 dziecko\n\nInformacje i zapisy:\n\nKrakowskie Centrum Choreograficzne\n\ntelefon: 12 644 02 66 w. 20\n\ne-mail: ZAPISY.KCC@NCK.KRAKOW.PL",
+      "image": "https://nck.krakow.pl/wp-content/uploads/2024/09/RR-NCK-contakids-06.2026.png",
+      "location": {
+        "name": "Nowohuckie Centrum Kultury",
+        "district": "Nowa Huta"
+      },
+      "url": "https://nck.krakow.pl/roztanczone-rodziny-1/",
+      "source": "nck.krakow.pl",
+      "scrapped_url": "https://nck.krakow.pl/roztanczone-rodziny-1/",
+      "scrapped_timestamp": "2026-11-29T15:27:49.309364+00:00",
+      "category": "Workshops",
+      "additional_categories": [
+        "Music & Dance"
+      ],
+      "age_range": {
+        "min": 5,
+        "max": 5
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Roztańczone Rodziny: „ContaKids – familijne zajęcia bliskościowe” Monika Węgrzynowicz",
+          "description": "Roztańczone Rodziny: „ContaKids – familijne zajęcia bliskościowe” Monika Węgrzynowicz\n\n**warsztat  dla rodzin z dziećmi w wieku 1,5 – 5 lat**\n\nContakids to ruchowe zajęcia bliskościowe, które opierają się na idei wykorzystania kontaktu fizycznego do rozwoju głębszej formy komunikacji między dorosłymi, a dziećmi. Poprzez pracę z ruchem ciała dziecko może rozwijać swoje umiejętności motoryczne i pewność siebie, podczas gdy rodzic/opiekun buduje zaufanie zarówno do siebie, jak i do dziecka.\n\nprowadzenie – **Monika Węgrzynowicz**\n\nZalecamy założenie wygodnego stroju, który nie będzie krępował ruchów, z możliwością zdjęcia skarpetek.\n\n**Czytaj więcej, poznaj harmonogram warsztatów ROZTAŃCZONE RODZINY <kliknij>**\n\n                        Niedziela, 29.11.2026, Studio KCC\n                                                        godz.  **11:00 - 11:45**\n\n                                godz.  **12:30 - 13:15**\n\n                                        60 zł - 1 opiekun + 1 dziecko\n\nInformacje i zapisy:\n\nKrakowskie Centrum Choreograficzne\n\ntelefon: 12 644 02 66 w. 20\n\ne-mail: ZAPISY.KCC@NCK.KRAKOW.PL"
+        },
+        "en": {
+          "title": "Dancing Families: “ContaKids – family bonding classes” Monika Węgrzynowicz",
+          "description": "Dancing Families: “ContaKids – family bonding classes” Monika Węgrzynowicz\n\n**workshop for families with children aged 1.5–5 years**\n\nContakids is a movement-based bonding class built on the idea of using physical contact to develop a deeper form of communication between adults and children. Through working with body movement, children can develop their motor skills and self-confidence, while parents/caregivers build trust in themselves and in the child.\n\nled by – **Monika Węgrzynowicz**\n\nWe recommend wearing comfortable clothes that won’t restrict movement, and that can be worn without socks.\n\n**Read more and see the ROZTAŃCZONE RODZINY workshop schedule <click>**\n\n                        Sunday, 29.11.2026, KCC Studio\n                        "
+        },
+        "uk": {
+          "title": "Розтанцьовані родини: «ContaKids – сімейні заняття для зміцнення близькості» Моніка Венгжинович",
+          "description": "Розтанцьовані родини: «ContaKids – сімейні заняття для зміцнення близькості» Моніка Венгжинович\n\n**майстер-клас  для сімей із дітьми віком 1,5 – 5 років**\n\nContakids — це рухові заняття для зміцнення близькості, що ґрунтуються на ідеї використання фізичного контакту для розвитку глибшої форми спілкування між дорослими та дітьми. Завдяки роботі з рухами тіла дитина може розвивати свої моторні навички та впевненість у собі, а батьки/опікуни — будувати довіру як до себе, так і до дитини.\n\nведе — **Моніка Венгжинович**\n\nРекомендуємо одягнути зручний одяг, який не сковуватиме рухів, і за бажанням зняти шкарпетки.\n\n**Читайте більше, дізнайтеся розклад майстер-класів РОЗТАНЦЬОВАНІ РОДИНИ <натисніть>**\n\n                        Неділя, 29.11.2026, Studio KCC\n                        "
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Nowa Huta",
+      "updated_at": "2026-11-29T15:35:28.327851+00:00"
+    },
+    "w-krainie-dzieci-cej-wyobra-ni-widowisko-muzyczne-dla-rodzin-2026-11-29T11:00:00+01:00": {
+      "title": "W Krainie Dziecięcej Wyobraźni – widowisko muzyczne dla rodzin",
+      "date": "2026-11-29T11:00:00+01:00",
+      "end_date": "2026-11-29T11:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "**Zapraszamy na niezwykły, rodzinny koncert, który zabierze dzieci i dorosłych w magiczną podróż do świata ukochanych bajek! Największe muzyczne przeboje, barwne postacie, wspólne śpiewanie i taniec sprawią, że będzie to wyjątkowe spotkanie pełne radości, emocji i niezapomnianych wrażeń.\n\nWydarzenie rekomendowane dla dzieci od 3. roku życia.**\n\n**„W Krainie Dziecięcej Wyobraźni”** to pełne kolorów, muzyki i pozytywnej energii widowisko dla całej rodziny. Podczas koncertu usłyszymy znane i lubiane piosenki z filmów animowanych Disney'a i innych popularnych bajek, a wśród nich utwory z takich produkcji jak Mała Syrenka, Aladyn, Kraina Lodu, Vaiana, Pocahontas czy Król Lew.\n\nMuzyczne występy połączą się ze wspólną zabawą i interakcją z publicznością. Na najmłodszych czekają animacje, konkursy, tańce oraz spotkania z bajkowymi bohaterami. Całość dopełnią widowiskowe efekty specjalne, takie jak bańki mydlane i śnieżna zamieć, które wprowadzą uczestników w wyjątkową atmosferę.\n\nTo pełne radości i muzycznych emocji widowisko, które pozwoli dzieciom zanurzyć się w świecie ulubionych bajek, a dorosłym przypomni melodie towarzyszące im od lat.\n\n**Duo Performance** tworzą Monika Biederman-Pers i Piotr Karzełek – wokaliści, którzy zapraszają publiczność do świata pełnego muzycznych emocji i znanych bajkowych melodii.\n\n**Monika Biederman-Pers** – wokal\n**Piotr Karzełek** – wokal\n**Izabela Zbiega** – prowadzenie wydarzenia, animacje, konkursy i zabawy z dziećmi\n\nPołączenie muzycznych występów z angażującymi animacjami sprawia, że mali widzowie nie są jedynie publicznością, ale stają się częścią bajkowego widowiska.",
+      "image": null,
+      "location": {
+        "name": "Klub Płaszów",
+        "address": "Gumniska 32",
+        "district": "Podgórze"
+      },
+      "url": "https://www.ckpodgorza.pl/oferta/wydarzenie/w-krainie-dzieciecej-wyobrazni-bajkowy-koncert-pelen-muzyki-i-magii",
+      "source": "ckpodgorza.pl",
+      "scrapped_url": "https://www.ckpodgorza.pl/oferta/wydarzenie/w-krainie-dzieciecej-wyobrazni-bajkowy-koncert-pelen-muzyki-i-magii",
+      "scrapped_timestamp": "2026-11-29T15:28:00.997693+00:00",
+      "category": "Music & Dance",
+      "additional_categories": [
+        "Family Fun"
+      ],
+      "age_range": {
+        "min": 3,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "W Krainie Dziecięcej Wyobraźni – widowisko muzyczne dla rodzin",
+          "description": "**Zapraszamy na niezwykły, rodzinny koncert, który zabierze dzieci i dorosłych w magiczną podróż do świata ukochanych bajek! Największe muzyczne przeboje, barwne postacie, wspólne śpiewanie i taniec sprawią, że będzie to wyjątkowe spotkanie pełne radości, emocji i niezapomnianych wrażeń.\n\nWydarzenie rekomendowane dla dzieci od 3. roku życia.**\n\n**„W Krainie Dziecięcej Wyobraźni”** to pełne kolorów, muzyki i pozytywnej energii widowisko dla całej rodziny. Podczas koncertu usłyszymy znane i lubiane piosenki z filmów animowanych Disney'a i innych popularnych bajek, a wśród nich utwory z takich produkcji jak Mała Syrenka, Aladyn, Kraina Lodu, Vaiana, Pocahontas czy Król Lew.\n\nMuzyczne występy połączą się ze wspólną zabawą i interakcją z publicznością. Na najmłodszych czekają animacje, konkursy, tańce oraz spotkania z bajkowymi bohaterami. Całość dopełnią widowiskowe efekty specjalne, takie jak bańki mydlane i śnieżna zamieć, które wprowadzą uczestników w wyjątkową atmosferę.\n\nTo pełne radości i muzycznych emocji widowisko, które pozwoli dzieciom zanurzyć się w świecie ulubionych bajek, a dorosłym przypomni melodie towarzyszące im od lat.\n\n**Duo Performance** tworzą Monika Biederman-Pers i Piotr Karzełek – wokaliści, którzy zapraszają publiczność do świata pełnego muzycznych emocji i znanych bajkowych melodii.\n\n**Monika Biederman-Pers** – wokal\n**Piotr Karzełek** – wokal\n**Izabela Zbiega** – prowadzenie wydarzenia, animacje, konkursy i zabawy z dziećmi\n\nPołączenie muzycznych występów z angażującymi animacjami sprawia, że mali widzowie nie są jedynie publicznością, ale stają się częścią bajkowego widowiska."
+        },
+        "en": {
+          "title": "In the Land of Children's Imagination – a musical show for families",
+          "description": "**Join us for an extraordinary family concert that will take children and adults on a magical journey into the world of their favorite fairy tales! The biggest musical hits, colorful characters, sing-alongs and dancing will make this a special gathering full of joy, emotion and unforgettable experiences.\n\nRecommended for children aged 3 and up.**\n\n**“In the Land of Children's Imagination”** is a colorful, music-filled show bursting with positive energy for the whole family. During the concert, we’ll hear well-known and much-loved songs from Disney animated films and other popular fairy tales, including songs from productions such as The Little Mermaid, Aladdin, Frozen, Moana, Pocahontas and The Lion King.\n\nThe musical performances will be combined with fun activities and interaction with the audience. The youngest audience members can look forward to activities, contests"
+        },
+        "uk": {
+          "title": "У Країні Дитячої Уяви – музичне шоу для родин",
+          "description": "**Запрошуємо на незвичайний сімейний концерт, який поведе дітей і дорослих у чарівну подорож до світу улюблених казок! Найбільші музичні хіти, яскраві персонажі, спільний спів і танці зроблять цю зустріч особливою — сповненою радості, емоцій і незабутніх вражень.\n\nЗахід рекомендовано для дітей від 3 років.**\n\n**«У Країні Дитячої Уяви»** — це сповнене барв, музики та позитивної енергії шоу для всієї родини. Під час концерту ми почуємо відомі й улюблені пісні з анімаційних фільмів Disney та інших популярних казок, зокрема композиції з таких стрічок, як «Русалонька», «Аладдін», «Крижане серце», «Ваяна», «Покахонтас» і «Король Лев».\n\nМузичні виступи поєднаються зі спільними розвагами та взаємодією з глядачами. На наймолодших чекають анімаційні забави, конкурси"
+        }
+      },
+      "admission": {
+        "is_free": false,
+        "ticket_url": "https://bilety.io/3cyF2"
+      },
+      "district": "Podgórze",
+      "updated_at": "2026-11-29T15:35:28.327880+00:00"
+    },
+    "bal-andrzejkowy-dla-dzieci-1-5-lat-2026-11-29T14:00:00+01:00": {
+      "title": "Bal andrzejkowy dla dzieci (1-5 lat)",
+      "date": "2026-11-29T14:00:00+01:00",
+      "end_date": "2026-11-29T14:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **29 listopada (niedz.), 14:00-15:30** **– 1-5 lat**\n\n**Sala Teatralna (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nKażde magiczne przebranie sprawdzi się podczas naszego balu dla najmłodszych. Prócz tańców przygotowaliśmy gry i zabawy integracyjne, falę z chusty animacyjnej, dziecięcą zumbę i minidisco. Tematyczne przebrania u opiekunów także będą mile widziane!\n\n**Prowadzenie:** Monika Lisak (Move Art)\n\n**Bilety:** 30 zł / dziecko (opiekun gratis); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2\n\n**Informacje:**  12 422 08 14 w. 16, wiktoria.jez@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3721/zajawki/normal_e9de6ea5f8e1ded3fed81943d705d484858f0a32.jpg",
+      "location": {
+        "name": "Krakowskie Forum Kultury ul. Mikołajska 2 Krakowskie Forum Kultury Mikołajska 2",
+        "district": "Stare Miasto"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3721-bal_andrzejkowy_dla_dzieci_1_5_lat-szczegoly-45341.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3721-bal_andrzejkowy_dla_dzieci_1_5_lat-szczegoly-45341.html",
+      "scrapped_timestamp": "2026-11-29T15:28:09.601148+00:00",
+      "category": "Family Fun",
+      "additional_categories": [
+        "Music & Dance",
+        "Games"
+      ],
+      "age_range": {
+        "min": 1,
+        "max": 5
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Bal andrzejkowy dla dzieci (1-5 lat)",
+          "description": "• **29 listopada (niedz.), 14:00-15:30** **– 1-5 lat**\n\n**Sala Teatralna (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nKażde magiczne przebranie sprawdzi się podczas naszego balu dla najmłodszych. Prócz tańców przygotowaliśmy gry i zabawy integracyjne, falę z chusty animacyjnej, dziecięcą zumbę i minidisco. Tematyczne przebrania u opiekunów także będą mile widziane!\n\n**Prowadzenie:** Monika Lisak (Move Art)\n\n**Bilety:** 30 zł / dziecko (opiekun gratis); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2\n\n**Informacje:**  12 422 08 14 w. 16, wiktoria.jez@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "St Andrew’s Eve Ball for Children (ages 1–5)",
+          "description": "• **November 29 (Sun.), 14:00-15:30** **– ages 1–5**\n\n**Theatre Hall (2nd floor, no elevator), KFK, 2 Mikołajska St.**\n\nAny magical costume will be perfect for our ball for the youngest children. In addition to dancing, we’ve prepared games and activities to help everyone get to know each other, a wave with a play parachute, kids’ Zumba, and a mini disco. Themed costumes for accompanying adults are also very welcome!\n\n**Instructor:** Monika Lisak (Move Art)\n\n**Tickets:** PLN 30 / child (accompanying adult free); bilety.krakowskieforum.pl or KFK, 2 Mikołajska St.\n\n**Information:**  12 422 08 14 ext. 16, wiktoria.jez@krakowskieforum.pl\n\nThe rules and regulations for classes and events are available on the Krakow Cultural Forum website under Rules and Procedures."
+        },
+        "uk": {
+          "title": "Андріївський бал для дітей (1-5 років)",
+          "description": "• **29 листопада (нд.), 14:00-15:30** **– 1-5 років**\n\n**Театральна зала (II поверх, без ліфта), KFK, вул. Міколайська, 2**\n\nБудь-який чарівний костюм стане у пригоді на нашому балі для найменших. Окрім танців, ми підготували ігри та розваги для знайомства й спілкування, хвилю з анімаційною хусткою, дитячу зумбу та міні-дискотеку. Тематичні костюми супроводжувачів також будуть дуже доречними!\n\n**Ведуча:** Моніка Лісак (Move Art)\n\n**Квитки:** 30 zł / дитина (супроводжувач безкоштовно); bilety.krakowskieforum.pl або KFK, вул. Міколайська, 2\n\n**Інформація:**  12 422 08 14 в. 16, wiktoria.jez@krakowskieforum.pl\n\nПравила занять і заходів розміщені на сайті Краківського форуму культури в розділі «Правила та процедури»."
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.327898+00:00"
+    },
+    "bal-andrzejkowy-dla-dzieci-6-10-lat-2026-11-29T16:00:00+01:00": {
+      "title": "Bal andrzejkowy dla dzieci (6-10 lat)",
+      "date": "2026-11-29T16:00:00+01:00",
+      "end_date": "2026-11-29T16:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **29 listopada (niedz.), 16:00-17:30** **– 6-10 lat**\n\n**Sala Teatralna (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nKażde magiczne przebranie sprawdzi się podczas naszego balu dla najmłodszych. Prócz tańców przygotowaliśmy gry i zabawy integracyjne, falę z chusty animacyjnej, dziecięcą zumbę i minidisco. Tematyczne przebrania u opiekunów także będą mile widziane!\n\n**Prowadzenie:** Monika Lisak (Move Art)\n\n**Bilety:** 30 zł / dziecko (opiekun gratis); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2\n\n**Informacje:**  12 422 08 14 w. 16, wiktoria.jez@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3722/zajawki/normal_e9de6ea5f8e1ded3fed81943d705d484858f0a32.jpg",
+      "location": {
+        "name": "Krakowskie Forum Kultury ul. Mikołajska 2 Krakowskie Forum Kultury Mikołajska 2",
+        "district": "Stare Miasto"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3722-bal_andrzejkowy_dla_dzieci_6_10_lat-szczegoly-45334.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3722-bal_andrzejkowy_dla_dzieci_6_10_lat-szczegoly-45334.html",
+      "scrapped_timestamp": "2026-11-29T15:28:20.560777+00:00",
+      "category": "Family Fun",
+      "additional_categories": [
+        "Music & Dance",
+        "Games"
+      ],
+      "age_range": {
+        "min": 6,
+        "max": 10
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Bal andrzejkowy dla dzieci (6-10 lat)",
+          "description": "• **29 listopada (niedz.), 16:00-17:30** **– 6-10 lat**\n\n**Sala Teatralna (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nKażde magiczne przebranie sprawdzi się podczas naszego balu dla najmłodszych. Prócz tańców przygotowaliśmy gry i zabawy integracyjne, falę z chusty animacyjnej, dziecięcą zumbę i minidisco. Tematyczne przebrania u opiekunów także będą mile widziane!\n\n**Prowadzenie:** Monika Lisak (Move Art)\n\n**Bilety:** 30 zł / dziecko (opiekun gratis); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2\n\n**Informacje:**  12 422 08 14 w. 16, wiktoria.jez@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "St Andrew’s Eve Ball for Children (ages 6–10)",
+          "description": "• **November 29 (Sun.), 4:00–5:30 p.m.** **– ages 6–10**\n\n**Theater Room (2nd floor, no elevator), KFK, 2 Mikołajska Street**\n\nEvery magical costume will be perfect for our ball for the little ones. In addition to dancing, we’ve prepared games and activities to help everyone get to know each other, a wave with an activity parachute, kids’ Zumba, and a mini disco. Themed costumes for caregivers are also very welcome!\n\n**Led by:** Monika Lisak (Move Art)\n\n**Tickets:** 30 PLN / child (caregiver free); bilety.krakowskieforum.pl or KFK, 2 Mikołajska Street\n\n**Information:**  12 422 08 14 ext. 16, wiktoria.jez@krakowskieforum.pl\n\nThe rules for classes and events are available on the Krakow Forum of Culture website under Rules and Procedures."
+        },
+        "uk": {
+          "title": "Андріївський бал для дітей (6–10 років)",
+          "description": "• **29 листопада (нед.), 16:00-17:30** **– 6-10 років**\n\n**Театральна зала (II поверх, ліфта немає), KFK, вул. Миколайська, 2**\n\nБудь-яке чарівне вбрання пасуватиме для нашого балу для найменших. Окрім танців, ми підготували ігри та розваги для знайомства, хвилю з анімаційним парашутом, дитячу зумбу та міні-дискотеку. Тематичні костюми супроводжувачів також будуть доречними!\n\n**Ведуча:** Monika Lisak (Move Art)\n\n**Квитки:** 30 zł / дитина (супроводжувач безкоштовно); bilety.krakowskieforum.pl або KFK, вул. Миколайська, 2\n\n**Інформація:**  12 422 08 14 доб. 16, wiktoria.jez@krakowskieforum.pl\n\nПравила занять і заходів розміщено на сайті Krakowskiego Forum Kultury у розділі Regulaminy i procedury."
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.327914+00:00"
+    },
+    "gier-strategicznych-2026-12-11T16:00:00+01:00": {
+      "title": "Gier Strategicznych",
+      "date": "2026-12-11T16:00:00+01:00",
+      "end_date": "2026-12-11T16:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **3, 4, 10, 11, 17, 18, 21 grudnia 2026 (czw.-pt.), 16:00-21:30**\n\n**Klub Strych, ul. Masarska 14**\n\nNajlepsze są bitwy rozgrywane w wyobraźni! Członkowie Koła kolekcjonują miniaturowe armie, za pomocą których toczą bitwy według określonych zasad, przeistaczając się na kilka godzin w dowódców-generałów. Oprócz brania udziału w rozgrywkach malują miniaturowe figurki, wykonują makiety i scenerie do różnych systemów.\n\nKoło organizuje również turnieje i cykliczne imprezy – ligi gier strategicznych. Grający rywalizują o miano najlepszego stratega, jednocześnie podnosząc kwalifikacje strategiczne i ucząc się od siebie nawzajem nowych taktyk. Klubowicze biorą udział w wielu ogólnopolskich i międzynarodowych turniejach, często zajmując wysokie miejsca w klasyfikacji.\n\n**Wstęp:** 4 zł, płatne przed spotkaniem\n\n**Informacje:** 12 421 89 92, klub.strych@krakowskieforum.pl\n\n**Uwaga!** Klub Strych umiejscowiony jest na drugim piętrze budynku bez windy.\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3840/zajawki/normal_c57597a8ae6219342d8c02c71eb82ffaaeaee754.jpg",
+      "location": {
+        "name": "Klub Strych ul. Masarska 14",
+        "district": "Stare Miasto"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3840-gier_strategicznych-szczegoly-45393.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3840-gier_strategicznych-szczegoly-45393.html",
+      "scrapped_timestamp": "2026-11-29T15:32:12.482876+00:00",
+      "category": "Games",
+      "age_range": {
+        "min": 3,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Gier Strategicznych",
+          "description": "• **3, 4, 10, 11, 17, 18, 21 grudnia 2026 (czw.-pt.), 16:00-21:30**\n\n**Klub Strych, ul. Masarska 14**\n\nNajlepsze są bitwy rozgrywane w wyobraźni! Członkowie Koła kolekcjonują miniaturowe armie, za pomocą których toczą bitwy według określonych zasad, przeistaczając się na kilka godzin w dowódców-generałów. Oprócz brania udziału w rozgrywkach malują miniaturowe figurki, wykonują makiety i scenerie do różnych systemów.\n\nKoło organizuje również turnieje i cykliczne imprezy – ligi gier strategicznych. Grający rywalizują o miano najlepszego stratega, jednocześnie podnosząc kwalifikacje strategiczne i ucząc się od siebie nawzajem nowych taktyk. Klubowicze biorą udział w wielu ogólnopolskich i międzynarodowych turniejach, często zajmując wysokie miejsca w klasyfikacji.\n\n**Wstęp:** 4 zł, płatne przed spotkaniem\n\n**Informacje:** 12 421 89 92, klub.strych@krakowskieforum.pl\n\n**Uwaga!** Klub Strych umiejscowiony jest na drugim piętrze budynku bez windy.\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "Strategic Games",
+          "description": "• **3, 4, 10, 11, 17, 18, 21 December 2026 (Thu.-Fri.), 16:00-21:30**\n\n**Strych Club, 14 Masarska St.**\n\nThe best battles are fought in the imagination! Members of the club collect miniature armies, which they use to fight battles according to specific rules, transforming themselves into commander-generals for a few hours. In addition to taking part in games, they paint miniature figures and create models and scenery for various systems.\n\nThe club also organizes tournaments and regular events—strategic game leagues. Players compete for the title of best strategist, while improving their strategic skills and learning new tactics from one another. Club members take part in many national and international tournaments, often achieving high rankings.\n\n**Admission:** PLN 4, payable at..."
+        },
+        "uk": {
+          "title": "Стратегічних ігор",
+          "description": "• **3, 4, 10, 11, 17, 18, 21 грудня 2026 (чт.-пт.), 16:00-21:30**\n\n**Клуб «Стрих», вул. Масарська, 14**\n\nНайкращі битви відбуваються в уяві! Члени клубу колекціонують мініатюрні армії, за допомогою яких ведуть битви за визначеними правилами, на кілька годин перетворюючись на командирів-генералів. Окрім участі в іграх, вони розфарбовують мініатюрні фігурки, створюють макети та декорації для різних систем.\n\nКлуб також організовує турніри та регулярні заходи — ліги зі стратегічних ігор. Гравці змагаються за звання найкращого стратега, водночас підвищуючи свій стратегічний рівень і навчаючись одне в одного нових тактик. Члени клубу беруть участь у багатьох всеукраїнських і міжнародних турнірах, часто посідаючи високі місця в рейтингу.\n\n**Вхід:** 4 злотих, оплата при"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.327929+00:00"
+    },
+    "rodzinne-muzykowanie-2-4-lata-grudzie-2026-12-12T10:00:00+01:00": {
+      "title": "Rodzinne muzykowanie (2-4 lata) – grudzień",
+      "date": "2026-12-12T10:00:00+01:00",
+      "end_date": "2026-12-12T10:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **12 grudnia (sob.), 10:00-11:00**\n\n**Sala Lustrzana (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nPoprzez taniec, zabawy rytmiczne, muzyczne zagadki oraz wspólne granie dzieci rozwijają wyobraźnię, poczucie rytmu, wrażliwość na dźwięki i umiejętność współpracy.\n\nW krainie zimowych brzmień usłyszymy, jak wirują śnieżynki, skrzypi śnieg i wieje mroźny wiatr, a następnie spróbujemy odtworzyć te odgłosy za pomocą instrumentów, ruchu i śpiewu. W tej radosnej zabawie nie zabraknie również zimowych piosenek.\n\nTo wspaniały czas wspólnej zabawy dla dzieci i opiekunów!\n\n**Prowadzenie:** Zuzanna Klekocińska\n\n**Bilety:** 60 zł / bilet rodzinny (do 3 osób); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2. UWAGA, w zajęciach musi uczestniczyć opiekun!\n\n**Informacje:** 12 422 08 14 w. 23, magdalena.smolinska@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3805/zajawki/normal_8b54f8f700b761e9c58248f43e489af02079b01a.jpg",
+      "location": {
+        "name": "Krakowskie Forum Kultury ul. Mikołajska 2 Krakowskie Forum Kultury Mikołajska 2",
+        "district": "Stare Miasto"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3805-rodzinne_muzykowanie_2_4_lata_grudzien-szczegoly-45017.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3805-rodzinne_muzykowanie_2_4_lata_grudzien-szczegoly-45017.html",
+      "scrapped_timestamp": "2026-11-29T15:32:45.600524+00:00",
+      "category": "Music & Dance",
+      "additional_categories": [
+        "Family Fun"
+      ],
+      "age_range": {
+        "min": 2,
+        "max": 4
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Rodzinne muzykowanie (2-4 lata) – grudzień",
+          "description": "• **12 grudnia (sob.), 10:00-11:00**\n\n**Sala Lustrzana (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nPoprzez taniec, zabawy rytmiczne, muzyczne zagadki oraz wspólne granie dzieci rozwijają wyobraźnię, poczucie rytmu, wrażliwość na dźwięki i umiejętność współpracy.\n\nW krainie zimowych brzmień usłyszymy, jak wirują śnieżynki, skrzypi śnieg i wieje mroźny wiatr, a następnie spróbujemy odtworzyć te odgłosy za pomocą instrumentów, ruchu i śpiewu. W tej radosnej zabawie nie zabraknie również zimowych piosenek.\n\nTo wspaniały czas wspólnej zabawy dla dzieci i opiekunów!\n\n**Prowadzenie:** Zuzanna Klekocińska\n\n**Bilety:** 60 zł / bilet rodzinny (do 3 osób); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2. UWAGA, w zajęciach musi uczestniczyć opiekun!\n\n**Informacje:** 12 422 08 14 w. 23, magdalena.smolinska@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "Family Music-Making (ages 2–4) – December",
+          "description": "• **12 December (Sat.), 10:00-11:00**\n\n**Mirror Room (2nd floor, no elevator), KFK, 2 Mikołajska St.**\n\nThrough dance, rhythmic games, musical puzzles and playing music together, children develop their imagination, sense of rhythm, sensitivity to sounds and ability to cooperate.\n\nIn the land of winter sounds, we’ll hear snowflakes swirling, snow crunching and a frosty wind blowing, then try to recreate these sounds using instruments, movement and singing. This joyful activity will also feature winter songs.\n\nIt’s a wonderful time for children and caregivers to have fun together!\n\n**Led by:** Zuzanna Klekocińska\n\n**Tickets:** 60 PLN / family ticket (up to 3 people); bilety.krakowskieforum.pl or KFK, 2 Mikołajska St. PLEASE NOTE: a caregiver must take part in the activity!\n\n**Information:** 12 422 08 14 ext. 23, magdal"
+        },
+        "uk": {
+          "title": "Родинне музикування (2–4 роки) – грудень",
+          "description": "• **12 грудня (сб.), 10:00-11:00**\n\n**Дзеркальна зала (2-й поверх без ліфта), KFK, вул. Миколайська, 2**\n\nЗа допомогою танцю, ритмічних ігор, музичних загадок та спільного музикування діти розвивають уяву, відчуття ритму, чутливість до звуків і вміння співпрацювати.\n\nУ країні зимових звучань ми почуємо, як кружляють сніжинки, рипить сніг і дме морозний вітер, а потім спробуємо відтворити ці звуки за допомогою інструментів, руху та співу. У цій радісній розвазі також не бракуватиме зимових пісень.\n\nЦе чудовий час для спільних розваг дітей і дорослих, які їх супроводжують!\n\n**Ведуча:** Зузанна Клекоцінська\n\n**Квитки:** 60 злотих / сімейний квиток (до 3 осіб); bilety.krakowskieforum.pl або KFK, вул. Миколайська, 2. УВАГА: у занятті обов’язково має брати участь дорослий!\n\n**Інформація:** 12 422 08 14 вн. 23, magdal"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.327947+00:00"
+    },
+    "kreatywna-rodzinka-grudzie-2026-12-12T10:30:00+01:00": {
+      "title": "Kreatywna Rodzinka – grudzień",
+      "date": "2026-12-12T10:30:00+01:00",
+      "end_date": "2026-12-12T10:30:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **12 grudnia (sob.), 10:30-12:00**\n\n**Klub Olsza, ul. Stanisława ze Skalbmierza  7**\n\nCykl comiesięcznych spotkań w Klubie Olsza. Naszym celem jest tworzenie twórczej przestrzeni dla całych rodzin – miejsca, w którym powstają małe-wielkie dzieła, w którym łapiemy ulotne chwile i cieszymy się ze wspólnych momentów, a wszystko to podczas warsztatów rękodzielniczych.\n\nA w grudniu… Pucułowate krasnale z długimi, białymi brodami i wysokimi, spiczastymi czapkami, zazwyczaj ubrane w kubraczki o czerwonym kolorze… W skrócie - świąteczne skrzaty. Stwórzcie własnoręcznie swoje i zaproście je do domu - z pewnością wprowadzą do wnętrz bożonarodzeniowy klimat!\n\nOderwij się od codziennych zajęć i poznaj kreatywnych ludzi z Twojego sąsiedztwa.\nStwórzmy razem coś pięknego!\n\n**Bilety:** 40 zł / bilet rodzinny (do 3 osób); bilety.krakowskieforum.pl lub Klub Olsza\n\n**Informacje:** 518 267 587, klub.olsza@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3838/zajawki/normal_9615c0d3455dd80116e154a2e47d91c10b6aee6c.jpg",
+      "location": {
+        "name": "Klub Olsza Stanisława ze Skalbmierza 7",
+        "district": "Prądnik Czerwony"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3838-kreatywna_rodzinka_grudzien-szczegoly-45345.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3838-kreatywna_rodzinka_grudzien-szczegoly-45345.html",
+      "scrapped_timestamp": "2026-11-29T15:33:05.106331+00:00",
+      "category": "Workshops",
+      "additional_categories": [
+        "Family Fun"
+      ],
+      "age_range": {
+        "min": 3,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Kreatywna Rodzinka – grudzień",
+          "description": "• **12 grudnia (sob.), 10:30-12:00**\n\n**Klub Olsza, ul. Stanisława ze Skalbmierza  7**\n\nCykl comiesięcznych spotkań w Klubie Olsza. Naszym celem jest tworzenie twórczej przestrzeni dla całych rodzin – miejsca, w którym powstają małe-wielkie dzieła, w którym łapiemy ulotne chwile i cieszymy się ze wspólnych momentów, a wszystko to podczas warsztatów rękodzielniczych.\n\nA w grudniu… Pucułowate krasnale z długimi, białymi brodami i wysokimi, spiczastymi czapkami, zazwyczaj ubrane w kubraczki o czerwonym kolorze… W skrócie - świąteczne skrzaty. Stwórzcie własnoręcznie swoje i zaproście je do domu - z pewnością wprowadzą do wnętrz bożonarodzeniowy klimat!\n\nOderwij się od codziennych zajęć i poznaj kreatywnych ludzi z Twojego sąsiedztwa.\nStwórzmy razem coś pięknego!\n\n**Bilety:** 40 zł / bilet rodzinny (do 3 osób); bilety.krakowskieforum.pl lub Klub Olsza\n\n**Informacje:** 518 267 587, klub.olsza@krakowskieforum.pl\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "Creative Family – December",
+          "description": "• **12 December (Sat.), 10:30-12:00**\n\n**Klub Olsza, 7 Stanisława ze Skalbmierza Street**\n\nA series of monthly gatherings at Klub Olsza. Our aim is to create a creative space for the whole family—a place where little masterpieces come to life, where we capture fleeting moments and enjoy spending time together, all while taking part in arts and crafts workshops.\n\nAnd in December… Plump gnomes with long, white beards and tall, pointed hats, usually dressed in little red coats… In short—Christmas gnomes. Make your own by hand and invite them into your home—they’re sure to bring a festive Christmas atmosphere to your interiors!\n\nTake a break from your daily routine and meet creative people from your neighbourhood.\nLet’s create something beautiful together!\n\n**Tickets:** 40 PLN / family ticket"
+        },
+        "uk": {
+          "title": "Творча родина – грудень",
+          "description": "• **12 грудня (сб.), 10:30-12:00**\n\n**Клуб Ольша, вул. Станіслава зі Скальбмежа  7**\n\nЩомісячні зустрічі в клубі «Ольша». Наша мета — створити творчий простір для цілих родин — місце, де народжуються маленькі-великі шедеври, де ми ловимо миттєві миті й радіємо спільним моментам, і все це — під час майстер-класів із рукоділля.\n\nА в грудні… Пухкенькі гноми з довгими білими бородами й високими гостроверхими шапками, зазвичай одягнені в червоні каптани… Коротко кажучи — різдвяні ельфи. Створіть власноруч своїх і запросіть їх додому — вони неодмінно принесуть у вашу оселю різдвяний настрій!\n\nВідволічіться від щоденних справ і познайомтеся з творчими людьми зі свого району.\nСтворімо разом щось прекрасне!\n\n**Квитки:** 40 злотих / сімейний квиток"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Prądnik Czerwony",
+      "updated_at": "2026-11-29T15:35:28.327961+00:00"
+    },
+    "koncerty-niadaniowe-w-klubie-malwa-gershwin-derwid-2026-12-12T11:00:00+01:00": {
+      "title": "Koncerty śniadaniowe w Klubie Malwa | Gershwin & Derwid",
+      "date": "2026-12-12T11:00:00+01:00",
+      "end_date": "2026-12-12T11:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **12 grudnia (sob.), 11:00-12:00**\n\nSpotkanie amerykańskich standardów jazzowych z polską piosenką lat 50. w kameralnym składzie: głos, fortepian i instrumenty perkusyjne. Program łączy twórczość George’a Gershwina z piosenkami Witolda Lutosławskiego pisanymi pod pseudonimem Derwid. To okazja, by usłyszeć znane jazzowe melodie i odkryć lżejszą, mniej znaną stronę jednego z najwybitniejszych polskich kompozytorów. Całość utrzymana jest w klimacie retro, pełnym melodyjności, rytmu i uroku dawnej piosenki.\n\n**Wykonanie:** Wiktoria Zawistowska – mezzosopran, Ewa Markuszewska – fortepian, Rafał Tyliba – instrumenty perkusyjne\n\n**Bilety:** 15 zł; bilety.krakowskieforum.pl, Klub Malwa, ul. Dobrego Pasterza 6, lub KFK, ul. Mikołajska 2. Zniżka 50% dla posiadaczy Karty Krakowskiej (bilet ulgowy).\n\n**Spotkajmy się w kulturze – projekt integracji lokalnej. Projekt finansowany z budżetu Gminy Miejskiej Kraków.**",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3835/zajawki/normal_f121e451cc5a9d6b0ba969b86fdd11c68457a2d9.jpg",
+      "location": {
+        "name": "Klub Malwa Dobrego Pasterza 6",
+        "district": "Prądnik Czerwony"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3835-koncerty_sniadaniowe_w_klubie_malwa-szczegoly-45195.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3835-koncerty_sniadaniowe_w_klubie_malwa-szczegoly-45195.html",
+      "scrapped_timestamp": "2026-11-29T15:33:15.041008+00:00",
+      "category": "Music & Dance",
+      "age_range": {
+        "min": 3,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Koncerty śniadaniowe w Klubie Malwa | Gershwin & Derwid",
+          "description": "• **12 grudnia (sob.), 11:00-12:00**\n\nSpotkanie amerykańskich standardów jazzowych z polską piosenką lat 50. w kameralnym składzie: głos, fortepian i instrumenty perkusyjne. Program łączy twórczość George’a Gershwina z piosenkami Witolda Lutosławskiego pisanymi pod pseudonimem Derwid. To okazja, by usłyszeć znane jazzowe melodie i odkryć lżejszą, mniej znaną stronę jednego z najwybitniejszych polskich kompozytorów. Całość utrzymana jest w klimacie retro, pełnym melodyjności, rytmu i uroku dawnej piosenki.\n\n**Wykonanie:** Wiktoria Zawistowska – mezzosopran, Ewa Markuszewska – fortepian, Rafał Tyliba – instrumenty perkusyjne\n\n**Bilety:** 15 zł; bilety.krakowskieforum.pl, Klub Malwa, ul. Dobrego Pasterza 6, lub KFK, ul. Mikołajska 2. Zniżka 50% dla posiadaczy Karty Krakowskiej (bilet ulgowy).\n\n**Spotkajmy się w kulturze – projekt integracji lokalnej. Projekt finansowany z budżetu Gminy Miejskiej Kraków.**"
+        },
+        "en": {
+          "title": "Breakfast Concerts at Malwa Club | Gershwin & Derwid",
+          "description": "• **December 12 (Sat.), 11:00-12:00**\n\nA meeting of American jazz standards and Polish songs of the 1950s in an intimate ensemble: voice, piano, and percussion. The program brings together the work of George Gershwin and songs by Witold Lutosławski, written under the pseudonym Derwid. It’s an opportunity to hear familiar jazz melodies and discover the lighter, lesser-known side of one of Poland’s greatest composers. The whole concert has a retro feel, full of melody, rhythm, and the charm of songs from a bygone era.\n\n**Performed by:** Wiktoria Zawistowska – mezzo-soprano, Ewa Markuszewska – piano, Rafał Tyliba – percussion\n\n**Tickets:** PLN 15; bilety.krakowskieforum.pl, Malwa Club, 6 Dobrego Pasterza St., or KFK, 2 Mikołajska St. 50% discount for Krakow Card holders (concession ticket)."
+        },
+        "uk": {
+          "title": "Сніданкові концерти у клубі Malwa | Гершвін і Дервід",
+          "description": "• **12 грудня (сб.), 11:00-12:00**\n\nЗустріч американських джазових стандартів із польською піснею 50-х років у камерному складі: вокал, фортепіано та ударні інструменти. Програма поєднує творчість Джорджа Гершвіна з піснями Вітольда Лютославського, написаними під псевдонімом Дервід. Це нагода почути відомі джазові мелодії та відкрити легший, менш відомий бік одного з найвидатніших польських композиторів. Усе витримано в ретро-стилі, сповненому мелодійності, ритму й чарівності старовинної пісні.\n\n**Виконання:** Вікторія Завістовська – мецо-сопрано, Ева Маркушевська – фортепіано, Рафал Тиліба – ударні інструменти\n\n**Квитки:** 15 zł; bilety.krakowskieforum.pl, клуб Malwa, вул. Dobrego Pasterza 6, або KFK, вул. Mikołajska 2. Знижка 50% для власників Краківської картки (пільговий квиток)."
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Prądnik Czerwony",
+      "updated_at": "2026-11-29T15:35:28.327979+00:00"
+    },
+    "animacyjne-czytanki-4-7-lat-dziadek-do-orzech-w-warsztaty-kreatywne-postaci-z-ba-ni-2026-12-12T11:45:00+01:00": {
+      "title": "Animacyjne czytanki (4-7 lat): Dziadek do orzechów | Warsztaty kreatywne: Postaci z baśni",
+      "date": "2026-12-12T11:45:00+01:00",
+      "end_date": "2026-12-12T11:45:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **12 grudnia (sob.), 11:45-13:00**\n\n**Sala Plastyczna, Sala Teatralna (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nW KFK pamiętamy o najmłodszych czytelnikach, a właściwie słuchaczach od lat 4 do 7.\n\nAnimacyjne czytanki to sposób przekazywania historii wykorzystujący elementy audiowizualne do poszerzenia pola wyobraźni najmłodszych czytelników. Interaktywna forma zaangażowania słuchaczy w opowiadanie fascynującej historii pomoże odkryć magię czytania, rozwinąć pasję do książek, ale i umiejętność koncentracji.\n\nPrzed Dziadkiem do orzechów dzieci przygotują kukiełki postaci z baśni, m.in. tytułowego bohatera – stworzone własnoręcznie rekwizyty ożyją w trakcie czytania.\n\n**Prowadzenie:** Aleksandra Sozańska – realizatorka w KFK, teatrolożka, animatorka kultury, w wolnych chwilach aktorka. Pasjonatka teatru, filmu i kultury żydowskiej. Sekretarz Zarządu Stowarzyszenia Teatrów Nieinstytucjonalnych STeN w Krakowie.\n\n**Ilustracja dźwiękowa:** Michał Wiśniowski – realizator w KFK, artysta dźwiękowy, wydawca, producent muzyczny.\n\n**Bilety:** 15 zł / dziecko (opiekun gratis!); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2.\n\n**Informacje:** 12 422 08 14 w. 21, aleksandra.sozanska@krakowskieforum.pl\n\nSpotkajmy się w kulturze – projekt integracji lokalnej. Projekt finansowany z budżetu Gminy Miejskiej Kraków.\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3804/zajawki/normal_b19405ce570847456f8e3ee6071e1b21bfcc9ca1.jpg",
+      "location": {
+        "name": "Krakowskie Forum Kultury ul. Mikołajska 2 Krakowskie Forum Kultury Mikołajska 2",
+        "district": "Stare Miasto"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3804-animacyjne_czytanki_4_7_lat_dziadek_do-szczegoly-45016.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3804-animacyjne_czytanki_4_7_lat_dziadek_do-szczegoly-45016.html",
+      "scrapped_timestamp": "2026-11-29T15:33:24.538849+00:00",
+      "category": "Storytime",
+      "additional_categories": [
+        "Workshops",
+        "Theater"
+      ],
+      "age_range": {
+        "min": 4,
+        "max": 7
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Animacyjne czytanki (4-7 lat): Dziadek do orzechów | Warsztaty kreatywne: Postaci z baśni",
+          "description": "• **12 grudnia (sob.), 11:45-13:00**\n\n**Sala Plastyczna, Sala Teatralna (II piętro bez windy), KFK, ul. Mikołajska 2**\n\nW KFK pamiętamy o najmłodszych czytelnikach, a właściwie słuchaczach od lat 4 do 7.\n\nAnimacyjne czytanki to sposób przekazywania historii wykorzystujący elementy audiowizualne do poszerzenia pola wyobraźni najmłodszych czytelników. Interaktywna forma zaangażowania słuchaczy w opowiadanie fascynującej historii pomoże odkryć magię czytania, rozwinąć pasję do książek, ale i umiejętność koncentracji.\n\nPrzed Dziadkiem do orzechów dzieci przygotują kukiełki postaci z baśni, m.in. tytułowego bohatera – stworzone własnoręcznie rekwizyty ożyją w trakcie czytania.\n\n**Prowadzenie:** Aleksandra Sozańska – realizatorka w KFK, teatrolożka, animatorka kultury, w wolnych chwilach aktorka. Pasjonatka teatru, filmu i kultury żydowskiej. Sekretarz Zarządu Stowarzyszenia Teatrów Nieinstytucjonalnych STeN w Krakowie.\n\n**Ilustracja dźwiękowa:** Michał Wiśniowski – realizator w KFK, artysta dźwiękowy, wydawca, producent muzyczny.\n\n**Bilety:** 15 zł / dziecko (opiekun gratis!); bilety.krakowskieforum.pl lub KFK, ul. Mikołajska 2.\n\n**Informacje:** 12 422 08 14 w. 21, aleksandra.sozanska@krakowskieforum.pl\n\nSpotkajmy się w kulturze – projekt integracji lokalnej. Projekt finansowany z budżetu Gminy Miejskiej Kraków.\n\nRegulamin zajęć i wydarzeń znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "Animated Story Readings (ages 4–7): The Nutcracker | Creative Workshop: Fairy-Tale Characters",
+          "description": "• **December 12 (Sat.), 11:45–13:00**\n\n**Art Room, Theatre Room (2nd floor, no elevator), KFK, 2 Mikołajska Street**\n\nAt KFK, we remember our youngest readers—or rather, listeners aged 4 to 7.\n\nAnimated story readings are a way of telling stories that uses audiovisual elements to expand the imagination of our youngest readers. The interactive format engages listeners in telling a fascinating story, helping them discover the magic of reading, develop a passion for books, and build their ability to concentrate.\n\nBefore The Nutcracker, children will prepare puppets of fairy-tale characters, including the title character—the props they make themselves will come to life during the reading.\n\n**Led by:** Aleksandra Sozańska – producer at KFK, theatre scholar, cultural animator, and actor in her free time"
+        },
+        "uk": {
+          "title": "Анімаційні читання (4–7 років): Лускунчик | Творчий майстер-клас: Казкові персонажі",
+          "description": "• **12 грудня (сб.), 11:45-13:00**\n\n**Мистецька зала, Театральна зала (II поверх без ліфта), KFK, вул. Міколайська, 2**\n\nУ KFK ми дбаємо про наймолодших читачів, а точніше, слухачів віком від 4 до 7 років.\n\nАнімаційні читання — це спосіб розповідати історії, використовуючи аудіовізуальні елементи, щоб розширити простір уяви наймолодших читачів. Інтерактивне залучення слухачів до розповіді захопливої історії допоможе відкрити магію читання, розвинути любов до книжок, а також уміння зосереджуватися.\n\nПеред читанням «Лускунчика» діти виготовлять ляльок-персонажів казок, зокрема головного героя — створені власноруч реквізити оживуть під час читання.\n\n**Веде:** Александра Созанська – постановниця в KFK, театрознавиця, культурна аніматорка, у вільний час — акторка"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.328001+00:00"
+    },
+    "koncerty-w-podworcu-rittmia-2026-12-12T18:00:00+01:00": {
+      "title": "Koncerty w podworcu | Rittmia",
+      "date": "2026-12-12T18:00:00+01:00",
+      "end_date": "2026-12-12T18:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "• **12 grudnia 2026, (sob.), 18:00**\n\n**Koncerty w podworcu**\n\n**Rittmia**\n\nRITTMIA to pięcioosobowy zespół tworzący autorską muzykę na styku współczesnego folku i etnopopu. W swoich piosenkach opowiada o ludziach i relacjach między nimi. Historie z codziennego życia inspirują teksty Małgorzaty Szybisty-Maj, a wspólnie tworzone aranżacje wydobywają emocje, które nie zawsze da się wyrazić słowami.\n\nWażnym źródłem inspiracji są dla zespołu także pieśni ludowe. Ich melodie i motywy RITTMIA dyskretnie wplata we własne utwory. Raz ludowa fraza pobrzmiewa w wokalu, innym razem można ją odnaleźć w partii jednego z instrumentów.\n\nWstęp wolny\n\nInformacje: Klub Kazimierz, tel. 12 421 57 86, klub.kazimierz@krakowskieforum.pl\n\n**Wydarzenie finansowane ze środków Rady Dzielnicy Pierwszej – Stare Miasto.**\n\nRegulamin zajęć znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury.",
+      "image": "https://krakowskieforum.pl/uploads/temp/kali/impr_3852/zajawki/normal_cc1f4664b0d6f6e36bc7cc433b8126406f051dcb.jpg",
+      "location": {
+        "name": "Klub Kazimierz Krakowska 13/17",
+        "district": "Stare Miasto"
+      },
+      "url": "https://krakowskieforum.pl/wydarzenie-3852-koncerty_w_podworcu_rittmia-szczegoly-45461.html",
+      "source": "krakowskieforum.pl",
+      "scrapped_url": "https://krakowskieforum.pl/wydarzenie-3852-koncerty_w_podworcu_rittmia-szczegoly-45461.html",
+      "scrapped_timestamp": "2026-11-29T15:33:35.280744+00:00",
+      "category": "Music & Dance",
+      "age_range": {
+        "min": 3,
+        "max": 12
+      },
+      "location_type": "outdoor",
+      "translations": {
+        "pl": {
+          "title": "Koncerty w podworcu | Rittmia",
+          "description": "• **12 grudnia 2026, (sob.), 18:00**\n\n**Koncerty w podworcu**\n\n**Rittmia**\n\nRITTMIA to pięcioosobowy zespół tworzący autorską muzykę na styku współczesnego folku i etnopopu. W swoich piosenkach opowiada o ludziach i relacjach między nimi. Historie z codziennego życia inspirują teksty Małgorzaty Szybisty-Maj, a wspólnie tworzone aranżacje wydobywają emocje, które nie zawsze da się wyrazić słowami.\n\nWażnym źródłem inspiracji są dla zespołu także pieśni ludowe. Ich melodie i motywy RITTMIA dyskretnie wplata we własne utwory. Raz ludowa fraza pobrzmiewa w wokalu, innym razem można ją odnaleźć w partii jednego z instrumentów.\n\nWstęp wolny\n\nInformacje: Klub Kazimierz, tel. 12 421 57 86, klub.kazimierz@krakowskieforum.pl\n\n**Wydarzenie finansowane ze środków Rady Dzielnicy Pierwszej – Stare Miasto.**\n\nRegulamin zajęć znajduje się na stronie Krakowskiego Forum Kultury w zakładce Regulaminy i procedury."
+        },
+        "en": {
+          "title": "Concerts in the Courtyard | Rittmia",
+          "description": "• **December 12, 2026 (Sat.), 18:00**\n\n**Concerts in the Courtyard**\n\n**Rittmia**\n\nRITTMIA is a five-member band creating original music at the crossroads of contemporary folk and ethno-pop. In their songs, they tell stories about people and the relationships between them. Stories from everyday life inspire Małgorzata Szybisty-Maj’s lyrics, while the arrangements they create together bring out emotions that cannot always be expressed in words.\n\nFolk songs are also an important source of inspiration for the band. RITTMIA subtly weaves their melodies and motifs into its own songs. Sometimes a folk phrase can be heard in the vocals; at other times, it can be found in the part played by one of the instruments.\n\nFree admission\n\nInformation: Klub Kazimierz, tel. 12 421 57 86, klub.kazimierz@krakowskieforum.pl\n\n**Event funded by the resources of the First District Council – Old Town"
+        },
+        "uk": {
+          "title": "Концерти у подвір’ї | Rittmia",
+          "description": "• **12 грудня 2026, (сб.), 18:00**\n\n**Концерти у подвір’ї**\n\n**Rittmia**\n\nRITTMIA — це п’ятиособовий гурт, що створює авторську музику на перетині сучасного фольку та етнопопу. У своїх піснях гурт розповідає про людей і стосунки між ними. Історії з повсякденного життя надихають на тексти Малґожати Шибісти-Май, а спільно створені аранжування передають емоції, які не завжди можна виразити словами.\n\nВажливим джерелом натхнення для гурту є також народні пісні. Їхні мелодії та мотиви RITTMIA ненав’язливо вплітає у власні твори. То народна фраза звучить у вокалі, то її можна віднайти в партії одного з інструментів.\n\nВхід вільний\n\nІнформація: Klub Kazimierz, тел. 12 421 57 86, klub.kazimierz@krakowskieforum.pl\n\n**Захід фінансується коштом Ради Першого району – Старе місто"
+        }
+      },
+      "admission": {
+        "is_free": true
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.328015+00:00"
+    },
+    "ostry-dy-ur-literacki-w-de-revolutionibus-books-2026-11-29T10:30:00+01:00": {
+      "title": "Ostry Dyżur Literacki w De Revolutionibus Books",
+      "date": "2026-11-29T10:30:00+01:00",
+      "end_date": "2026-11-29T10:30:00+01:00",
+      "startTimeKnown": true,
+      "url": "https://czasdzieci.pl/krakow/wydarzenia/id,14117687f.html",
+      "description": "**Kiedy: 29.11.2026 od godz. 10:30 do godz. 13:30\n\n\tGdzie:** **De Revolutionibus Books, ul.** **Rynek Podgórski 8 w Krakowie**\n\n**Drodzy Rodzice, Dziadkowie!**\n\n\tOstry Dyżur Literacki to uwielbiana akcja promująca czytelnictwo w zaskakującej happeningowej formie, utrzymującej balans pomiędzy zabawą a autorytetem eksperta. Skierowana głównie do dzieci do 12 roku życia i rodziców. W scenografii i konwencji gabinetu lekarskiego merytoryczni specjaliści literatury dla dzieci w kitlach lekarskich rekomendują wartościowe książki, indywidualnie dobrane do wieku i preferencji oraz dotychczasowych doświadczeń czytelniczych, ze szczególnym uwzględnieniem wartościowych nowości.\n\nTytuły książek i ich dawkowanie przepisywane są na receptach. Akcja ma za zadanie uzdrowić tych, którym wydaje się, że czytanie jest nudne i zarekomendować kolejne wartościowe tytuły dzieciom, które od książek nie stronią.\n\n**Młody Poszukiwaczu Przygód!**\n\nCzy zdarza się, że przy lekturach szkolnych wszystko Cię swędzi, oczy same Ci się zamykają i podejrzewasz, że masz uczulenie na nudne historie? Jeśli tak, przyjdź i odbierz receptę literacką na fantastyczne książki lub audiobooki!\n\nWydarzenie odbędzie się w ramach projektu „Ostry dyżur literacki w księgarniach niezależnych” finansowanego przez Ministerstwo Kultury i Dziedzictwa Narodowego pochodzących z Funduszu Promocji Kultury 2026 r",
+      "image": "https://czasdzieci.pl/pliki/wydarzenia/obr/WYDARZENIE_derevo_(1)_.png",
+      "source": "czasdzieci.pl",
+      "location": {
+        "name": "De Revolutionibus Books, Rynek Podgórski 8 w Krakowie",
+        "district": "Podgórze"
+      },
+      "age_range": {
+        "min": 1,
+        "max": 14
+      },
+      "scrapped_url": "https://czasdzieci.pl/krakow/wydarzenia/id,14117687f.html",
+      "scrapped_timestamp": "2026-11-29T15:33:51.164722+00:00",
+      "category": "Educational",
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Ostry Dyżur Literacki w De Revolutionibus Books",
+          "description": "**Kiedy: 29.11.2026 od godz. 10:30 do godz. 13:30\n\n\tGdzie:** **De Revolutionibus Books, ul.** **Rynek Podgórski 8 w Krakowie**\n\n**Drodzy Rodzice, Dziadkowie!**\n\n\tOstry Dyżur Literacki to uwielbiana akcja promująca czytelnictwo w zaskakującej happeningowej formie, utrzymującej balans pomiędzy zabawą a autorytetem eksperta. Skierowana głównie do dzieci do 12 roku życia i rodziców. W scenografii i konwencji gabinetu lekarskiego merytoryczni specjaliści literatury dla dzieci w kitlach lekarskich rekomendują wartościowe książki, indywidualnie dobrane do wieku i preferencji oraz dotychczasowych doświadczeń czytelniczych, ze szczególnym uwzględnieniem wartościowych nowości.\n\nTytuły książek i ich dawkowanie przepisywane są na receptach. Akcja ma za zadanie uzdrowić tych, którym wydaje się, że czytanie jest nudne i zarekomendować kolejne wartościowe tytuły dzieciom, które od książek nie stronią.\n\n**Młody Poszukiwaczu Przygód!**\n\nCzy zdarza się, że przy lekturach szkolnych wszystko Cię swędzi, oczy same Ci się zamykają i podejrzewasz, że masz uczulenie na nudne historie? Jeśli tak, przyjdź i odbierz receptę literacką na fantastyczne książki lub audiobooki!\n\nWydarzenie odbędzie się w ramach projektu „Ostry dyżur literacki w księgarniach niezależnych” finansowanego przez Ministerstwo Kultury i Dziedzictwa Narodowego pochodzących z Funduszu Promocji Kultury 2026 r"
+        },
+        "en": {
+          "title": "Literary Emergency Room at De Revolutionibus Books",
+          "description": "**When: 29.11.2026 from 10:30 to 13:30\n\n\tWhere:** **De Revolutionibus Books, St.** **Rynek Podgórski 8 in Kraków**\n\n**Dear Parents and Grandparents!**\n\n\tThe Literary Emergency Room is a beloved campaign promoting reading in a surprising, performance-style format that balances fun with the authority of an expert. It is aimed mainly at children up to 12 years old and their parents. In the setting and style of a doctor's office, knowledgeable children's literature specialists in white coats recommend valuable books, individually selected to suit each child's age, preferences, and previous reading experiences, with particular emphasis on worthwhile new releases.\n\nBook titles and their dosages are prescribed on prescription forms. The campaign aims to heal those who think that reading"
+        },
+        "uk": {
+          "title": "Ostry Dyżur Literacki w De Revolutionibus Books",
+          "description": "**Kiedy: 29.11.2026 od godz. 10:30 do godz. 13:30\n\n\tGdzie:** **De Revolutionibus Books, ul.** **Rynek Podgórski 8 w Krakowie**\n\n**Drodzy Rodzice, Dziadkowie!**\n\n\tOstry Dyżur Literacki to uwielbiana akcja promująca czytelnictwo w zaskakującej happeningowej formie, utrzymującej balans pomiędzy zabawą a autorytetem eksperta. Skierowana głównie do dzieci do 12 roku życia i rodziców. W scenografii i konwencji gabinetu lekarskiego merytoryczni specjaliści literatury dla dzieci w kitlach lekarskich rekomendują wartościowe książki, indywidualnie dobrane do wieku i preferencji oraz dotychczasowych doświadczeń czytelniczych, ze szczególnym uwzględnieniem wartościowych nowości.\n\nTytuły książek i ich dawkowanie przepisywane są na receptach. Akcja ma za zadanie uzdrowić tych, którym wydaje się, że czytanie jest nudne i zarekomendować kolejne wartościowe tytuły dzieciom, które od książek nie stronią.\n\n**Młody Poszukiwaczu Przygód!**\n\nCzy zdarza się, że przy lekturach szkolnych wszystko Cię swędzi, oczy same Ci się zamykają i podejrzewasz, że masz uczulenie na nudne historie? Jeśli tak, przyjdź i odbierz receptę literacką na fantastyczne książki lub audiobooki!\n\nWydarzenie odbędzie się w ramach projektu „Ostry dyżur literacki w księgarniach niezależnych” finansowanego przez Ministerstwo Kultury i Dziedzictwa Narodowego pochodzących z Funduszu Promocji Kultury 2026 r"
+        }
+      },
+      "district": "Podgórze",
+      "updated_at": "2026-11-29T15:35:28.328032+00:00"
+    },
+    "czytamy-i-ogl-damy-w-agrafce-2026-11-29T11:00:00+01:00": {
+      "title": "Czytamy i Oglądamy w Agrafce",
+      "date": "2026-11-29T11:00:00+01:00",
+      "end_date": "2026-11-29T11:00:00+01:00",
+      "startTimeKnown": true,
+      "url": "https://czasdzieci.pl/krakow/wydarzenia/id,141191145.html",
+      "description": "Czytamy i Oglądamy to dobrze już znany krakowskim rodzicom cykl pokazów filmowych dla młodych widzów połączony z warsztatami rozwijającymi wyobraźnię.\n\nProjekt współfinansowany ze środków Miasta Krakowa.\n\n29 listopada (niedziela), godz. 11:00\n\n**Czytamy:  Kulawa kaczka i ślepa kura | Ulrich Hub\n\n\tOglądamy: TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW | Le Secret des Mésanges, reż. Antoine Lanciaux, Belgia/Francja 2025, 77’**\n\n9-letnia Lucy jedzie na wakacje do swojej mamy, która prowadzi wykopaliska archeologiczne. Francuskie miasteczko Bectoile, choć małe i niepozorne, kryje wiele sekretów. Pochodząca z okolicy Caroline, mama Lucy, wraz z kolegą Pierrotem zajmuje się jednym z nich: opuszczonym zamkiem. Lucy nie zostaje w tyle i próbuje rozwiązać zagadkę zniknięcia swojego dziadka. Czy ta historia ma coś wspólnego z głośnym pożarem sprzed lat i tajemniczym znachorem uzdrawiającym zwierzęta? Aby to ustalić, nie wystarczy mieć oczu dookoła głowy. Lucy musi zewrzeć szyki z nastoletnim kolegą z sąsiedztwa, słuchać wszędobylskich niebieskich sikorek i przekopywać się przez archiwalne gazety. Jedno jest pewne: te wakacje zapamięta do końca życia!\n\nkategoria wiekowa: 6+",
+      "image": "https://czasdzieci.pl/pliki/wydarzenia/2026/240w240/164-0-675-675f_w_141191_19f1e.webp",
+      "source": "czasdzieci.pl",
+      "location": {
+        "name": "ul. Krowoderska 8 31-142 Kraków",
+        "district": "Stare Miasto"
+      },
+      "scrapped_url": "https://czasdzieci.pl/krakow/wydarzenia/id,141191145.html",
+      "scrapped_timestamp": "2026-11-29T15:34:04.953228+00:00",
+      "category": "Cinema",
+      "additional_categories": [
+        "Workshops",
+        "Storytime"
+      ],
+      "age_range": {
+        "min": 6,
+        "max": 14
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Czytamy i Oglądamy w Agrafce",
+          "description": "Czytamy i Oglądamy to dobrze już znany krakowskim rodzicom cykl pokazów filmowych dla młodych widzów połączony z warsztatami rozwijającymi wyobraźnię.\n\nProjekt współfinansowany ze środków Miasta Krakowa.\n\n29 listopada (niedziela), godz. 11:00\n\n**Czytamy:  Kulawa kaczka i ślepa kura | Ulrich Hub\n\n\tOglądamy: TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW | Le Secret des Mésanges, reż. Antoine Lanciaux, Belgia/Francja 2025, 77’**\n\n9-letnia Lucy jedzie na wakacje do swojej mamy, która prowadzi wykopaliska archeologiczne. Francuskie miasteczko Bectoile, choć małe i niepozorne, kryje wiele sekretów. Pochodząca z okolicy Caroline, mama Lucy, wraz z kolegą Pierrotem zajmuje się jednym z nich: opuszczonym zamkiem. Lucy nie zostaje w tyle i próbuje rozwiązać zagadkę zniknięcia swojego dziadka. Czy ta historia ma coś wspólnego z głośnym pożarem sprzed lat i tajemniczym znachorem uzdrawiającym zwierzęta? Aby to ustalić, nie wystarczy mieć oczu dookoła głowy. Lucy musi zewrzeć szyki z nastoletnim kolegą z sąsiedztwa, słuchać wszędobylskich niebieskich sikorek i przekopywać się przez archiwalne gazety. Jedno jest pewne: te wakacje zapamięta do końca życia!\n\nkategoria wiekowa: 6+"
+        },
+        "en": {
+          "title": "We Read and Watch at Agrafka",
+          "description": "We Read and Watch is a series of film screenings for young audiences, already well known to parents in Kraków, combined with workshops that develop the imagination.\n\nThe project is co-financed by the City of Kraków.\n\nNovember 29 (Sunday), 11:00 a.m.\n\n**We Read:  The Lame Duck and the Blind Hen | Ulrich Hub\n\n\tWe Watch: THE SECRET OF THE SINGING BIRDS | Le Secret des Mésanges, directed by Antoine Lanciaux, Belgium/France 2025, 77’**\n\n9-year-old Lucy goes to spend the holidays with her mother, who is leading an archaeological excavation. The French town of Bectoile, though small and unassuming, holds many secrets. Caroline, Lucy’s mother, who is from the area, is working on one of them—the abandoned castle—with her colleague Pierrot. Lucy doesn’t lag behind and tries to solve the mystery of her grandfather’s disappearance. Does this story have anything"
+        },
+        "uk": {
+          "title": "Читаємо й дивимося в «Аґрафці»",
+          "description": "«Читаємо й дивимося» — це добре знайомий краківським батькам цикл кінопоказів для юних глядачів, поєднаний із майстер-класами, що розвивають уяву.\n\nПроєкт співфінансується коштами міста Кракова.\n\n29 листопада (неділя), о 11:00\n\n**Читаємо:  Кульгава качка і сліпа курка | Ulrich Hub\n\n\tДивимося: ТАЄМНИЦЯ СПІВУЧИХ ПТАХІВ | Le Secret des Mésanges, реж. Antoine Lanciaux, Бельгія/Франція 2025, 77’**\n\n9-річна Люсі їде на канікули до мами, яка проводить археологічні розкопки. Французьке містечко Бекутуа, хоч і маленьке й непримітне, приховує чимало таємниць. Каролін, мама Люсі, родом із цих країв, разом із колегою П’єротом займається розгадкою однієї з них — таємниці покинутого замку. Люсі не відстає й намагається розгадати загадку зникнення свого дідуся. Чи має ця історія щось"
+        }
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.328048+00:00"
+    },
+    "ma-a-kika-2026-11-29T12:00:00+01:00": {
+      "title": "Mała KIKA",
+      "date": "2026-11-29T12:00:00+01:00",
+      "end_date": "2026-11-29T12:00:00+01:00",
+      "startTimeKnown": true,
+      "url": "https://czasdzieci.pl/krakow/wydarzenia/id,141192bd3.html",
+      "description": "Mała KIKA to coniedzielne filmowe spotkania dla młodych Widzów połączone z ciekawymi warsztatami.\n\nProjekt współfinansowany ze środków Miasta Krakowa.\n\nBilety: 20 zł.\n\n\t29 listopada (niedziela), godz. 12:00\n\n**PIKKULI I ŚWIĄTECZNY RENIFER | Pikkuli and Starlight Reindeer, reż. Metsämarja Aittokoski, Finlandia 2026, 80’**\n\nKiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt. Podróż przez lodowe krajobrazy będzie długa i trudna, jednak nasi sympatyczni bohaterowie nie dadzą za wygraną!\n\nWyobraźcie sobie cichy, ośnieżony las z lśniącymi płatkami śniegu spadającymi ze srebrzystego nieba. To właśnie w tym magicznym krajobrazie rozgrywa się przygoda małego ptaszka o imieniu Pikkuli. Razem ze swoimi przyjaciółmi podejmuje się wyjątkowej misji – trzeba uratować Boże Narodzenie! Jak to zrobić? Recepta jest prosta: odnaleźć Świątecznego Renifera, którego pojawienie się zapowiada Gwiazdkę! Legendy głoszą, że mieszka hen daleko na Północy. Czy bohaterowie zdołają tam dotrzeć i wrócić na czas do domu? Wyruszcie na zimową wyprawę z Pikkuli i jego przyjaciółmi!\n\n„Pikkuli i Świąteczny Renifer” to ekscytująca przygoda pełna świątecznego ciepła. Ta piękna animacja dla całej rodziny pokazuje, że dzięki współpracy, odwadze i empatii jesteśmy w stanie dokonać niemożliwego.\n\nkategoria wiekowa: 4+",
+      "image": "https://czasdzieci.pl/pliki/wydarzenia/2026/240w240/448-0-675-675f_w_141192_9640a.webp",
+      "source": "czasdzieci.pl",
+      "location": {
+        "name": "ul.Ignacego Krasickiego 18, 30-503 Kraków",
+        "district": "Stare Miasto"
+      },
+      "scrapped_url": "https://czasdzieci.pl/krakow/wydarzenia/id,141192bd3.html",
+      "scrapped_timestamp": "2026-11-29T15:34:16.293433+00:00",
+      "category": "Cinema",
+      "additional_categories": [
+        "Workshops"
+      ],
+      "age_range": {
+        "min": 4,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Mała KIKA",
+          "description": "Mała KIKA to coniedzielne filmowe spotkania dla młodych Widzów połączone z ciekawymi warsztatami.\n\nProjekt współfinansowany ze środków Miasta Krakowa.\n\nBilety: 20 zł.\n\n\t29 listopada (niedziela), godz. 12:00\n\n**PIKKULI I ŚWIĄTECZNY RENIFER | Pikkuli and Starlight Reindeer, reż. Metsämarja Aittokoski, Finlandia 2026, 80’**\n\nKiedy Boże Narodzenie zostaje odwołane, rezolutny ptaszek Pikkuli wyrusza z przyjaciółmi na zimową przygodę, aby odnaleźć Świątecznego Renifera i przywrócić magię świąt. Podróż przez lodowe krajobrazy będzie długa i trudna, jednak nasi sympatyczni bohaterowie nie dadzą za wygraną!\n\nWyobraźcie sobie cichy, ośnieżony las z lśniącymi płatkami śniegu spadającymi ze srebrzystego nieba. To właśnie w tym magicznym krajobrazie rozgrywa się przygoda małego ptaszka o imieniu Pikkuli. Razem ze swoimi przyjaciółmi podejmuje się wyjątkowej misji – trzeba uratować Boże Narodzenie! Jak to zrobić? Recepta jest prosta: odnaleźć Świątecznego Renifera, którego pojawienie się zapowiada Gwiazdkę! Legendy głoszą, że mieszka hen daleko na Północy. Czy bohaterowie zdołają tam dotrzeć i wrócić na czas do domu? Wyruszcie na zimową wyprawę z Pikkuli i jego przyjaciółmi!\n\n„Pikkuli i Świąteczny Renifer” to ekscytująca przygoda pełna świątecznego ciepła. Ta piękna animacja dla całej rodziny pokazuje, że dzięki współpracy, odwadze i empatii jesteśmy w stanie dokonać niemożliwego.\n\nkategoria wiekowa: 4+"
+        },
+        "en": {
+          "title": "Little KIKA",
+          "description": "Little KIKA is a weekly Sunday film series for young audiences, paired with engaging workshops.\n\nThe project is co-financed by the City of Kraków.\n\nTickets: 20 PLN.\n\n\t29 November (Sunday), 12:00\n\n**PIKKULI AND THE CHRISTMAS REINDEER | Pikkuli and Starlight Reindeer, dir. Metsämarja Aittokoski, Finland 2026, 80’**\n\nWhen Christmas is cancelled, the resourceful little bird Pikkuli sets off on a winter adventure with friends to find the Christmas Reindeer and bring back the magic of the holidays. The journey through icy landscapes will be long and difficult, but our lovable heroes won’t give up!\n\nImagine a quiet, snow-covered forest with glistening snowflakes falling from a silvery sky. It is in this very magical landscape that the adventure of a little bird named Pikkul"
+        },
+        "uk": {
+          "title": "Маленька KIKA",
+          "description": "Маленька KIKA — це щонедільні кінозустрічі для юних глядачів, поєднані з цікавими майстер-класами.\n\nПроєкт співфінансується коштами міста Кракова.\n\nКвитки: 20 злотих.\n\n\t29 листопада (неділя), о 12:00\n\n**ПІККУЛІ ТА СВЯТКОВИЙ ПІВНІЧНИЙ ОЛЕНЬ | Pikkuli and Starlight Reindeer, реж. Metsämarja Aittokoski, Фінляндія 2026, 80’**\n\nКоли Різдво скасовують, кмітливий пташок Піккулі вирушає з друзями в зимову пригоду, щоб знайти Святкового Оленя та повернути магію свят. Подорож крижаними краєвидами буде довгою і важкою, але наші симпатичні герої не здадуться!\n\nУявіть собі тихий засніжений ліс, де блискучі сніжинки падають зі сріблястого неба. Саме в цьому чарівному краєвиді розгортається пригода маленького пташка на ім’я Піккул"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.328061+00:00"
+    },
+    "manggha-matsuri-32-urodziny-muzeum-manggha-2026-11-29T10:00:00+01:00": {
+      "title": "MANGGHA MATSURI | 32. urodziny Muzeum Manggha",
+      "date": "2026-11-29T10:00:00+01:00",
+      "end_date": "2026-11-29T10:00:00+01:00",
+      "startTimeKnown": true,
+      "url": "https://czasdzieci.pl/krakow/wydarzenia/id,1412086d4.html",
+      "description": "Już w niedzielę, 29 listopada zapraszamy do wspólnych obchodów trzydziestych drugich urodzin Muzeum Manggha!\n\nMamy nadzieję, że w ostatnią niedzielę listopada przyjdziecie świętować razem z nami kolejny rok istnienia Muzeum Sztuki i Techniki Japońskiej Manggha! Podczas celebracji będziecie mieli okazję wziąć udział w licznych spotkaniach i atrakcjach, jak również zwiedzić nowo otwartą wystawę czasową.\n\n\tTego dnia obowiązywać będzie promocyjny bilet wstępu do Muzeum w cenie 20 zł od osoby. Bilet pokrywa wstęp na wszystkie aktualne wystawy czasowe oraz możliwość udziału we wszystkich atrakcjach w czasie wydarzenia. Dzieci do 7. roku życia – obowiązuje wstęp bezpłatny.\n\n\tUwaga: bilety będą wydawane w formie opasek zakładanych na nadgarstki. Prosimy o nieściąganie opasek przez cały czas trwania imprezy. Prowadzący poszczególne elementy programu mogą prosić o ich okazanie. Osoby z biletami kupionymi online prosimy o zgłoszenie się po odbiór opasek do recepcji w głównym budynku Muzeum Manggha.\n\n\tSprzedaż biletów stacjonarnie i online.\n\n\tAKTUALNE WYSTAWY\n\nMuzeum czynne w godzinach 10.00–18.00.\n\n\tGłówny budynek Muzeum Manggha: Szepty deszczu, cisza śniegu. Kawase Hasui\n\n\tGaleria Europa – Daleki Wschód: Eiko Ishioka. Kim jestem?\n\n\tPROGRAM WYDARZEŃ TOWARZYSZĄCYCH\n\n10.15–11.30: Wajda i jego podróże, zajęcia dla dzieci w wieku 6–12 lat | Sala wielofunkcyjna\n\n\tWydarzenie dla rodzin z dziećmi (6–12 lat), przybliżające poprzez zabawę kulturę Japonii i Azji Wschodniej. Wyruszcie w podróż po Japonii szlakiem szkiców Andrzeja Wajdy! Razem ze smokiem wawelskim jako przewodnikiem poznacie Kraj Kwitnących Wiśni. Podczas zajęć odkryjecie ciekawostki dotyczące japońskich miast, a całą wyprawę upamiętnicie w dzienniku turystycznym za pomocą techniki kolażu.\n\n\tOsoby zainteresowane prosimy o przesłanie zgłoszenia drogą mailową na adres [email protected].\n\n\tW tytule wiadomości należy wpisać: „Wajda i jego podróże 29.11”. W treści maila prosimy podać: imię, nazwisko oraz wiek dziecka, numer kontaktowy do opiekuna. W przypadku dzieci poniżej 12. roku życia prosimy również o wskazanie pełnoletniego opiekuna, który będzie obecny w przestrzeni sali podczas zajęć.\n\n\tUczestnictwo w zajęciach jest możliwe dopiero po otrzymaniu wiadomości zwrotnej z potwierdzeniem przyjęcia rezerwacji.\n\nUprzejmie prosimy o pojawienie się w Muzeum Manggha w dniu wydarzenia około 20 minut przed spotkaniem w celu zakupienia biletu wstępu w cenie 20 zł (dzieci do 7. roku życia – wstęp bezpłatny). Bilety te upoważniają do wzięcia udziału w warsztatach oraz w pozostałych atrakcjach organizowanych w ramach Manggha Matsuri. Zakup biletu obowiązuje zarówno dzieci, jak i opiekunów.\n\nJęzyk zajęć: polski\n\n\tLimit uczestników: 60\n\n\tGrupa docelowa: rodziny z dziećmi w wieku 6–12 lat\n\n\tKoszt: w ramach biletu wstępu, obowiązują zapisy mailowe\n\n\t11.30–12.30: Urodzinowy tort – poczęstunek | Lobby\n\nWydarzenie tłumaczone na polski język migowy (PJM)\n\nNasza muzealna tradycja to poczęstunek urodzinowym tortem w trakcie Manggha Matsuri. Zapraszamy wszystkich zwiedzających na tę ważną i uroczystą chwilę do lobby w głównym budynku Muzeum Manggha (poziom –1).\n\n\t13.00–14.00: Wykład kuratorski Noboru Suzukiego towarzyszący wystawie Szepty deszczu, cisza śniegu. Kawase Hasui | Sala wielofunkcyjna\n\nWydarzenie tłumaczone na polski język migowy (PJM)\n\nZ ogromną przyjemnością zapraszamy na wykład gościnny Noboru Suzukiego, kuratora wystawy Szepty deszczu, cisza śniegu. Kawase Hasui. Pan Suzuki opowie o własnych doświadczeniach ze sztuką słynnego pejzażysty, a także o życzeniu, aby przyczyniła się ona do pogłębiania relacji polsko-japońskich. Jego ekspertyza przybliży nam postać artysty, wyjątkowe cechy jego sztuki oraz fenomen jej ponadczasowości.\n\n14.00–15.00 Oprowadzanie kuratorskie po wystawie Eiko Ishioka. Kim jestem?\n\nPodczas spotkania przyjrzymy się blisko 80 plakatom prezentowanym w Muzeum Manggha. To pierwsza w Polsce wystawa poświęcona twórczości tej wyjątkowej artystki, która zrewolucjonizowała japoński plakat reklamowy i z powodzeniem realizowała projekty dla świata filmu, teatru i mody.\n\n\t14.30–15.30: Kwartalne spotkanie herbaciane | Sala wielofunkcyjna\n\n\tStowarzyszenie Drogi Herbaty Senshinkai Chadō Urasenke Tankōkai oraz Muzeum Manggha zapraszają serdecznie na zimowe spotkanie herbaciane w ramach Kwartalnych Spotkań Herbacianych 2026.\n\n\tSpotkanie odbędzie się w niedzielę 29 listopada 2026 roku o godzinie 14.30 w sali wielofunkcyjnej, w budynku głównym Muzeum Manggha. Do udziału w spotkaniu upoważnia promocyjny bilet wstępu do Muzeum obowiązujący podczas Manggha Matsuri. Liczba miejsc ograniczona (limit: 100 osób).\n\n15.30–16.30: Oprowadzanie edukacyjne po wystawie Szepty deszczu, cisza śniegu. Kawase Hasui  | Galeria Główna\n\n\tSerdecznie zapraszamy na oprowadzanie po pierwszej w Polsce wystawie drzeworytów Kawase Hasuiego. Wspólnie odkryjemy ponad sto zachwycających dzieł, które przeniosą nas do Japonii z przełomu epok Taishō i Shōwa. Zobaczymy, jak mistrzowski kunszt połączył się z zachodnim realizmem i niezwykłą grą światłocienia. To wyjątkowa okazja, by poznać fascynującą sztukę nurtu shin-hanga.\n\n\tLiczba miejsc jest ograniczona. Nie prowadzimy wcześniejszych zapisów – o udziale decyduje wyłącznie kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku głównym o godz. 15.30.\n\n\t16.30–17.30: Oprowadzanie edukacyjne po wystawie Eiko Ishioka. Kim jestem? | Galeria Europa – Daleki Wschód\n\n\tDołączcie do nas podczas oprowadzania po pierwszej w Polsce prezentacji dzieł Eiko Ishioki – ikony japońskiego designu i wybitnej projektantki graficznej. W przestrzeniach Muzeum Manggha znajdzie się blisko 80 legendarnych plakatów, które na stałe weszły do kanonu współczesnego projektowania. Odkryjecie tu kultowe kompozycje reklamowe oraz zachwycające grafiki filmowe do takich arcydzieł jak Czas Apokalipsy czy Drakula, wypożyczone ze zbiorów Muzeum Narodowego w Poznaniu.\n\n\tLiczba miejsc jest ograniczona. Nie prowadzimy wcześniejszych zapisów – o udziale decyduje wyłącznie kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku Galerii Europa – Daleki Wschód o godz. 16.30.\n\n\t10.00–17.00: Strefa warsztatów origami | Lobby -1\n\n\tOrigami to tradycyjna sztuka składania papieru. Pozwala tworzyć papierowe figurki o dekoracyjnym i użytkowym przeznaczeniu. Zachęcamy do spróbowania swoich sił razem z nami i stworzenia własnych dzieł, nawiązujących do najpopularniejszych symboli japońskiej kultury!\n\n\tUwaga: liczba miejsc przy stoisku jest ograniczona. Prosimy o cierpliwość podczas oczekiwania, aż prowadzący stoisko zaprosi do wspólnego składania figur.\n\n10.00–17.00: Strefa odpoczynku | Sala konferencyjna, Galeria Europa – Daleki Wschód\n\n\tSzukacie chwili wytchnienia od intensywnego zwiedzania wystaw? Odwiedźcie Strefę Odpoczynku, gdzie można zrelaksować się wśród książek i tradycyjnych gier japońskich.\n\nWięcej szczegółów: https://manggha.pl/wydarzenie/manggha-matsuri-2026",
+      "image": "https://czasdzieci.pl/pliki/wydarzenia/2026/240w240/24-6-622-622f_w_141208_4f978.webp",
+      "source": "czasdzieci.pl",
+      "location": {
+        "name": "ul. M. Konopnickiej 26, 30-302 Kraków",
+        "district": "Dębniki"
+      },
+      "scrapped_url": "https://czasdzieci.pl/krakow/wydarzenia/id,1412086d4.html",
+      "scrapped_timestamp": "2026-11-29T15:34:25.535334+00:00",
+      "category": "Family Fun",
+      "additional_categories": [
+        "Arts",
+        "Educational"
+      ],
+      "age_range": {
+        "min": 6,
+        "max": 12
+      },
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "MANGGHA MATSURI | 32. urodziny Muzeum Manggha",
+          "description": "Już w niedzielę, 29 listopada zapraszamy do wspólnych obchodów trzydziestych drugich urodzin Muzeum Manggha!\n\nMamy nadzieję, że w ostatnią niedzielę listopada przyjdziecie świętować razem z nami kolejny rok istnienia Muzeum Sztuki i Techniki Japońskiej Manggha! Podczas celebracji będziecie mieli okazję wziąć udział w licznych spotkaniach i atrakcjach, jak również zwiedzić nowo otwartą wystawę czasową.\n\n\tTego dnia obowiązywać będzie promocyjny bilet wstępu do Muzeum w cenie 20 zł od osoby. Bilet pokrywa wstęp na wszystkie aktualne wystawy czasowe oraz możliwość udziału we wszystkich atrakcjach w czasie wydarzenia. Dzieci do 7. roku życia – obowiązuje wstęp bezpłatny.\n\n\tUwaga: bilety będą wydawane w formie opasek zakładanych na nadgarstki. Prosimy o nieściąganie opasek przez cały czas trwania imprezy. Prowadzący poszczególne elementy programu mogą prosić o ich okazanie. Osoby z biletami kupionymi online prosimy o zgłoszenie się po odbiór opasek do recepcji w głównym budynku Muzeum Manggha.\n\n\tSprzedaż biletów stacjonarnie i online.\n\n\tAKTUALNE WYSTAWY\n\nMuzeum czynne w godzinach 10.00–18.00.\n\n\tGłówny budynek Muzeum Manggha: Szepty deszczu, cisza śniegu. Kawase Hasui\n\n\tGaleria Europa – Daleki Wschód: Eiko Ishioka. Kim jestem?\n\n\tPROGRAM WYDARZEŃ TOWARZYSZĄCYCH\n\n10.15–11.30: Wajda i jego podróże, zajęcia dla dzieci w wieku 6–12 lat | Sala wielofunkcyjna\n\n\tWydarzenie dla rodzin z dziećmi (6–12 lat), przybliżające poprzez zabawę kulturę Japonii i Azji Wschodniej. Wyruszcie w podróż po Japonii szlakiem szkiców Andrzeja Wajdy! Razem ze smokiem wawelskim jako przewodnikiem poznacie Kraj Kwitnących Wiśni. Podczas zajęć odkryjecie ciekawostki dotyczące japońskich miast, a całą wyprawę upamiętnicie w dzienniku turystycznym za pomocą techniki kolażu.\n\n\tOsoby zainteresowane prosimy o przesłanie zgłoszenia drogą mailową na adres [email protected].\n\n\tW tytule wiadomości należy wpisać: „Wajda i jego podróże 29.11”. W treści maila prosimy podać: imię, nazwisko oraz wiek dziecka, numer kontaktowy do opiekuna. W przypadku dzieci poniżej 12. roku życia prosimy również o wskazanie pełnoletniego opiekuna, który będzie obecny w przestrzeni sali podczas zajęć.\n\n\tUczestnictwo w zajęciach jest możliwe dopiero po otrzymaniu wiadomości zwrotnej z potwierdzeniem przyjęcia rezerwacji.\n\nUprzejmie prosimy o pojawienie się w Muzeum Manggha w dniu wydarzenia około 20 minut przed spotkaniem w celu zakupienia biletu wstępu w cenie 20 zł (dzieci do 7. roku życia – wstęp bezpłatny). Bilety te upoważniają do wzięcia udziału w warsztatach oraz w pozostałych atrakcjach organizowanych w ramach Manggha Matsuri. Zakup biletu obowiązuje zarówno dzieci, jak i opiekunów.\n\nJęzyk zajęć: polski\n\n\tLimit uczestników: 60\n\n\tGrupa docelowa: rodziny z dziećmi w wieku 6–12 lat\n\n\tKoszt: w ramach biletu wstępu, obowiązują zapisy mailowe\n\n\t11.30–12.30: Urodzinowy tort – poczęstunek | Lobby\n\nWydarzenie tłumaczone na polski język migowy (PJM)\n\nNasza muzealna tradycja to poczęstunek urodzinowym tortem w trakcie Manggha Matsuri. Zapraszamy wszystkich zwiedzających na tę ważną i uroczystą chwilę do lobby w głównym budynku Muzeum Manggha (poziom –1).\n\n\t13.00–14.00: Wykład kuratorski Noboru Suzukiego towarzyszący wystawie Szepty deszczu, cisza śniegu. Kawase Hasui | Sala wielofunkcyjna\n\nWydarzenie tłumaczone na polski język migowy (PJM)\n\nZ ogromną przyjemnością zapraszamy na wykład gościnny Noboru Suzukiego, kuratora wystawy Szepty deszczu, cisza śniegu. Kawase Hasui. Pan Suzuki opowie o własnych doświadczeniach ze sztuką słynnego pejzażysty, a także o życzeniu, aby przyczyniła się ona do pogłębiania relacji polsko-japońskich. Jego ekspertyza przybliży nam postać artysty, wyjątkowe cechy jego sztuki oraz fenomen jej ponadczasowości.\n\n14.00–15.00 Oprowadzanie kuratorskie po wystawie Eiko Ishioka. Kim jestem?\n\nPodczas spotkania przyjrzymy się blisko 80 plakatom prezentowanym w Muzeum Manggha. To pierwsza w Polsce wystawa poświęcona twórczości tej wyjątkowej artystki, która zrewolucjonizowała japoński plakat reklamowy i z powodzeniem realizowała projekty dla świata filmu, teatru i mody.\n\n\t14.30–15.30: Kwartalne spotkanie herbaciane | Sala wielofunkcyjna\n\n\tStowarzyszenie Drogi Herbaty Senshinkai Chadō Urasenke Tankōkai oraz Muzeum Manggha zapraszają serdecznie na zimowe spotkanie herbaciane w ramach Kwartalnych Spotkań Herbacianych 2026.\n\n\tSpotkanie odbędzie się w niedzielę 29 listopada 2026 roku o godzinie 14.30 w sali wielofunkcyjnej, w budynku głównym Muzeum Manggha. Do udziału w spotkaniu upoważnia promocyjny bilet wstępu do Muzeum obowiązujący podczas Manggha Matsuri. Liczba miejsc ograniczona (limit: 100 osób).\n\n15.30–16.30: Oprowadzanie edukacyjne po wystawie Szepty deszczu, cisza śniegu. Kawase Hasui  | Galeria Główna\n\n\tSerdecznie zapraszamy na oprowadzanie po pierwszej w Polsce wystawie drzeworytów Kawase Hasuiego. Wspólnie odkryjemy ponad sto zachwycających dzieł, które przeniosą nas do Japonii z przełomu epok Taishō i Shōwa. Zobaczymy, jak mistrzowski kunszt połączył się z zachodnim realizmem i niezwykłą grą światłocienia. To wyjątkowa okazja, by poznać fascynującą sztukę nurtu shin-hanga.\n\n\tLiczba miejsc jest ograniczona. Nie prowadzimy wcześniejszych zapisów – o udziale decyduje wyłącznie kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku głównym o godz. 15.30.\n\n\t16.30–17.30: Oprowadzanie edukacyjne po wystawie Eiko Ishioka. Kim jestem? | Galeria Europa – Daleki Wschód\n\n\tDołączcie do nas podczas oprowadzania po pierwszej w Polsce prezentacji dzieł Eiko Ishioki – ikony japońskiego designu i wybitnej projektantki graficznej. W przestrzeniach Muzeum Manggha znajdzie się blisko 80 legendarnych plakatów, które na stałe weszły do kanonu współczesnego projektowania. Odkryjecie tu kultowe kompozycje reklamowe oraz zachwycające grafiki filmowe do takich arcydzieł jak Czas Apokalipsy czy Drakula, wypożyczone ze zbiorów Muzeum Narodowego w Poznaniu.\n\n\tLiczba miejsc jest ograniczona. Nie prowadzimy wcześniejszych zapisów – o udziale decyduje wyłącznie kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku Galerii Europa – Daleki Wschód o godz. 16.30.\n\n\t10.00–17.00: Strefa warsztatów origami | Lobby -1\n\n\tOrigami to tradycyjna sztuka składania papieru. Pozwala tworzyć papierowe figurki o dekoracyjnym i użytkowym przeznaczeniu. Zachęcamy do spróbowania swoich sił razem z nami i stworzenia własnych dzieł, nawiązujących do najpopularniejszych symboli japońskiej kultury!\n\n\tUwaga: liczba miejsc przy stoisku jest ograniczona. Prosimy o cierpliwość podczas oczekiwania, aż prowadzący stoisko zaprosi do wspólnego składania figur.\n\n10.00–17.00: Strefa odpoczynku | Sala konferencyjna, Galeria Europa – Daleki Wschód\n\n\tSzukacie chwili wytchnienia od intensywnego zwiedzania wystaw? Odwiedźcie Strefę Odpoczynku, gdzie można zrelaksować się wśród książek i tradycyjnych gier japońskich.\n\nWięcej szczegółów: https://manggha.pl/wydarzenie/manggha-matsuri-2026"
+        },
+        "en": {
+          "title": "MANGGHA MATSURI | Manggha Museum’s 32nd Birthday",
+          "description": "Join us this Sunday, November 29, to celebrate the Manggha Museum’s thirty-second birthday!\n\nWe hope you’ll join us on the last Sunday of November to celebrate another year of the Manggha Museum of Japanese Art and Technology! During the celebration, you’ll have the opportunity to take part in numerous talks and activities, as well as visit the newly opened temporary exhibition.\n\n\tA promotional Museum admission ticket will be available on the day for PLN 20 per person. The ticket includes admission to all current temporary exhibitions and the opportunity to take part in all the activities during the event. Children up to 7 years old – free admission.\n\n\tPlease note: tickets will be issued as wristbands. Please do not remove your wristband for the duration of the event."
+        },
+        "uk": {
+          "title": "MANGGHA MATSURI | 32. urodziny Muzeum Manggha",
+          "description": "Już w niedzielę, 29 listopada zapraszamy do wspólnych obchodów trzydziestych drugich urodzin Muzeum Manggha!\n\nMamy nadzieję, że w ostatnią niedzielę listopada przyjdziecie świętować razem z nami kolejny rok istnienia Muzeum Sztuki i Techniki Japońskiej Manggha! Podczas celebracji będziecie mieli okazję wziąć udział w licznych spotkaniach i atrakcjach, jak również zwiedzić nowo otwartą wystawę czasową.\n\n\tTego dnia obowiązywać będzie promocyjny bilet wstępu do Muzeum w cenie 20 zł od osoby. Bilet pokrywa wstęp na wszystkie aktualne wystawy czasowe oraz możliwość udziału we wszystkich atrakcjach w czasie wydarzenia. Dzieci do 7. roku życia – obowiązuje wstęp bezpłatny.\n\n\tUwaga: bilety będą wydawane w formie opasek zakładanych na nadgarstki. Prosimy o nieściąganie opasek przez cały czas trwania imprezy. Prowadzący poszczególne elementy programu mogą prosić o ich okazanie. Osoby z biletami kupionymi online prosimy o zgłoszenie się po odbiór opasek do recepcji w głównym budynku Muzeum Manggha.\n\n\tSprzedaż biletów stacjonarnie i online.\n\n\tAKTUALNE WYSTAWY\n\nMuzeum czynne w godzinach 10.00–18.00.\n\n\tGłówny budynek Muzeum Manggha: Szepty deszczu, cisza śniegu. Kawase Hasui\n\n\tGaleria Europa – Daleki Wschód: Eiko Ishioka. Kim jestem?\n\n\tPROGRAM WYDARZEŃ TOWARZYSZĄCYCH\n\n10.15–11.30: Wajda i jego podróże, zajęcia dla dzieci w wieku 6–12 lat | Sala wielofunkcyjna\n\n\tWydarzenie dla rodzin z dziećmi (6–12 lat), przybliżające poprzez zabawę kulturę Japonii i Azji Wschodniej. Wyruszcie w podróż po Japonii szlakiem szkiców Andrzeja Wajdy! Razem ze smokiem wawelskim jako przewodnikiem poznacie Kraj Kwitnących Wiśni. Podczas zajęć odkryjecie ciekawostki dotyczące japońskich miast, a całą wyprawę upamiętnicie w dzienniku turystycznym za pomocą techniki kolażu.\n\n\tOsoby zainteresowane prosimy o przesłanie zgłoszenia drogą mailową na adres [email protected].\n\n\tW tytule wiadomości należy wpisać: „Wajda i jego podróże 29.11”. W treści maila prosimy podać: imię, nazwisko oraz wiek dziecka, numer kontaktowy do opiekuna. W przypadku dzieci poniżej 12. roku życia prosimy również o wskazanie pełnoletniego opiekuna, który będzie obecny w przestrzeni sali podczas zajęć.\n\n\tUczestnictwo w zajęciach jest możliwe dopiero po otrzymaniu wiadomości zwrotnej z potwierdzeniem przyjęcia rezerwacji.\n\nUprzejmie prosimy o pojawienie się w Muzeum Manggha w dniu wydarzenia około 20 minut przed spotkaniem w celu zakupienia biletu wstępu w cenie 20 zł (dzieci do 7. roku życia – wstęp bezpłatny). Bilety te upoważniają do wzięcia udziału w warsztatach oraz w pozostałych atrakcjach organizowanych w ramach Manggha Matsuri. Zakup biletu obowiązuje zarówno dzieci, jak i opiekunów.\n\nJęzyk zajęć: polski\n\n\tLimit uczestników: 60\n\n\tGrupa docelowa: rodziny z dziećmi w wieku 6–12 lat\n\n\tKoszt: w ramach biletu wstępu, obowiązują zapisy mailowe\n\n\t11.30–12.30: Urodzinowy tort – poczęstunek | Lobby\n\nWydarzenie tłumaczone na polski język migowy (PJM)\n\nNasza muzealna tradycja to poczęstunek urodzinowym tortem w trakcie Manggha Matsuri. Zapraszamy wszystkich zwiedzających na tę ważną i uroczystą chwilę do lobby w głównym budynku Muzeum Manggha (poziom –1).\n\n\t13.00–14.00: Wykład kuratorski Noboru Suzukiego towarzyszący wystawie Szepty deszczu, cisza śniegu. Kawase Hasui | Sala wielofunkcyjna\n\nWydarzenie tłumaczone na polski język migowy (PJM)\n\nZ ogromną przyjemnością zapraszamy na wykład gościnny Noboru Suzukiego, kuratora wystawy Szepty deszczu, cisza śniegu. Kawase Hasui. Pan Suzuki opowie o własnych doświadczeniach ze sztuką słynnego pejzażysty, a także o życzeniu, aby przyczyniła się ona do pogłębiania relacji polsko-japońskich. Jego ekspertyza przybliży nam postać artysty, wyjątkowe cechy jego sztuki oraz fenomen jej ponadczasowości.\n\n14.00–15.00 Oprowadzanie kuratorskie po wystawie Eiko Ishioka. Kim jestem?\n\nPodczas spotkania przyjrzymy się blisko 80 plakatom prezentowanym w Muzeum Manggha. To pierwsza w Polsce wystawa poświęcona twórczości tej wyjątkowej artystki, która zrewolucjonizowała japoński plakat reklamowy i z powodzeniem realizowała projekty dla świata filmu, teatru i mody.\n\n\t14.30–15.30: Kwartalne spotkanie herbaciane | Sala wielofunkcyjna\n\n\tStowarzyszenie Drogi Herbaty Senshinkai Chadō Urasenke Tankōkai oraz Muzeum Manggha zapraszają serdecznie na zimowe spotkanie herbaciane w ramach Kwartalnych Spotkań Herbacianych 2026.\n\n\tSpotkanie odbędzie się w niedzielę 29 listopada 2026 roku o godzinie 14.30 w sali wielofunkcyjnej, w budynku głównym Muzeum Manggha. Do udziału w spotkaniu upoważnia promocyjny bilet wstępu do Muzeum obowiązujący podczas Manggha Matsuri. Liczba miejsc ograniczona (limit: 100 osób).\n\n15.30–16.30: Oprowadzanie edukacyjne po wystawie Szepty deszczu, cisza śniegu. Kawase Hasui  | Galeria Główna\n\n\tSerdecznie zapraszamy na oprowadzanie po pierwszej w Polsce wystawie drzeworytów Kawase Hasuiego. Wspólnie odkryjemy ponad sto zachwycających dzieł, które przeniosą nas do Japonii z przełomu epok Taishō i Shōwa. Zobaczymy, jak mistrzowski kunszt połączył się z zachodnim realizmem i niezwykłą grą światłocienia. To wyjątkowa okazja, by poznać fascynującą sztukę nurtu shin-hanga.\n\n\tLiczba miejsc jest ograniczona. Nie prowadzimy wcześniejszych zapisów – o udziale decyduje wyłącznie kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku głównym o godz. 15.30.\n\n\t16.30–17.30: Oprowadzanie edukacyjne po wystawie Eiko Ishioka. Kim jestem? | Galeria Europa – Daleki Wschód\n\n\tDołączcie do nas podczas oprowadzania po pierwszej w Polsce prezentacji dzieł Eiko Ishioki – ikony japońskiego designu i wybitnej projektantki graficznej. W przestrzeniach Muzeum Manggha znajdzie się blisko 80 legendarnych plakatów, które na stałe weszły do kanonu współczesnego projektowania. Odkryjecie tu kultowe kompozycje reklamowe oraz zachwycające grafiki filmowe do takich arcydzieł jak Czas Apokalipsy czy Drakula, wypożyczone ze zbiorów Muzeum Narodowego w Poznaniu.\n\n\tLiczba miejsc jest ograniczona. Nie prowadzimy wcześniejszych zapisów – o udziale decyduje wyłącznie kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku Galerii Europa – Daleki Wschód o godz. 16.30.\n\n\t10.00–17.00: Strefa warsztatów origami | Lobby -1\n\n\tOrigami to tradycyjna sztuka składania papieru. Pozwala tworzyć papierowe figurki o dekoracyjnym i użytkowym przeznaczeniu. Zachęcamy do spróbowania swoich sił razem z nami i stworzenia własnych dzieł, nawiązujących do najpopularniejszych symboli japońskiej kultury!\n\n\tUwaga: liczba miejsc przy stoisku jest ograniczona. Prosimy o cierpliwość podczas oczekiwania, aż prowadzący stoisko zaprosi do wspólnego składania figur.\n\n10.00–17.00: Strefa odpoczynku | Sala konferencyjna, Galeria Europa – Daleki Wschód\n\n\tSzukacie chwili wytchnienia od intensywnego zwiedzania wystaw? Odwiedźcie Strefę Odpoczynku, gdzie można zrelaksować się wśród książek i tradycyjnych gier japońskich.\n\nWięcej szczegółów: https://manggha.pl/wydarzenie/manggha-matsuri-2026"
+        }
+      },
+      "admission": {
+        "is_free": true
+      },
+      "district": "Dębniki",
+      "updated_at": "2026-11-29T15:35:28.328076+00:00"
+    },
+    "manggha-matsuri-wi-to-32-urodzin-muzeum-manggha-2026-11-29T10:00:00+01:00": {
+      "title": "Manggha Matsuri – święto 32. urodzin Muzeum Manggha",
+      "date": "2026-11-29T10:00:00+01:00",
+      "end_date": "2026-11-29T10:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "Muzeum Manggha zaprasza wszystkich, których interesuje kultura japońska, na świętowanie trzydziestych drugich urodzin instytucji. Corocznej tradycji towarzyszy nowa wystawa czasowa, wydarzenia festiwalowe oraz liczne atrakcje kulturalne.\n\nPromocyjny bilet wstępu do Muzeum kosztuje 20 zł od osoby. Bilet pokrywa wstęp na wszystkie aktualne wystawy czasowe oraz udział we wszystkich atrakcjach w czasie wydarzenia. Dzieci do 7. roku życia mają wstęp bezpłatny.\n\nBilety wydawane są w formie opasek zakładanych na nadgarstki. Prosimy o noszenie opaski przez cały czas trwania imprezy. Prowadzący poszczególne elementy programu mogą prosić o jej okazanie. Osoby z biletami kupionymi online proszone są o zgłoszenie się po odbiór opasek do recepcji w głównym budynku Muzeum Manggha.\n\nAktualne wystawy (Muzeum czynne w godzinach 10.00–18.00):\n• Główny budynek Muzeum Manggha: Szepty deszczu, cisza śniegu. Kawase Hasui\n• Galeria Europa – Daleki Wschód: Eiko Ishioka. Kim jestem?\n\nProgram wydarzeń towarzyszących:\n• 10.00–17.00, Lobby -1: Strefa warsztatów origami. Origami to tradycyjna sztuka składania papieru, pozwalająca tworzyć papierowe figurki o dekoracyjnym i użytkowym przeznaczeniu. Można spróbować swoich sił razem z prowadzącymi i stworzyć własne dzieła nawiązujące do najpopularniejszych symboli japońskiej kultury. Liczba miejsc przy stoisku jest ograniczona.\n• 10.00–17.00, Sala konferencyjna, Galeria Europa – Daleki Wschód: Strefa odpoczynku. Chwila wytchnienia wśród książek i tradycyjnych gier japońskich.\n• 10.15–11.30, Sala wielofunkcyjna: Wajda i jego podróże, zajęcia dla dzieci w wieku 6–12 lat. Wydarzenie dla rodzin z dziećmi, przybliżające przez zabawę kulturę Japonii i Azji Wschodniej. Dzieci wyruszą w podróż po Japonii szlakiem szkiców Andrzeja Wajdy, a przewodnikiem będzie smok wawelski. Poznają ciekawostki o japońskich miastach i upamiętnią wyprawę w dzienniku turystycznym, wykonanym techniką kolażu.\n• 11.30–12.30, Lobby (poziom -1), główny budynek Muzeum Manggha: Urodzinowy tort, poczęstunek dla zwiedzających.\n• 13.00–14.00, Sala wielofunkcyjna: Wykład kuratorski Noboru Suzukiego, towarzyszący wystawie Szepty deszczu, cisza śniegu. Kawase Hasui. Kurator opowie o własnych doświadczeniach ze sztuką słynnego pejzażysty oraz o życzeniu, aby jego twórczość przyczyniała się do pogłębiania relacji polsko-japońskich. Przybliży postać artysty, wyjątkowe cechy jego sztuki i fenomen jej ponadczasowości.\n• 14.00–15.00, Galeria Europa – Daleki Wschód: Oprowadzanie kuratorskie po wystawie Eiko Ishioka. Kim jestem? Spotkanie z blisko 80 plakatami. To pierwsza w Polsce wystawa poświęcona twórczości artystki, która zrewolucjonizowała japoński plakat reklamowy i realizowała projekty dla świata filmu, teatru i mody.\n• 14.30–15.30, Sala wielofunkcyjna: Kwartalne spotkanie herbaciane. Stowarzyszenie Drogi Herbaty Senshinkai Chadō Urasenke Tankōkai oraz Muzeum Manggha zapraszają na zimowe spotkanie herbaciane w ramach Kwartalnych Spotkań Herbacianych 2026. Do udziału upoważnia promocyjny bilet wstępu. Liczba miejsc ograniczona (limit: 100 osób).\n• 15.30–16.30, Galeria Główna: Oprowadzanie edukacyjne po wystawie Szepty deszczu, cisza śniegu. Kawase Hasui. Ponad sto drzeworytów przeniesie widzów do Japonii z przełomu epok Taishō i Shōwa. Zobaczymy, jak mistrzowski kunszt połączył się z zachodnim realizmem i grą światłocienia. Nurt to shin-hanga. Liczba miejsc jest ograniczona, zapisy nie są prowadzone, o udziale decyduje kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku głównym o godz. 15.30.\n• 16.30–17.30, Galeria Europa – Daleki Wschód: Oprowadzanie edukacyjne po wystawie Eiko Ishioka. Kim jestem? Blisko 80 legendarnych plakatów, m.in. kultowe kompozycje reklamowe oraz grafiki filmowe do takich dzieł jak Czas Apokalipsy czy Drakula, wypożyczone ze zbiorów Muzeum Narodowego w Poznaniu. Liczba miejsc jest ograniczona, zapisy nie są prowadzone, o udziale decyduje kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku Galerii Europa – Daleki Wschód o godz. 16.30.\n\nZapisy na zajęcia Wajda i jego podróże: e-mail recepcja@manggha.pl, w tytule wiadomości „Wajda i jego podróże 29.11”. W treści podaj imię, nazwisko oraz wiek dziecka i numer kontaktowy do opiekuna. Dla dzieci poniżej 12. roku życia wskaż pełnoletniego opiekuna, który będzie obecny w sali podczas zajęć. Uczestnictwo możliwe jest po otrzymaniu wiadomości zwrotnej z potwierdzeniem rezerwacji. Zakup biletu obowiązuje zarówno dzieci, jak i opiekunów. Język zajęć: polski. Limit uczestników: 60. Koszt: w ramach biletu wstępu.",
+      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/3e57309b-bb9c-4afc-92ef-c8aa9cc13684/6b0858df-8333-4448-8c9c-206bb98cad06.jpg",
+      "location": {
+        "name": "Muzeum Sztuki i Techniki Japońskiej Manggha, ul. Konopnickiej 26",
+        "district": "Dębniki"
+      },
+      "url": "https://simplygo.pl/wydarzenia/krakow/dla-dzieci/wydarzenie/manggha-matsuri-swieto-32-urodzin-muzeum-manggha-3e57309b-bb9c-4afc-92ef-c8aa9cc13684",
+      "source": "simplygo.pl",
+      "age_hint": "6-12",
+      "age_range": {
+        "min": 6,
+        "max": 12
+      },
+      "scrapped_url": "https://simplygo.pl/wydarzenia/krakow/dla-dzieci/wydarzenie/manggha-matsuri-swieto-32-urodzin-muzeum-manggha-3e57309b-bb9c-4afc-92ef-c8aa9cc13684",
+      "scrapped_timestamp": "2026-11-29T15:34:50.477316+00:00",
+      "category": "Seasonal Festival",
+      "additional_categories": [
+        "Arts",
+        "Family Fun"
+      ],
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Manggha Matsuri – święto 32. urodzin Muzeum Manggha",
+          "description": "Muzeum Manggha zaprasza wszystkich, których interesuje kultura japońska, na świętowanie trzydziestych drugich urodzin instytucji. Corocznej tradycji towarzyszy nowa wystawa czasowa, wydarzenia festiwalowe oraz liczne atrakcje kulturalne.\n\nPromocyjny bilet wstępu do Muzeum kosztuje 20 zł od osoby. Bilet pokrywa wstęp na wszystkie aktualne wystawy czasowe oraz udział we wszystkich atrakcjach w czasie wydarzenia. Dzieci do 7. roku życia mają wstęp bezpłatny.\n\nBilety wydawane są w formie opasek zakładanych na nadgarstki. Prosimy o noszenie opaski przez cały czas trwania imprezy. Prowadzący poszczególne elementy programu mogą prosić o jej okazanie. Osoby z biletami kupionymi online proszone są o zgłoszenie się po odbiór opasek do recepcji w głównym budynku Muzeum Manggha.\n\nAktualne wystawy (Muzeum czynne w godzinach 10.00–18.00):\n• Główny budynek Muzeum Manggha: Szepty deszczu, cisza śniegu. Kawase Hasui\n• Galeria Europa – Daleki Wschód: Eiko Ishioka. Kim jestem?\n\nProgram wydarzeń towarzyszących:\n• 10.00–17.00, Lobby -1: Strefa warsztatów origami. Origami to tradycyjna sztuka składania papieru, pozwalająca tworzyć papierowe figurki o dekoracyjnym i użytkowym przeznaczeniu. Można spróbować swoich sił razem z prowadzącymi i stworzyć własne dzieła nawiązujące do najpopularniejszych symboli japońskiej kultury. Liczba miejsc przy stoisku jest ograniczona.\n• 10.00–17.00, Sala konferencyjna, Galeria Europa – Daleki Wschód: Strefa odpoczynku. Chwila wytchnienia wśród książek i tradycyjnych gier japońskich.\n• 10.15–11.30, Sala wielofunkcyjna: Wajda i jego podróże, zajęcia dla dzieci w wieku 6–12 lat. Wydarzenie dla rodzin z dziećmi, przybliżające przez zabawę kulturę Japonii i Azji Wschodniej. Dzieci wyruszą w podróż po Japonii szlakiem szkiców Andrzeja Wajdy, a przewodnikiem będzie smok wawelski. Poznają ciekawostki o japońskich miastach i upamiętnią wyprawę w dzienniku turystycznym, wykonanym techniką kolażu.\n• 11.30–12.30, Lobby (poziom -1), główny budynek Muzeum Manggha: Urodzinowy tort, poczęstunek dla zwiedzających.\n• 13.00–14.00, Sala wielofunkcyjna: Wykład kuratorski Noboru Suzukiego, towarzyszący wystawie Szepty deszczu, cisza śniegu. Kawase Hasui. Kurator opowie o własnych doświadczeniach ze sztuką słynnego pejzażysty oraz o życzeniu, aby jego twórczość przyczyniała się do pogłębiania relacji polsko-japońskich. Przybliży postać artysty, wyjątkowe cechy jego sztuki i fenomen jej ponadczasowości.\n• 14.00–15.00, Galeria Europa – Daleki Wschód: Oprowadzanie kuratorskie po wystawie Eiko Ishioka. Kim jestem? Spotkanie z blisko 80 plakatami. To pierwsza w Polsce wystawa poświęcona twórczości artystki, która zrewolucjonizowała japoński plakat reklamowy i realizowała projekty dla świata filmu, teatru i mody.\n• 14.30–15.30, Sala wielofunkcyjna: Kwartalne spotkanie herbaciane. Stowarzyszenie Drogi Herbaty Senshinkai Chadō Urasenke Tankōkai oraz Muzeum Manggha zapraszają na zimowe spotkanie herbaciane w ramach Kwartalnych Spotkań Herbacianych 2026. Do udziału upoważnia promocyjny bilet wstępu. Liczba miejsc ograniczona (limit: 100 osób).\n• 15.30–16.30, Galeria Główna: Oprowadzanie edukacyjne po wystawie Szepty deszczu, cisza śniegu. Kawase Hasui. Ponad sto drzeworytów przeniesie widzów do Japonii z przełomu epok Taishō i Shōwa. Zobaczymy, jak mistrzowski kunszt połączył się z zachodnim realizmem i grą światłocienia. Nurt to shin-hanga. Liczba miejsc jest ograniczona, zapisy nie są prowadzone, o udziale decyduje kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku głównym o godz. 15.30.\n• 16.30–17.30, Galeria Europa – Daleki Wschód: Oprowadzanie edukacyjne po wystawie Eiko Ishioka. Kim jestem? Blisko 80 legendarnych plakatów, m.in. kultowe kompozycje reklamowe oraz grafiki filmowe do takich dzieł jak Czas Apokalipsy czy Drakula, wypożyczone ze zbiorów Muzeum Narodowego w Poznaniu. Liczba miejsc jest ograniczona, zapisy nie są prowadzone, o udziale decyduje kolejność dołączenia. Chętnych prosimy o przybycie na miejsce rozpoczęcia przy recepcji w budynku Galerii Europa – Daleki Wschód o godz. 16.30.\n\nZapisy na zajęcia Wajda i jego podróże: e-mail recepcja@manggha.pl, w tytule wiadomości „Wajda i jego podróże 29.11”. W treści podaj imię, nazwisko oraz wiek dziecka i numer kontaktowy do opiekuna. Dla dzieci poniżej 12. roku życia wskaż pełnoletniego opiekuna, który będzie obecny w sali podczas zajęć. Uczestnictwo możliwe jest po otrzymaniu wiadomości zwrotnej z potwierdzeniem rezerwacji. Zakup biletu obowiązuje zarówno dzieci, jak i opiekunów. Język zajęć: polski. Limit uczestników: 60. Koszt: w ramach biletu wstępu."
+        },
+        "en": {
+          "title": "Manggha Matsuri – Celebration of the Manggha Museum’s 32nd Birthday",
+          "description": "The Manggha Museum invites everyone interested in Japanese culture to celebrate the institution’s thirty-second birthday. The annual tradition is accompanied by a new temporary exhibition, festival events, and numerous cultural attractions.\n\nA promotional admission ticket to the Museum costs 20 PLN per person. The ticket covers admission to all current temporary exhibitions and participation in all activities during the event. Children up to 7 years of age are admitted free of charge.\n\nTickets are issued as wristbands. Please wear your wristband throughout the event. Hosts of individual program activities may ask to see it. Visitors with tickets purchased online are asked to collect their wristbands from the reception desk in the main building of the Manggha Museum.\n\nCurrent exhibitions (Museum"
+        },
+        "uk": {
+          "title": "Manggha Matsuri – свято 32-го дня народження Музею Manggha",
+          "description": "Музей Manggha запрошує всіх, хто цікавиться японською культурою, відсвяткувати тридцять другий день народження установи. Щорічну традицію супроводжують нова тимчасова виставка, фестивальні заходи та численні культурні атракції.\n\nПромоквиток до Музею коштує 20 злотих з особи. Квиток дає право на відвідування всіх актуальних тимчасових виставок і участь у всіх заходах під час події. Діти до 7 років мають право на безкоштовний вхід.\n\nКвитки видаються у формі браслетів, які надягають на зап’ястя. Просимо носити браслет протягом усього заходу. Ведучі окремих елементів програми можуть попросити показати його. Осіб із квитками, придбаними онлайн, просимо звернутися на рецепцію в головному корпусі Музею Manggha, щоб отримати браслети.\n\nАктуальні виставки (Муз"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Dębniki",
+      "updated_at": "2026-11-29T15:35:28.328115+00:00"
+    },
+    "muzeum-banksy-wystawa-2026-11-30T11:00:00+01:00": {
+      "title": "Muzeum Banksy – wystawa",
+      "date": "2026-11-30T11:00:00+01:00",
+      "end_date": "2026-11-30T11:00:00+01:00",
+      "startTimeKnown": true,
+      "description": "Zapraszamy do Muzeum Banksy'ego w Krakowie - bilety już w sprzedaży.\n\nGodziny otwarcia\nPoniedziałek - niedziela 11:00-19:00 / ostatnie wejście o 18:15\nMuzeum Banksy'ego informacje\nPonad 150 prac najbardziej tajemniczego współczesnego artysty można oglądać w wyjątkowych pomieszczeniach postindustrialnych wnętrz Fabryki Platerów, Srebra i Wyrobów Metalowych Marcina Jarry, której początki sięgają 1886 roku i która zajmuje powierzchnię ponad tysiąca metrów kwadratowych. Banksy to bez wątpienia najsłynniejszy i najbardziej kontrowersyjny współczesny artysta uliczny. Muzeum Banksy'ego ma na celu przedstawienie postaci samego Banksy'ego i jego niezwykłego podejścia poprzez kreatywność, którą pokazał na ulicach całego świata. Odwiedzający odkryją mistrza sztuki ulicznej w kompleksowym i wciągającym doświadczeniu.\n\nBilety ulgowe obejmują:\nStudentów\nNauczycieli\nMłodzież do 18 roku życia\nSeniorów (powyżej 65 lat)\nGrupy (min. 10 osób)\nOsoby niepełnosprawne\nPakiet Rodzinny (minimum 4 osoby, w tym maksymalnie 2 rodziców, dzieci poniżej 18 roku życia)\nDzieci poniżej 6 roku życia mają wstęp bezpłatny\n\n> English version below <",
+      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/7af6d360-d4ae-4a34-8200-b447a838727e/d5ba2370-5556-40f8-98b6-f3438536958b.jpg",
+      "location": {
+        "name": "Muzeum Banksy, Kraków",
+        "district": "Stare Miasto"
+      },
+      "url": "https://simplygo.pl/wydarzenia/krakow/rozrywka/wydarzenie/muzeum-banksy-wystawa-7af6d360-d4ae-4a34-8200-b447a838727e",
+      "source": "simplygo.pl",
+      "age_hint": null,
+      "age_range": null,
+      "scrapped_url": "https://simplygo.pl/wydarzenia/krakow/rozrywka/wydarzenie/muzeum-banksy-wystawa-7af6d360-d4ae-4a34-8200-b447a838727e",
+      "scrapped_timestamp": "2026-11-29T15:34:59.045530+00:00",
+      "category": "Arts",
+      "location_type": "indoor",
+      "translations": {
+        "pl": {
+          "title": "Muzeum Banksy – wystawa",
+          "description": "Zapraszamy do Muzeum Banksy'ego w Krakowie - bilety już w sprzedaży.\n\nGodziny otwarcia\nPoniedziałek - niedziela 11:00-19:00 / ostatnie wejście o 18:15\nMuzeum Banksy'ego informacje\nPonad 150 prac najbardziej tajemniczego współczesnego artysty można oglądać w wyjątkowych pomieszczeniach postindustrialnych wnętrz Fabryki Platerów, Srebra i Wyrobów Metalowych Marcina Jarry, której początki sięgają 1886 roku i która zajmuje powierzchnię ponad tysiąca metrów kwadratowych. Banksy to bez wątpienia najsłynniejszy i najbardziej kontrowersyjny współczesny artysta uliczny. Muzeum Banksy'ego ma na celu przedstawienie postaci samego Banksy'ego i jego niezwykłego podejścia poprzez kreatywność, którą pokazał na ulicach całego świata. Odwiedzający odkryją mistrza sztuki ulicznej w kompleksowym i wciągającym doświadczeniu.\n\nBilety ulgowe obejmują:\nStudentów\nNauczycieli\nMłodzież do 18 roku życia\nSeniorów (powyżej 65 lat)\nGrupy (min. 10 osób)\nOsoby niepełnosprawne\nPakiet Rodzinny (minimum 4 osoby, w tym maksymalnie 2 rodziców, dzieci poniżej 18 roku życia)\nDzieci poniżej 6 roku życia mają wstęp bezpłatny\n\n> English version below <"
+        },
+        "en": {
+          "title": "Banksy Museum – exhibition",
+          "description": "We invite you to Banksy's Museum in Krakow - tickets are on sale now.\n\nOpening hours\nMonday - Sunday 11:00-19:00 / last entry at 18:15\nBanksy Museum information\nOver 150 works by the most mysterious contemporary artist can be viewed in the unique post-industrial interiors of the Marcin Jarra Plate, Silver and Metal Products Factory, whose origins date back to 1886 and which covers an area of over one thousand square metres. Banksy is undoubtedly the most famous and controversial contemporary street artist. The Banksy Museum aims to present Banksy himself and his extraordinary approach through the creativity he has shown on streets around the world. Visitors will discover the master of street art in a comprehensive and engaging"
+        },
+        "uk": {
+          "title": "Музей Бенксі – виставка",
+          "description": "Запрошуємо до Музею Бенксі у Кракові — квитки вже у продажу.\n\nГодини роботи\nПонеділок — неділя 11:00–19:00 / останній вхід о 18:15\nІнформація про Музей Бенксі\nПонад 150 робіт найзагадковішого сучасного митця можна побачити в унікальних постіндустріальних приміщеннях фабрики тарілок, срібла та металевих виробів Марціна Ярри, історія якої починається у 1886 році та яка займає площу понад тисячу квадратних метрів. Бенксі, без сумніву, найвідоміший і найсуперечливіший сучасний вуличний митець. Музей Бенксі має на меті представити постать самого Бенксі та його незвичайний підхід через творчість, яку він демонстрував на вулицях усього світу. Відвідувачі відкриють для себе майстра вуличного мистецтва у всеосяжному й захопливому"
+        }
+      },
+      "admission": {
+        "is_free": false
+      },
+      "district": "Stare Miasto",
+      "updated_at": "2026-11-29T15:35:28.328131+00:00"
     }
   }
 }

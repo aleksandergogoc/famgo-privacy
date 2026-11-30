@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:00:33.290680+00:00",
+  "updated_at": "2026-11-30T19:32:30.174360+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5728,6 +5728,42 @@
       "lat": 50.0607536,
       "lng": 19.9616009,
       "updated_at": "2026-11-28T15:11:48.870254+00:00"
+    },
+    "centrum kultury podgórza – klub kostrze": {
+      "name": "Centrum Kultury Podgórza – Klub Kostrze, Kraków",
+      "district": "Dębniki",
+      "address": "Centrum Kultury Podgórza – Klub Kostrze, Kraków",
+      "normalized": "centrum kultury podgórza – klub kostrze",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-11-30T18:37:19.575741+00:00"
+    },
+    "fablab małopolska": {
+      "name": "Fablab Małopolska, 65A, Królewska, Łobzów, Krowodrza, Kraków, województwo małopolskie, 30-081, Polska",
+      "district": "Krowodrza",
+      "address": "Fablab Małopolska, 65A, Królewska, Łobzów, Krowodrza, Kraków, województwo małopolskie, 30-081, Polska",
+      "normalized": "fablab małopolska",
+      "lat": 50.0739368,
+      "lng": 19.9126351,
+      "updated_at": "2026-11-30T19:01:57.644191+00:00"
+    },
+    "iskierka": {
+      "name": "Iskierka. Klub Domu Kultury Podgórze, 44, Żywiecka, Borek Fałęcki, Łagiewniki-Borek Fałęcki, Kraków, województwo małopolskie, 30-427, Polska",
+      "district": "Łagiewniki-Borek Fałęcki",
+      "address": "Iskierka. Klub Domu Kultury Podgórze, 44, Żywiecka, Borek Fałęcki, Łagiewniki-Borek Fałęcki, Kraków, województwo małopolskie, 30-427, Polska",
+      "normalized": "iskierka",
+      "lat": 50.0146625,
+      "lng": 19.9173577,
+      "updated_at": "2026-11-30T19:02:12.221512+00:00"
+    },
+    "narodowy stary teatr – scena kameralna": {
+      "name": "Narodowy Stary Teatr – Scena Kameralna, ul. Starowiślna 21",
+      "district": "Stare Miasto",
+      "address": "Narodowy Stary Teatr – Scena Kameralna, ul. Starowiślna 21",
+      "normalized": "narodowy stary teatr – scena kameralna",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-11-30T19:02:12.224011+00:00"
     }
   }
 }

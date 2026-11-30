@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:00:27.465155+00:00",
+  "updated_at": "2026-11-30T19:32:28.246401+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10563,6 +10563,51 @@
       "lat": 52.2432284,
       "lng": 20.9985792,
       "updated_at": "2026-11-29T15:40:40.014544+00:00"
+    },
+    "sala gimnastyczna": {
+      "name": "Sala gimnastyczna, ul. Koncertowa 8",
+      "district": "Ursynów",
+      "address": "Sala gimnastyczna, ul. Koncertowa 8",
+      "normalized": "sala gimnastyczna",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-11-30T19:13:17.637300+00:00"
+    },
+    "mal fundacja bona fide - w dobrej wierze ul. szklanych domów 13": {
+      "name": "MAL Fundacja Bona Fide - W Dobrej Wierze ul. Szklanych Domów 13",
+      "district": "Praga-Południe",
+      "address": "MAL Fundacja Bona Fide - W Dobrej Wierze ul. Szklanych Domów 13",
+      "normalized": "mal fundacja bona fide - w dobrej wierze ul. szklanych domów 13",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-11-30T19:13:17.637844+00:00"
+    },
+    "wawerskie centrum kultury filia falenica": {
+      "name": "Wawerskie Centrum Kultury Filia Falenica, ul. Walcownicza 2",
+      "district": "Wawer",
+      "address": "Wawerskie Centrum Kultury Filia Falenica, ul. Walcownicza 2",
+      "normalized": "wawerskie centrum kultury filia falenica",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-11-30T19:13:17.638320+00:00"
+    },
+    "centrum handlowe auchan piaseczno": {
+      "name": "Centrum Handlowe Auchan Piaseczno",
+      "district": "okolice Warszawy",
+      "address": "Centrum Handlowe Auchan Piaseczno",
+      "normalized": "centrum handlowe auchan piaseczno",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-11-30T19:13:17.638772+00:00"
+    },
+    "ul. dobra 56_66": {
+      "name": "ul. Dobra 56/66, Biblioteka Uniwersytecka w Warszawie",
+      "district": "Śródmieście",
+      "address": "ul. Dobra 56/66, Biblioteka Uniwersytecka w Warszawie",
+      "normalized": "ul. dobra 56_66",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-11-30T19:13:17.639225+00:00"
     }
   }
 }

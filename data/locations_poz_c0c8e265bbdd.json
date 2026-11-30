@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:00:26.145244+00:00",
+  "updated_at": "2026-11-30T19:32:22.979151+00:00",
   "places": {
     "2progi (poznań)": {
       "district": "Stare Miasto",
@@ -1980,6 +1980,51 @@
       "lat": 52.3485335,
       "lng": 16.7996929,
       "updated_at": "2026-11-29T15:54:51.439187+00:00"
+    },
+    "biżuterii...": {
+      "name": "Muzeum Biżuterii, 17/19, 27 Grudnia, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-737, Polska",
+      "district": "Stare Miasto",
+      "address": "Muzeum Biżuterii, 17/19, 27 Grudnia, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-737, Polska",
+      "normalized": "biżuterii...",
+      "lat": 52.4080345,
+      "lng": 16.9222218,
+      "updated_at": "2026-11-30T19:25:23.196800+00:00"
+    },
+    "poznański park naukowo-technologiczny": {
+      "name": "Poznański Park Naukowo-Technologiczny, 46, Rubież, Naramowice, Poznań, województwo wielkopolskie, 61-612, Polska",
+      "district": "Jeżyce",
+      "address": "Poznański Park Naukowo-Technologiczny, 46, Rubież, Naramowice, Poznań, województwo wielkopolskie, 61-612, Polska",
+      "normalized": "poznański park naukowo-technologiczny",
+      "lat": 52.455315,
+      "lng": 16.9555043,
+      "updated_at": "2026-11-30T19:27:22.502187+00:00"
+    },
+    "urząd marszałkowski": {
+      "name": "Urząd Marszałkowski Województwa Wielkopolskiego w Poznaniu, 34, Aleja Niepodległości, Przepadek, Stare Miasto, Poznań, województwo wielkopolskie, 61-714, Polska",
+      "district": "Stare Miasto",
+      "address": "Urząd Marszałkowski Województwa Wielkopolskiego w Poznaniu, 34, Aleja Niepodległości, Przepadek, Stare Miasto, Poznań, województwo wielkopolskie, 61-714, Polska",
+      "normalized": "urząd marszałkowski",
+      "lat": 52.4145962,
+      "lng": 16.9253659,
+      "updated_at": "2026-11-30T19:27:24.299147+00:00"
+    },
+    "asz.teatr": {
+      "name": "Asz.teatr, Wacława Gieburowskiego, Osiedle Bolesława Chrobrego, Piątkowo, Poznań, województwo wielkopolskie, 60-681, Polska",
+      "district": "Jeżyce",
+      "address": "Asz.teatr, Wacława Gieburowskiego, Osiedle Bolesława Chrobrego, Piątkowo, Poznań, województwo wielkopolskie, 60-681, Polska",
+      "normalized": "asz.teatr",
+      "lat": 52.4495344,
+      "lng": 16.9168015,
+      "updated_at": "2026-11-30T19:27:25.907639+00:00"
+    },
+    "kościół ewangelicko - metodystyczny w poznaniu": {
+      "name": "Kościół Ewangelicko - Metodystyczny w Poznaniu, ul. Ogrodowa 6, 61-820 Poznań",
+      "district": "Stare Miasto",
+      "address": "Kościół Ewangelicko - Metodystyczny w Poznaniu, ul. Ogrodowa 6, 61-820 Poznań",
+      "normalized": "kościół ewangelicko - metodystyczny w poznaniu",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-11-30T19:27:32.254230+00:00"
     }
   }
 }

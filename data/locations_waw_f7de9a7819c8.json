@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:33:09.998092+00:00",
+  "updated_at": "2026-12-03T07:34:04.788178+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10617,6 +10617,51 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-02T01:59:21.143696+00:00"
+    },
+    "rynek starego miasta": {
+      "name": "Rynek Starego Miasta, Staromiejskie, Stare Miasto, Śródmieście, Warszawa, województwo mazowieckie, 00-272, Polska",
+      "district": "Śródmieście",
+      "address": "Rynek Starego Miasta, Staromiejskie, Stare Miasto, Śródmieście, Warszawa, województwo mazowieckie, 00-272, Polska",
+      "normalized": "rynek starego miasta",
+      "lat": 52.2497655,
+      "lng": 21.0125178,
+      "updated_at": "2026-12-03T06:52:13.918300+00:00"
+    },
+    "dk rembertów aleja komandosów 8": {
+      "name": "04-485, Rembertów, Warszawa, województwo mazowieckie, Polska",
+      "district": "Rembertów",
+      "address": "04-485, Rembertów, Warszawa, województwo mazowieckie, Polska",
+      "normalized": "dk rembertów aleja komandosów 8",
+      "lat": 52.2537056,
+      "lng": 21.1652794,
+      "updated_at": "2026-12-03T06:58:29.143123+00:00"
+    },
+    "kino wisła: plac thomasa woodrowa wilsona 2": {
+      "name": "Kino Wisła, 2, Plac Thomasa Woodrowa Wilsona, Żoliborz Dziennikarski, Stary Żoliborz, Żoliborz, Warszawa, województwo mazowieckie, 01-615, Polska",
+      "district": "Żoliborz",
+      "address": "Kino Wisła, 2, Plac Thomasa Woodrowa Wilsona, Żoliborz Dziennikarski, Stary Żoliborz, Żoliborz, Warszawa, województwo mazowieckie, 01-615, Polska",
+      "normalized": "kino wisła: plac thomasa woodrowa wilsona 2",
+      "lat": 52.2697395,
+      "lng": 20.9868456,
+      "updated_at": "2026-12-03T06:58:30.625140+00:00"
+    },
+    "stara kordegarda": {
+      "name": "Stara Kordegarda, Łazienki Królewskie",
+      "district": "Śródmieście",
+      "address": "Stara Kordegarda, Łazienki Królewskie",
+      "normalized": "stara kordegarda",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-03T06:58:30.626434+00:00"
+    },
+    "żoliborz": {
+      "name": "Żoliborz",
+      "district": "Żoliborz",
+      "address": "Żoliborz",
+      "normalized": "żoliborz",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-03T06:58:30.627224+00:00"
     }
   }
 }

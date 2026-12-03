@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:33:11.516371+00:00",
+  "updated_at": "2026-12-03T07:34:06.704846+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5782,6 +5782,24 @@
       "lat": 0,
       "lng": 0,
       "updated_at": "2026-12-02T01:53:49.507721+00:00"
+    },
+    "kultury paleta": {
+      "name": "Klub Kultury „Paleta”, 91, Wrocławska, Krowodrza, Kraków, województwo małopolskie, 30-017, Polska",
+      "district": "Krowodrza",
+      "address": "Klub Kultury „Paleta”, 91, Wrocławska, Krowodrza, Kraków, województwo małopolskie, 30-017, Polska",
+      "normalized": "kultury paleta",
+      "lat": 50.0816163,
+      "lng": 19.9168672,
+      "updated_at": "2026-12-03T06:29:30.751518+00:00"
+    },
+    "stakkato • art space": {
+      "name": "Stakkato Art Space & Music Studio, Miodowa, Kazimierz, Stare Miasto, Kraków, województwo małopolskie, 31-037, Polska",
+      "district": "Stare Miasto",
+      "address": "Stakkato Art Space & Music Studio, Miodowa, Kazimierz, Stare Miasto, Kraków, województwo małopolskie, 31-037, Polska",
+      "normalized": "stakkato • art space",
+      "lat": 50.0544296,
+      "lng": 19.9487016,
+      "updated_at": "2026-12-03T06:38:30.353606+00:00"
     }
   }
 }

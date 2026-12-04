@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:34:04.788178+00:00",
+  "updated_at": "2026-12-04T15:51:41.759456+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10662,6 +10662,96 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-03T06:58:30.627224+00:00"
+    },
+    "lodowisko przed pkin": {
+      "name": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "district": "Ochota",
+      "address": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "normalized": "lodowisko przed pkin",
+      "lat": 52.2138636,
+      "lng": 21.0037346,
+      "updated_at": "2026-12-04T14:57:42.578707+00:00"
+    },
+    "ulica klaudyny 28a": {
+      "name": "Senat RP, Piotra Maszyńskiego, Powiśle-Solec, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-485, Polska",
+      "district": "Śródmieście",
+      "address": "Senat RP, Piotra Maszyńskiego, Powiśle-Solec, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-485, Polska",
+      "normalized": "ulica klaudyny 28a",
+      "lat": 52.2255319,
+      "lng": 21.029948,
+      "updated_at": "2026-12-04T14:58:03.178226+00:00"
+    },
+    "ul. polna 7a": {
+      "name": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "district": "Ochota",
+      "address": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "normalized": "ul. polna 7a",
+      "lat": 52.2138636,
+      "lng": 21.0037346,
+      "updated_at": "2026-12-04T14:58:27.082930+00:00"
+    },
+    "zajezdnia tramwajowa mokotów": {
+      "name": "Zajezdnia tramwajowa R-3 „Mokotów”, 27, Służewiec, Mokotów, Warszawa, województwo mazowieckie, 02-640, Polska",
+      "district": "Mokotów",
+      "address": "Zajezdnia tramwajowa R-3 „Mokotów”, 27, Służewiec, Mokotów, Warszawa, województwo mazowieckie, 02-640, Polska",
+      "normalized": "zajezdnia tramwajowa mokotów",
+      "lat": 52.1872434,
+      "lng": 20.9996719,
+      "updated_at": "2026-12-04T14:58:39.494601+00:00"
+    },
+    "stara kordegarda (20.11 - 22.01)": {
+      "name": "Stajnie Kubickiego, 29 Listopada, Powiśle-Solec, Ujazdów, Śródmieście, Warszawa, województwo mazowieckie, 00-465, Polska",
+      "district": "Śródmieście",
+      "address": "Stajnie Kubickiego, 29 Listopada, Powiśle-Solec, Ujazdów, Śródmieście, Warszawa, województwo mazowieckie, 00-465, Polska",
+      "normalized": "stara kordegarda (20.11 - 22.01)",
+      "lat": 52.2145733,
+      "lng": 21.0389367,
+      "updated_at": "2026-12-04T15:12:53.095048+00:00"
+    },
+    "stadion narodowy": {
+      "name": "Stadion Narodowy, aleja Zieleniecka 1",
+      "district": "Praga-Południe",
+      "address": "Stadion Narodowy, aleja Zieleniecka 1",
+      "normalized": "stadion narodowy",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-04T15:12:54.947580+00:00"
+    },
+    "redutowa 27a": {
+      "name": "Redutowa 27A",
+      "district": "Ochota",
+      "address": "Redutowa 27A",
+      "normalized": "redutowa 27a",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-04T15:12:54.947874+00:00"
+    },
+    "auchan janki": {
+      "name": "Auchan Janki, ul. Mszczonowska 3",
+      "district": "okolice Warszawy",
+      "address": "Auchan Janki, ul. Mszczonowska 3",
+      "normalized": "auchan janki",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-04T15:12:54.948107+00:00"
+    },
+    "modlińska 197": {
+      "name": "Modlińska 197",
+      "district": "Białołęka",
+      "address": "Modlińska 197",
+      "normalized": "modlińska 197",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-04T15:12:54.948351+00:00"
+    },
+    "biblioteka dla dzieci i młodzieży nr liv": {
+      "name": "Biblioteka dla Dzieci i Młodzieży nr LIV, ul. Ludowa 4",
+      "district": "Mokotów",
+      "address": "Biblioteka dla Dzieci i Młodzieży nr LIV, ul. Ludowa 4",
+      "normalized": "biblioteka dla dzieci i młodzieży nr liv",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-04T15:12:54.948595+00:00"
     }
   }
 }

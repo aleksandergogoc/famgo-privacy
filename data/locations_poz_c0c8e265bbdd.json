@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:33:58.617464+00:00",
+  "updated_at": "2026-12-04T15:51:35.395212+00:00",
   "places": {
     "2progi (poznań)": {
       "district": "Stare Miasto",
@@ -2043,6 +2043,24 @@
       "lat": 52.4311613,
       "lng": 16.9403773,
       "updated_at": "2026-12-03T07:31:12.180481+00:00"
+    },
+    "raszyn ul. rynarzewska 9": {
+      "name": "Poznań, powiat poznański, województwo wielkopolskie, Polska",
+      "district": "Poznań - Pozostałe",
+      "address": "Poznań, powiat poznański, województwo wielkopolskie, Polska",
+      "normalized": "raszyn ul. rynarzewska 9",
+      "lat": 52.4006632,
+      "lng": 16.9197326,
+      "updated_at": "2026-12-04T15:47:00.766021+00:00"
+    },
+    "piaskowa 3d_1": {
+      "name": "Piaskowa, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-753, Polska",
+      "district": "Stare Miasto",
+      "address": "Piaskowa, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-753, Polska",
+      "normalized": "piaskowa 3d_1",
+      "lat": 52.4112519,
+      "lng": 16.938764,
+      "updated_at": "2026-12-04T15:48:55.293244+00:00"
     }
   }
 }

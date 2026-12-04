@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:34:01.669522+00:00",
+  "updated_at": "2026-12-04T15:51:38.543962+00:00",
   "places": {
     "\"bibuła\" – tajna drukarnia józefa i marii piłsudskich (łódź": {
       "district": "Bałuty",
@@ -1233,6 +1233,15 @@
       "lat": 51.704091,
       "lng": 19.4337908,
       "updated_at": "2026-12-03T07:08:49.438373+00:00"
+    },
+    "mediateka memo": {
+      "name": "Mediateka MeMo, 5, Stanisława Moniuszki, Centrum, Łódź-Śródmieście, Łódź, województwo łódzkie, 90-101, Polska",
+      "district": "Śródmieście",
+      "address": "Mediateka MeMo, 5, Stanisława Moniuszki, Centrum, Łódź-Śródmieście, Łódź, województwo łódzkie, 90-101, Polska",
+      "normalized": "mediateka memo",
+      "lat": 51.7680166,
+      "lng": 19.4585187,
+      "updated_at": "2026-12-04T15:32:28.998419+00:00"
     }
   }
 }

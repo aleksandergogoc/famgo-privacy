@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:34:00.133891+00:00",
+  "updated_at": "2026-12-04T15:51:36.974887+00:00",
   "places": {
     "scena teatralna not": {
       "district": "Śródmieście",
@@ -2015,6 +2015,42 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-03T07:27:33.790540+00:00"
+    },
+    "jaśkowa dolina 7": {
+      "name": "7, Jaśkowa Dolina, Wrzeszcz Górny, Gdańsk, województwo pomorskie, 80-252, Polska",
+      "district": "Wrzeszcz",
+      "address": "7, Jaśkowa Dolina, Wrzeszcz Górny, Gdańsk, województwo pomorskie, 80-252, Polska",
+      "normalized": "jaśkowa dolina 7",
+      "lat": 54.376482,
+      "lng": 18.6071259,
+      "updated_at": "2026-12-04T15:38:54.999129+00:00"
+    },
+    "targ węglowy": {
+      "name": "Targ Węglowy, Osiek, Stare Miasto, Śródmieście, Gdańsk, województwo pomorskie, 80-886, Polska",
+      "district": "Śródmieście",
+      "address": "Targ Węglowy, Osiek, Stare Miasto, Śródmieście, Gdańsk, województwo pomorskie, 80-886, Polska",
+      "normalized": "targ węglowy",
+      "lat": 54.3511475,
+      "lng": 18.6480111,
+      "updated_at": "2026-12-04T15:38:56.555723+00:00"
+    },
+    "centrum handlowe osowa": {
+      "name": "Centrum Handlowe Osowa, 48, Spacerowa, Owczary, Osowa, Gdańsk, województwo pomorskie, 80-299, Polska",
+      "district": "Oliwa",
+      "address": "Centrum Handlowe Osowa, 48, Spacerowa, Owczary, Osowa, Gdańsk, województwo pomorskie, 80-299, Polska",
+      "normalized": "centrum handlowe osowa",
+      "lat": 54.4255427,
+      "lng": 18.491139,
+      "updated_at": "2026-12-04T15:39:42.498733+00:00"
+    },
+    "centrum handlowe osowa (gdańsk-wysoka)": {
+      "name": "Centrum Handlowe Osowa (Gdańsk-Wysoka)",
+      "district": "Oliwa",
+      "address": "Centrum Handlowe Osowa (Gdańsk-Wysoka)",
+      "normalized": "centrum handlowe osowa (gdańsk-wysoka)",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-04T15:42:53.019145+00:00"
     }
   }
 }

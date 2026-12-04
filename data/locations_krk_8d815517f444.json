@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:34:06.704846+00:00",
+  "updated_at": "2026-12-04T15:51:43.744591+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5800,6 +5800,42 @@
       "lat": 50.0544296,
       "lng": 19.9487016,
       "updated_at": "2026-12-03T06:38:30.353606+00:00"
+    },
+    "krakowskie centrum edukacji klimatycznej": {
+      "name": "Płaszów Niemiecki nazistowski obóz koncentracyjny, Abrahama, Stare Podgórze, Podgórze, Kraków, województwo małopolskie, 30-555, Polska",
+      "district": "Podgórze",
+      "address": "Płaszów Niemiecki nazistowski obóz koncentracyjny, Abrahama, Stare Podgórze, Podgórze, Kraków, województwo małopolskie, 30-555, Polska",
+      "normalized": "krakowskie centrum edukacji klimatycznej",
+      "lat": 50.0323915,
+      "lng": 19.9633651,
+      "updated_at": "2026-12-04T14:31:11.363882+00:00"
+    },
+    "plac szczepański": {
+      "name": "Plac Szczepański, Stare Miasto, Kraków, województwo małopolskie, 31-011, Polska",
+      "district": "Stare Miasto",
+      "address": "Plac Szczepański, Stare Miasto, Kraków, województwo małopolskie, 31-011, Polska",
+      "normalized": "plac szczepański",
+      "lat": 50.063788,
+      "lng": 19.9355306,
+      "updated_at": "2026-12-04T14:54:31.093746+00:00"
+    },
+    "kawiarnia złoty róg": {
+      "name": "Złoty Róg, Henryka Rodakowskiego, Bronowice, Kraków, województwo małopolskie, 30-094, Polska",
+      "district": "Bronowice",
+      "address": "Złoty Róg, Henryka Rodakowskiego, Bronowice, Kraków, województwo małopolskie, 30-094, Polska",
+      "normalized": "kawiarnia złoty róg",
+      "lat": 50.0812421,
+      "lng": 19.8992893,
+      "updated_at": "2026-12-04T14:54:35.555184+00:00"
+    },
+    "park bronowicki przy forcie": {
+      "name": "Park Bronowicki przy Forcie, Bronowice, Kraków, województwo małopolskie, Polska",
+      "district": "Bronowice",
+      "address": "Park Bronowicki przy Forcie, Bronowice, Kraków, województwo małopolskie, Polska",
+      "normalized": "park bronowicki przy forcie",
+      "lat": 50.0812341,
+      "lng": 19.8998052,
+      "updated_at": "2026-12-04T14:54:36.881727+00:00"
     }
   }
 }

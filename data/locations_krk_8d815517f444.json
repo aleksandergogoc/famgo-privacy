@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:51:43.744591+00:00",
+  "updated_at": "2026-12-06T16:27:11.945018+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5836,6 +5836,15 @@
       "lat": 50.0812341,
       "lng": 19.8998052,
       "updated_at": "2026-12-04T14:54:36.881727+00:00"
+    },
+    "auditorium maximum uniwersytetu jagiellońskiego": {
+      "name": "Auditorium Maximum Uniwersytetu Jagiellońskiego,  ul. Krupnicza 33",
+      "district": "Nowa Huta",
+      "address": "Auditorium Maximum Uniwersytetu Jagiellońskiego,  ul. Krupnicza 33",
+      "normalized": "auditorium maximum uniwersytetu jagiellońskiego",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-06T15:44:33.309180+00:00"
     }
   }
 }

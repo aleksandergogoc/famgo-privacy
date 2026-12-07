@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:51:40.112043+00:00",
+  "updated_at": "2026-12-07T19:42:36.133086+00:00",
   "places": {
     "aquapark brochów we wrocławiu polna 10": {
       "district": "Stare Miasto",
@@ -3760,6 +3760,42 @@
       "lat": 51.0850838,
       "lng": 17.0444933,
       "updated_at": "2026-12-04T15:17:10.354052+00:00"
+    },
+    "tor wyścigowy we wrocławiu rakietowa 39": {
+      "name": "Wrocław, Rogowska, Nowy Dwór, Wrocław, województwo dolnośląskie, 54-438, Polska",
+      "district": "Fabryczna",
+      "address": "Wrocław, Rogowska, Nowy Dwór, Wrocław, województwo dolnośląskie, 54-438, Polska",
+      "normalized": "tor wyścigowy we wrocławiu rakietowa 39",
+      "lat": 51.1183985,
+      "lng": 16.9568182,
+      "updated_at": "2026-12-07T19:17:44.925807+00:00"
+    },
+    "wnętrz domar braniborska 14": {
+      "name": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "district": "Śródmieście",
+      "address": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "normalized": "wnętrz domar braniborska 14",
+      "lat": 51.112118,
+      "lng": 17.0639117,
+      "updated_at": "2026-12-07T19:17:50.993285+00:00"
+    },
+    "cal plac grunwaldzki marii curie-skłodowskiej 63a": {
+      "name": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "district": "Śródmieście",
+      "address": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "normalized": "cal plac grunwaldzki marii curie-skłodowskiej 63a",
+      "lat": 51.112118,
+      "lng": 17.0639117,
+      "updated_at": "2026-12-07T19:17:54.880613+00:00"
+    },
+    "sala audytoryjna wck": {
+      "name": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "district": "Śródmieście",
+      "address": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "normalized": "sala audytoryjna wck",
+      "lat": 51.112118,
+      "lng": 17.0639117,
+      "updated_at": "2026-12-07T19:20:12.538808+00:00"
     }
   }
 }

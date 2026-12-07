@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:27:11.945018+00:00",
+  "updated_at": "2026-12-07T19:42:39.560766+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5845,6 +5845,15 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-06T15:44:33.309180+00:00"
+    },
+    "van gogh & vincent": {
+      "name": "Płaszów Niemiecki nazistowski obóz koncentracyjny, Abrahama, Stare Podgórze, Podgórze, Kraków, województwo małopolskie, 30-555, Polska",
+      "district": "Podgórze",
+      "address": "Płaszów Niemiecki nazistowski obóz koncentracyjny, Abrahama, Stare Podgórze, Podgórze, Kraków, województwo małopolskie, 30-555, Polska",
+      "normalized": "van gogh & vincent",
+      "lat": 50.0323915,
+      "lng": 19.9633651,
+      "updated_at": "2026-12-07T18:50:34.679244+00:00"
     }
   }
 }

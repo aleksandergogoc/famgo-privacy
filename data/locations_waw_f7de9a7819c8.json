@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:27:09.894015+00:00",
+  "updated_at": "2026-12-07T19:42:37.794147+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10761,6 +10761,78 @@
       "lat": 0,
       "lng": 0,
       "updated_at": "2026-12-06T15:55:40.317317+00:00"
+    },
+    "osiedlowy klub piaski ul. broniewskiego 71": {
+      "name": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "district": "Ochota",
+      "address": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "normalized": "osiedlowy klub piaski ul. broniewskiego 71",
+      "lat": 52.2138636,
+      "lng": 21.0037346,
+      "updated_at": "2026-12-07T19:04:04.150490+00:00"
+    },
+    "zastów - sala widowiskowa": {
+      "name": "13, Lucerny, Zastów, Zerzeń, Wawer, Warszawa, województwo mazowieckie, 04-687, Polska",
+      "district": "Wawer",
+      "address": "13, Lucerny, Zastów, Zerzeń, Wawer, Warszawa, województwo mazowieckie, 04-687, Polska",
+      "normalized": "zastów - sala widowiskowa",
+      "lat": 52.214512,
+      "lng": 21.1355274,
+      "updated_at": "2026-12-07T19:04:17.781992+00:00"
+    },
+    "pałac staszica - sala pod kopułą": {
+      "name": "Polska Akademia Nauk, 72, Nowy Świat, Centrum, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-330, Polska",
+      "district": "Śródmieście",
+      "address": "Polska Akademia Nauk, 72, Nowy Świat, Centrum, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-330, Polska",
+      "normalized": "pałac staszica - sala pod kopułą",
+      "lat": 52.2377936,
+      "lng": 21.0181978,
+      "updated_at": "2026-12-07T19:04:30.628755+00:00"
+    },
+    "karuzela sala zabaw": {
+      "name": "6, Aleja Rzeczypospolitej, Nowy Wilanów, Błonia Wilanowskie, Wilanów, Warszawa, województwo mazowieckie, 02-972, Polska",
+      "district": "Wilanów",
+      "address": "6, Aleja Rzeczypospolitej, Nowy Wilanów, Błonia Wilanowskie, Wilanów, Warszawa, województwo mazowieckie, 02-972, Polska",
+      "normalized": "karuzela sala zabaw",
+      "lat": 52.1584994,
+      "lng": 21.0760171,
+      "updated_at": "2026-12-07T19:04:37.552115+00:00"
+    },
+    "sala pl. vogla 62": {
+      "name": "Plac Vogla, 62, Zygmunta Vogla, Bartyki, Zawady, Wilanów, Warszawa, województwo mazowieckie, 02-990, Polska",
+      "district": "Wilanów",
+      "address": "Plac Vogla, 62, Zygmunta Vogla, Bartyki, Zawady, Wilanów, Warszawa, województwo mazowieckie, 02-990, Polska",
+      "normalized": "sala pl. vogla 62",
+      "lat": 52.1658972,
+      "lng": 21.1109088,
+      "updated_at": "2026-12-07T19:04:52.964497+00:00"
+    },
+    "stawki 3": {
+      "name": "3, Stawki, Muranów, Śródmieście, Warszawa, województwo mazowieckie, 00-193, Polska",
+      "district": "Śródmieście",
+      "address": "3, Stawki, Muranów, Śródmieście, Warszawa, województwo mazowieckie, 00-193, Polska",
+      "normalized": "stawki 3",
+      "lat": 52.2534975,
+      "lng": 20.9929042,
+      "updated_at": "2026-12-07T19:05:30.549998+00:00"
+    },
+    "mal we włochach ul. rejonowa 6_8": {
+      "name": "MAL we Włochach ul. Rejonowa 6/8",
+      "district": "Włochy",
+      "address": "MAL we Włochach ul. Rejonowa 6/8",
+      "normalized": "mal we włochach ul. rejonowa 6_8",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-07T19:17:04.151825+00:00"
+    },
+    "ul. 3 maja 8a": {
+      "name": "ul. 3 Maja 8a, Pruszków",
+      "district": "okolice Warszawy",
+      "address": "ul. 3 Maja 8a, Pruszków",
+      "normalized": "ul. 3 maja 8a",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-07T19:17:04.152328+00:00"
     }
   }
 }

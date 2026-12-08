@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:42:39.560766+00:00",
+  "updated_at": "2026-12-08T18:50:36.959778+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5854,6 +5854,33 @@
       "lat": 50.0323915,
       "lng": 19.9633651,
       "updated_at": "2026-12-07T18:50:34.679244+00:00"
+    },
+    "mocak": {
+      "name": "MOCAK, ul. Lipowa 4, Kraków",
+      "district": "Podgórze",
+      "address": "MOCAK, ul. Lipowa 4, Kraków",
+      "normalized": "mocak",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-12-08T17:49:47.162089+00:00"
+    },
+    "filia nr 7": {
+      "name": "33, Aleja Pokoju, Dąbie, Grzegórzki, Kraków, województwo małopolskie, 31-557, Polska",
+      "district": "Grzegórzki",
+      "address": "33, Aleja Pokoju, Dąbie, Grzegórzki, Kraków, województwo małopolskie, 31-557, Polska",
+      "normalized": "filia nr 7",
+      "lat": 50.0588267,
+      "lng": 19.9758762,
+      "updated_at": "2026-12-08T18:10:34.099013+00:00"
+    },
+    "park bronowicki": {
+      "name": "Park Bronowicki przy Forcie, Bronowice, Kraków, województwo małopolskie, Polska",
+      "district": "Bronowice",
+      "address": "Park Bronowicki przy Forcie, Bronowice, Kraków, województwo małopolskie, Polska",
+      "normalized": "park bronowicki",
+      "lat": 50.0812341,
+      "lng": 19.8998052,
+      "updated_at": "2026-12-08T18:10:56.068079+00:00"
     }
   }
 }

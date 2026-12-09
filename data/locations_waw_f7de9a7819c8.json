@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:50:35.065320+00:00",
+  "updated_at": "2026-12-09T21:08:17.902444+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10842,6 +10842,60 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-08T18:17:58.049185+00:00"
+    },
+    "wck filia anin - pracownia ceramiki": {
+      "name": "13, V Poprzeczna, Anin, Wawer, Warszawa, województwo mazowieckie, 04-611, Polska",
+      "district": "Wawer",
+      "address": "13, V Poprzeczna, Anin, Wawer, Warszawa, województwo mazowieckie, 04-611, Polska",
+      "normalized": "wck filia anin - pracownia ceramiki",
+      "lat": 52.2199712,
+      "lng": 21.1603187,
+      "updated_at": "2026-12-09T20:29:19.726716+00:00"
+    },
+    "klubokawiarnia kicia kocia": {
+      "name": "Klubokawiarnia Kicia Kocia, 68, Aleja Stanów Zjednoczonych, Grochów-Południowy, Grochów, Praga-Południe, Warszawa, województwo mazowieckie, 04-036, Polska",
+      "district": "Praga-Południe",
+      "address": "Klubokawiarnia Kicia Kocia, 68, Aleja Stanów Zjednoczonych, Grochów-Południowy, Grochów, Praga-Południe, Warszawa, województwo mazowieckie, 04-036, Polska",
+      "normalized": "klubokawiarnia kicia kocia",
+      "lat": 52.2417613,
+      "lng": 21.0838369,
+      "updated_at": "2026-12-09T20:29:27.815891+00:00"
+    },
+    "przedszkole nr 16": {
+      "name": "Przedszkole nr 16, ul. Wojciecha Górskiego 5A",
+      "district": "Śródmieście",
+      "address": "Przedszkole nr 16, ul. Wojciecha Górskiego 5A",
+      "normalized": "przedszkole nr 16",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-09T20:36:12.586257+00:00"
+    },
+    "ziemi pan": {
+      "name": "Muzeum Ziemi PAN, al. Na Skarpie 20/26",
+      "district": "Śródmieście",
+      "address": "Muzeum Ziemi PAN, al. Na Skarpie 20/26",
+      "normalized": "ziemi pan",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-09T20:36:12.586645+00:00"
+    },
+    "szkoła podstawowa nr 368 im. polskich olimpijczyków": {
+      "name": "Szkoła Podstawowa nr 368 im. Polskich Olimpijczyków, ul. Hemara 16",
+      "district": "Białołęka",
+      "address": "Szkoła Podstawowa nr 368 im. Polskich Olimpijczyków, ul. Hemara 16",
+      "normalized": "szkoła podstawowa nr 368 im. polskich olimpijczyków",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-09T20:36:12.586983+00:00"
+    },
+    "dom społeczny": {
+      "name": "Dom Społeczny, ul. Obozowa 85",
+      "district": "Wola",
+      "address": "Dom Społeczny, ul. Obozowa 85",
+      "normalized": "dom społeczny",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-09T20:36:12.587314+00:00"
     }
   }
 }

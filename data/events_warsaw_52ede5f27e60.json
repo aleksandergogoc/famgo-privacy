@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:17:59.956764+00:00",
+  "updated_at": "2026-12-09T20:06:59.355294+00:00",
   "events": {
     "d-wi-kami-m-wi-c-2026-12-12": {
       "real_source": "https://www.malywarszawiak.pl/",
@@ -153,47 +153,6 @@
         "max": 18
       },
       "image": null
-    },
-    "p-artem-2026-12-09T19:00:00": {
-      "scrapped_timestamp": "2026-07-14T08:23:27.239995+00:00",
-      "scrapped_url": "https://warszawa.naszemiasto.pl/pol-zartem/kw/c5-2862381",
-      "category": "Theater",
-      "description": "„Pół żartem…” – każda rodzina kryje sekrety, które potrafią wywrócić życie do góry nogami. Wyobraź sobie upalny weekend na wsi: stary, lekko zarośnięty dom, dziki sad pełen jabłek, basen, który pamięta lepsze czasy i powrót dorosłych dzieci do rodzinnych pieleszy. Brzmi sielsko? Oj, nie tak szybko! Tu każdy ma swoje dziwactwa, a największym z nich jest… miłość. Czy da się pogodzić z przeszłością, nie tracąc kontaktu z rzeczywistością? Czy wyobraźnia to ucieczka, czy może ratunek? I czy na pewno wszyscy...",
-      "date": "2026-12-09T18:00:00+00:00",
-      "translations": {
-        "pl": {
-          "description": "„Pół żartem…” – każda rodzina kryje sekrety, które potrafią wywrócić życie do góry nogami. Wyobraź sobie upalny weekend na wsi: stary, lekko zarośnięty dom, dziki sad pełen jabłek, basen, który pamięta lepsze czasy i powrót dorosłych dzieci do rodzinnych pieleszy. Brzmi sielsko? Oj, nie tak szybko! Tu każdy ma swoje dziwactwa, a największym z nich jest… miłość. Czy da się pogodzić z przeszłością, nie tracąc kontaktu z rzeczywistością? Czy wyobraźnia to ucieczka, czy może ratunek? I czy na pewno wszyscy...",
-          "title": "PÓŁ ŻARTEM…"
-        },
-        "uk": {
-          "description": "«Пів жартом…» – кожна родина приховує секрети, які можуть перевернути життя з ніг на голову. Уявіть собі спекотний вікенд у селі: старий, трохи зарослий будинок, дикий сад, повний яблук, басейн, який пам'ятає кращі часи, і повернення дорослих дітей до рідного гнізда. Звучить ідилічно? Ой, не так швидко! Тут кожен має свої дивацтва, а найбільшим з них є… любов. Чи можливо примиритися з минулим, не втрачаючи зв'язку з реальністю? Чи є уява втечею, чи, можливо, порятунком? І чи справді всі...",
-          "title": "ПІВ ЖАРТОМ…"
-        },
-        "en": {
-          "description": "\"Half joking...\" - every family hides secrets that can turn life upside down. Imagine a hot weekend in the countryside: an old, slightly overgrown house, a wild orchard full of apples, a pool that remembers better days, and the return of adult children to their family home. Sounds idyllic? Oh, not so fast! Here, everyone has their quirks, and the biggest of them all is... love. Can one reconcile with the past without losing touch with reality? Is imagination an escape, or perhaps a rescue? And are we sure that everyone...",
-          "title": "HALF JOKING..."
-        }
-      },
-      "url": "https://warszawa.naszemiasto.pl/pol-zartem/kw/c5-2862381",
-      "end_date": "2026-12-09T18:00:00+00:00",
-      "district": "Śródmieście",
-      "updated_at": "2026-07-14T08:23:59.194000+00:00",
-      "source": "naszemiasto.pl",
-      "startTimeKnown": true,
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://biletyna.pl/spektakl/Pol-zartem-Teatr-Capitol/Warszawa?utm_source=polskapress&utm_medium=APIv2&utm_campaign=general"
-      },
-      "location": {
-        "district": "Śródmieście",
-        "name": "Teatr Capitol - Duża Scena (Warszawa)"
-      },
-      "title": "PÓŁ ŻARTEM…",
-      "age_range": {
-        "min": 0,
-        "max": 18
-      },
-      "image": "https://d-pa.ppstatic.pl/frames/pa-def/b4/6a/1_971804465_original.jpg"
     },
     "p-artem-2026-12-26T19:00:00+01:00": {
       "title": "PÓŁ ŻARTEM…",
@@ -2821,48 +2780,6 @@
       "district": "Śródmieście",
       "updated_at": "2026-11-02T15:25:33.783202+00:00"
     },
-    "rodzinne-zaj-cia-koszykarskie-2026-12-08T19:30:00+01:00": {
-      "title": "Rodzinne zajęcia koszykarskie",
-      "date": "2026-12-08T19:30:00+01:00",
-      "end_date": "2026-12-08T19:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Centrum Sportu Wilanów w ramach programu AKTYWNA RODZINA zaprasza “Zagrajmy wspólnie w kosza od 6 października w hali Uprawna 9/17”.\n\nBezpłatne, rodzinne zajęcia z trenerem - WTORKI w godz. 19:30-21:00 do 15 grudnia.\n\nZapisy >> e-mail csw@wilanow.pl 22 885 00 60 wew. 109.\n\nZapraszamy!",
-      "image": "https://waw4free.pl/upload/wydarzenia-warszawa-1793616003.jpg",
-      "location": {
-        "name": "Hala sportowa, ul. Uprawna 9/17",
-        "district": "Wilanów"
-      },
-      "url": "https://sport.um.warszawa.pl/waw/csw/-/zagrajmy-wspolnie-w-kosza-w-hali-uprawna-9-17",
-      "source": "waw4free.pl",
-      "real_source": "https://waw4free.pl/",
-      "scrapped_url": "https://sport.um.warszawa.pl/waw/csw/-/zagrajmy-wspolnie-w-kosza-w-hali-uprawna-9-17",
-      "scrapped_timestamp": "2026-11-02T15:19:44.285148+00:00",
-      "category": "Sports",
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Rodzinne zajęcia koszykarskie",
-          "description": "Centrum Sportu Wilanów w ramach programu AKTYWNA RODZINA zaprasza “Zagrajmy wspólnie w kosza od 6 października w hali Uprawna 9/17”.\n\nBezpłatne, rodzinne zajęcia z trenerem - WTORKI w godz. 19:30-21:00 do 15 grudnia.\n\nZapisy >> e-mail csw@wilanow.pl 22 885 00 60 wew. 109.\n\nZapraszamy!"
-        },
-        "en": {
-          "title": "Family Basketball Activities",
-          "description": "The Sports Center Wilanów, as part of the ACTIVE FAMILY program, invites you to \"Let's Play Basketball Together starting October 6 at the Uprawna 9/17 hall\".\n\nFree family activities with a coach - TUESDAYS from 19:30 to 21:00 until December 15.\n\nRegistration >> e-mail csw@wilanow.pl 22 885 00 60 ext. 109.\n\nWe invite you!"
-        },
-        "uk": {
-          "title": "Сімейні заняття з баскетболу",
-          "description": "Центр Спорту Віланов у рамках програми АКТИВНА СІМ'Я запрошує “Граємо разом у баскетбол з 6 жовтня в залі Управа 9/17”.\n\nБезкоштовні, сімейні заняття з тренером - ВІВТОРКИ з 19:30 до 21:00 до 15 грудня.\n\nЗаписи >> e-mail csw@wilanow.pl 22 885 00 60 внутр. 109.\n\nЗапрошуємо!"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Wilanów",
-      "updated_at": "2026-11-02T15:25:33.783614+00:00"
-    },
     "rodzinne-zaj-cia-koszykarskie-2026-12-15T19:30:00+01:00": {
       "title": "Rodzinne zajęcia koszykarskie",
       "date": "2026-12-15T19:30:00+01:00",
@@ -3269,49 +3186,6 @@
       },
       "district": "Ursus",
       "updated_at": "2026-11-10T15:08:00.782402+00:00"
-    },
-    "dziadek-do-orzech-w-balet-przy-wiecach-2026-12-09T20:30:00+01:00": {
-      "title": "Dziadek do Orzechów – balet przy świecach",
-      "date": "2026-12-09T20:30:00+01:00",
-      "end_date": "2026-12-09T20:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Poznaj Candle Live Music - muzykę, którą nie tylko usłyszysz, ale i poczujesz. Wyobraź sobie wyjątkową przestrzeń rozświetloną blaskiem tysiąca świec, dźwięki muzyki na żywo i atmosferę, która pozwala na chwilę oderwać się od codzienności. Właśnie takie doświadczenia tworzymy w Candle Live Music. Należymy do pionierów, którzy przynieśli magię koncertów przy świecach do Polski, łącząc muzykę na żywo z niezwykłą oprawą wizualną. Na naszych scenach występują utalentowani artyści związani z polskimi filharmoniami, operami i innymi renomowanymi instytucjami muzycznymi.\nZa nami tysiące wydarzeń i setki tysięcy słuchaczy, a ocena 4,8/5 w Google potwierdza, że te muzyczne spotkania pozostają w pamięci na długo. Zapraszamy na absolutnie wyjątkowy spektakl \"Dziadek do Orzechów\", który w blasku tysiąca świec przeniesie Cię wprost do serca najpiękniejszej zimowej baśni!\nPozwól sobie na chwilę zachwytu i daj się porwać magii Świąt. W kameralnej, romantycznej scenerii wypełnionej ciepłym światłem płomieni ożyją dziecięce marzenia, walczące ołowiane żołnierzyki i baśniowa Kraina Słodyczy. Ponadczasowa, genialna muzyka Piotra Czajkowskiego połączona z mistrzowską choreografią wprowadzi każdego w prawdziwie świąteczny, pełen ciepła nastrój. To niezwykłe uczta dla zmysłów - zachwycające, bogato zdobione stroje tancerzy, migoczące w świetle świec, dodają każdemu ruchowi niezwykłego blasku i elegancji. Zobacz klasyczny balet w odsłonie, która porusza najczulsze struny emocji!\nCzego możecie się spodziewać?\n• Magii Świąt w blasku tysiąca świec - niepowtarzalna oprawa wizualna budująca wyjątkowy, pełen ciepła i nostalgii zimowy nastrój.\n• Zachwycających, podświetlanych kostiumów - bogato zdobione stroje z subtelnymi akcentami świetlnymi, które zjawiskowo reagują z płomieniami świec, tworząc na scenie prawdziwie magiczny i niespotykany dotąd efekt wizualny.\n• Wirtuozerskiego tańca i muzyki na żywo - najpiękniejsze fragmenty słynnego dzieła Czajkowskiego w wykonaniu profesjonalnych artystów.\n• Głębokich wzruszeń i elegancji - spektakl, który pozwala na chwilę oderwać się od codziennego pędu i poczuć prawdziwy czar grudniowych wieczorów.\nTo wydarzenie idealne dla każdego - dla par pragnących romantycznego wieczoru, rodzin ze starszymi dziećmi oraz grup przyjaciół. Nie musisz być znawcą baletu, aby bez pamięci zakochać się w tej atmosferze!\nInformacje dodatkowe:\n• Czas trwania: około 75 minut.\n• Grupa baletowa składa się z sześciu profesjonalistów: baletnic i tancerzy baletowych.\n• Na widowisko zapraszamy dorosłych i dzieci od 7 roku życia pod opieką opiekuna\nKto zagra?\nTancerze baletowi oraz kwartet smyczkowy w klasycznym składzie:\nI Skrzypce • II Skrzypce • Wiolonczela • Altówka",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/9556fbf7-bfbf-47bf-9a3e-98d74f1b8e0d/9f70bf28-b637-4801-a636-6979b7418ca2.jpg",
-      "location": {
-        "name": "Terminal Kultury Gocław, ul. Jana Nowaka-Jeziorańskiego 24, 03-984 Warszawa",
-        "district": "Praga-Południe"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/dziadek-do-orzechow-balet-przy-swiecach-9556fbf7-bfbf-47bf-9a3e-98d74f1b8e0d",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/dziadek-do-orzechow-balet-przy-swiecach-9556fbf7-bfbf-47bf-9a3e-98d74f1b8e0d",
-      "scrapped_timestamp": "2026-11-10T15:07:38.690180+00:00",
-      "category": "Music & Dance",
-      "additional_categories": [
-        "Theater"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Dziadek do Orzechów – balet przy świecach",
-          "description": "Poznaj Candle Live Music - muzykę, którą nie tylko usłyszysz, ale i poczujesz. Wyobraź sobie wyjątkową przestrzeń rozświetloną blaskiem tysiąca świec, dźwięki muzyki na żywo i atmosferę, która pozwala na chwilę oderwać się od codzienności. Właśnie takie doświadczenia tworzymy w Candle Live Music. Należymy do pionierów, którzy przynieśli magię koncertów przy świecach do Polski, łącząc muzykę na żywo z niezwykłą oprawą wizualną. Na naszych scenach występują utalentowani artyści związani z polskimi filharmoniami, operami i innymi renomowanymi instytucjami muzycznymi.\nZa nami tysiące wydarzeń i setki tysięcy słuchaczy, a ocena 4,8/5 w Google potwierdza, że te muzyczne spotkania pozostają w pamięci na długo. Zapraszamy na absolutnie wyjątkowy spektakl \"Dziadek do Orzechów\", który w blasku tysiąca świec przeniesie Cię wprost do serca najpiękniejszej zimowej baśni!\nPozwól sobie na chwilę zachwytu i daj się porwać magii Świąt. W kameralnej, romantycznej scenerii wypełnionej ciepłym światłem płomieni ożyją dziecięce marzenia, walczące ołowiane żołnierzyki i baśniowa Kraina Słodyczy. Ponadczasowa, genialna muzyka Piotra Czajkowskiego połączona z mistrzowską choreografią wprowadzi każdego w prawdziwie świąteczny, pełen ciepła nastrój. To niezwykłe uczta dla zmysłów - zachwycające, bogato zdobione stroje tancerzy, migoczące w świetle świec, dodają każdemu ruchowi niezwykłego blasku i elegancji. Zobacz klasyczny balet w odsłonie, która porusza najczulsze struny emocji!\nCzego możecie się spodziewać?\n• Magii Świąt w blasku tysiąca świec - niepowtarzalna oprawa wizualna budująca wyjątkowy, pełen ciepła i nostalgii zimowy nastrój.\n• Zachwycających, podświetlanych kostiumów - bogato zdobione stroje z subtelnymi akcentami świetlnymi, które zjawiskowo reagują z płomieniami świec, tworząc na scenie prawdziwie magiczny i niespotykany dotąd efekt wizualny.\n• Wirtuozerskiego tańca i muzyki na żywo - najpiękniejsze fragmenty słynnego dzieła Czajkowskiego w wykonaniu profesjonalnych artystów.\n• Głębokich wzruszeń i elegancji - spektakl, który pozwala na chwilę oderwać się od codziennego pędu i poczuć prawdziwy czar grudniowych wieczorów.\nTo wydarzenie idealne dla każdego - dla par pragnących romantycznego wieczoru, rodzin ze starszymi dziećmi oraz grup przyjaciół. Nie musisz być znawcą baletu, aby bez pamięci zakochać się w tej atmosferze!\nInformacje dodatkowe:\n• Czas trwania: około 75 minut.\n• Grupa baletowa składa się z sześciu profesjonalistów: baletnic i tancerzy baletowych.\n• Na widowisko zapraszamy dorosłych i dzieci od 7 roku życia pod opieką opiekuna\nKto zagra?\nTancerze baletowi oraz kwartet smyczkowy w klasycznym składzie:\nI Skrzypce • II Skrzypce • Wiolonczela • Altówka"
-        },
-        "en": {
-          "title": "The Nutcracker – Ballet by Candlelight",
-          "description": "Discover Candle Live Music—the music you can not only hear, but feel. Imagine a unique space illuminated by the glow of a thousand candles, the sound of live music, and an atmosphere that lets you escape from everyday life for a moment. These are the kinds of experiences we create at Candle Live Music. We are among the pioneers who brought the magic of candlelit concerts to Poland, combining live music with extraordinary visual settings. Our stages feature talented artists associated with Polish philharmonic orchestras, opera houses, and other renowned musical institutions.\nBehind us are thousands of events and hundreds of thousands of listeners, and a 4.8/5 rating on Google confirms that these musical encounters stay in people’s memories for a long time. We invite you to an absolutely unique performance of “The Nutcracker,” which, in the glow of a thous"
-        },
-        "uk": {
-          "title": "Лускунчик – балет при свічках",
-          "description": "Познайомтеся з Candle Live Music — музикою, яку не лише почуєте, а й відчуєте. Уявіть особливий простір, осяяний сяйвом тисячі свічок, звуки живої музики й атмосферу, що дозволяє на мить відірватися від буденності. Саме такі враження ми створюємо в Candle Live Music. Ми належимо до піонерів, які принесли магію концертів при свічках до Польщі, поєднавши живу музику з незвичайним візуальним оформленням. На наших сценах виступають талановиті артисти, пов’язані з польськими філармоніями, операми та іншими відомими музичними установами.\nЗа нашими плечима — тисячі подій і сотні тисяч слухачів, а оцінка 4,8/5 у Google підтверджує, що ці музичні зустрічі надовго залишаються в пам’яті. Запрошуємо на абсолютно унікальну виставу «Лускунчик», яка у сяйві тисяч..."
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://www.kupbilecik.pl/pl/event/224747/warszawa/balet-przy-swiecach-dziadek-do-orzechow?utm_source=pp&utm_medium=604"
-      },
-      "district": "Praga-Południe",
-      "updated_at": "2026-11-10T15:08:00.782903+00:00"
     },
     "aktywna-rodzina-zaj-cia-na-hali-sportowej-2026-12-12T11:00:00+01:00": {
       "title": "AKTYWNA Rodzina zajęcia na hali sportowej",
@@ -7624,91 +7498,6 @@
       "district": "Ursynów",
       "updated_at": "2026-11-27T16:55:40.758173+00:00"
     },
-    "koncert-45-rocznica-wprowadzenia-stanu-wojennego-2026-12-08T19:00:00+01:00": {
-      "title": "Koncert – 45. rocznica wprowadzenia stanu wojennego",
-      "date": "2026-12-08T19:00:00+01:00",
-      "end_date": "2026-12-08T19:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Wyjątkowy koncert upamiętniający ofiary stanu wojennego oraz wszystkich, którzy walczyli o wolność, godność i demokratyczną przyszłość Polski.\n\nTo będzie wieczór muzycznych opowieści o ludziach, odwadze i solidarności. Spotkanie muzyki, która dawała nadzieję w czasach walki o wolność, z pokoleniem, które tę wolność odziedziczyło. W programie znajdą się pieśni i piosenki związane z działalnością opozycji demokratycznej, podziemiem niepodległościowym oraz wydarzeniami lat 70. i 80. w Polsce i Europie. Usłyszymy m.in. utwory:\n• Jacka Kaczmarskiego,\n• Przemysława Gintrowskiego,\n• Jana Krzysztofa Kelusa,\n• Andrzeja Garczarka,\n\na także wiersze i fragmenty historycznych przemówień.\n\nNa scenie wystąpi Projekt Bardowie Solidarności.\n\nKoncert będzie nie tylko spotkaniem z muzyką, ale również okazją do wspomnień, refleksji i międzypokoleniowego dialogu. To zaproszenie zarówno dla świadków historii i uczestników tamtych wydarzeń, jak i dla młodego pokolenia, dla którego wolność i demokracja są ważnym dziedzictwem oraz wyzwaniem współczesności.\n\nMiejsce: Centrum Promocji Kultury, ul. Podskarbińska 2, Warszawa – Praga-Południe.\n\nWstęp wolny. Liczba miejsc ograniczona.\n\nBezpłatne wejściówki dostępne od 20 listopada, wyłącznie w biletomacie CePeK.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/2a1488d4-ca30-4085-a641-bbda92250c8e/14986878-167f-44d3-a78a-9a6d85df3c29.jpg",
-      "location": {
-        "name": "Centrum Promocji Kultury, ul. Podskarbińska 2, Warszawa",
-        "district": "Praga-Południe"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/koncert-45-rocznica-wprowadzenia-stanu-wojennego-2a1488d4-ca30-4085-a641-bbda92250c8e",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/koncert-45-rocznica-wprowadzenia-stanu-wojennego-2a1488d4-ca30-4085-a641-bbda92250c8e",
-      "scrapped_timestamp": "2026-11-27T16:53:17.538000+00:00",
-      "category": "Music & Dance",
-      "additional_categories": [
-        "Educational"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Koncert – 45. rocznica wprowadzenia stanu wojennego",
-          "description": "Wyjątkowy koncert upamiętniający ofiary stanu wojennego oraz wszystkich, którzy walczyli o wolność, godność i demokratyczną przyszłość Polski.\n\nTo będzie wieczór muzycznych opowieści o ludziach, odwadze i solidarności. Spotkanie muzyki, która dawała nadzieję w czasach walki o wolność, z pokoleniem, które tę wolność odziedziczyło. W programie znajdą się pieśni i piosenki związane z działalnością opozycji demokratycznej, podziemiem niepodległościowym oraz wydarzeniami lat 70. i 80. w Polsce i Europie. Usłyszymy m.in. utwory:\n• Jacka Kaczmarskiego,\n• Przemysława Gintrowskiego,\n• Jana Krzysztofa Kelusa,\n• Andrzeja Garczarka,\n\na także wiersze i fragmenty historycznych przemówień.\n\nNa scenie wystąpi Projekt Bardowie Solidarności.\n\nKoncert będzie nie tylko spotkaniem z muzyką, ale również okazją do wspomnień, refleksji i międzypokoleniowego dialogu. To zaproszenie zarówno dla świadków historii i uczestników tamtych wydarzeń, jak i dla młodego pokolenia, dla którego wolność i demokracja są ważnym dziedzictwem oraz wyzwaniem współczesności.\n\nMiejsce: Centrum Promocji Kultury, ul. Podskarbińska 2, Warszawa – Praga-Południe.\n\nWstęp wolny. Liczba miejsc ograniczona.\n\nBezpłatne wejściówki dostępne od 20 listopada, wyłącznie w biletomacie CePeK."
-        },
-        "en": {
-          "title": "Concert – 45th Anniversary of the Imposition of Martial Law",
-          "description": "A special concert commemorating the victims of martial law and all those who fought for freedom, dignity, and Poland’s democratic future.\n\nIt will be an evening of musical stories about people, courage, and solidarity. A meeting of music that gave hope during the struggle for freedom with a generation that inherited that freedom. The program will feature songs connected with the activities of the democratic opposition, the independence underground, and events of the 1970s and 1980s in Poland and Europe. We will hear works by, among others:\n• Jacek Kaczmarski,\n• Przemysław Gintrowski,\n• Jan Krzysztof Kelus,\n• Andrzej Garczarek,\n\nas well as poems and excerpts from historic speeches.\n\nProjekt Bardowie Solidarności will perform on stage.\n\nThe concert will be not only a chance to experience music, but also an opportunity"
-        },
-        "uk": {
-          "title": "Концерт – 45-та річниця запровадження воєнного стану",
-          "description": "Особливий концерт на вшанування жертв воєнного стану та всіх, хто боровся за свободу, гідність і демократичне майбутнє Польщі.\n\nЦе буде вечір музичних оповідей про людей, мужність і солідарність. Зустріч музики, яка дарувала надію в часи боротьби за свободу, з поколінням, яке успадкувало цю свободу. У програмі прозвучать пісні та композиції, пов’язані з діяльністю демократичної опозиції, підпіллям за незалежність і подіями 70-х та 80-х років у Польщі та Європі. Ми почуємо, зокрема, твори:\n• Яцека Качмарського,\n• Пшемислава Гінтровського,\n• Яна Кшиштофа Келуса,\n• Анджея Гарчарека,\n\nа також вірші та уривки з історичних промов.\n\nНа сцені виступить Проєкт «Барди Солідарності».\n\nКонцерт стане не лише зустріччю з музикою, а й нагодою"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Praga-Południe",
-      "updated_at": "2026-11-27T16:55:40.758528+00:00"
-    },
-    "bajkowe-wi-ta-koncert-orkiestry-reprezentacyjnej-sggw-2026-12-09T19:00:00+01:00": {
-      "title": "Bajkowe Święta – koncert Orkiestry Reprezentacyjnej SGGW",
-      "date": "2026-12-09T19:00:00+01:00",
-      "end_date": "2026-12-09T19:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Święta Bożego Narodzenia zbliżają się wielkimi krokami. To wyjątkowy czas pełen ciepła, radości i rodzinnej atmosfery. Z tej okazji Orkiestra Reprezentacyjna SGGW zaprasza na koncert „Bajkowe Święta”, podczas którego wspólnie przeniesiemy się do świata najpiękniejszych filmowych melodii i świątecznych przebojów.\n\nKoncert odbędzie się o godz. 19:00 w Auli Krystalicznej SGGW. Usłyszymy muzykę i piosenki z kultowych filmów oraz animacji, takich jak „Pinokio”, „Król Lew”, „Iniemamocni” czy „Indiana Jones”. Na programie nie zabraknie także najpiękniejszych utworów kojarzonych ze świątecznym i zimowym okresem, znanych z filmów, programów telewizyjnych oraz świątecznych playlist.\n\nW koncercie wystąpią:\n• Orkiestra Reprezentacyjna SGGW pod dyrekcją Tomasza Labunia\n• Patrycja Kostusiak (śpiew)\n• Roman Kogut (śpiew)\n• Giulia Ferretti (śpiew)\n• Krzysztof Procajło (konferansjer)\n\nWydarzenie jest przeznaczone dla całych rodzin. Najmłodsi usłyszą melodie ze swoich ulubionych bajek, a starsi przeniosą się wspomnieniami do lat dzieciństwa, odnajdując w muzyce świąteczny nastrój i odrobinę magii.\n\nWstęp wolny. Liczbę miejsc ogranicza pojemność Auli Krystalicznej.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/de7fd2a3-42da-4b0c-8327-8a8bd1b73dfa/1b405cf8-ebcf-4945-b5b4-41807a745105.jpg",
-      "location": {
-        "name": "Aula Kryształowa SGGW, Nowoursynowska 166, Warszawa",
-        "district": "Ursynów"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/bajkowe-swieta-koncert-orkiestry-reprezentacyjnej-sggw-de7fd2a3-42da-4b0c-8327-8a8bd1b73dfa",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/bajkowe-swieta-koncert-orkiestry-reprezentacyjnej-sggw-de7fd2a3-42da-4b0c-8327-8a8bd1b73dfa",
-      "scrapped_timestamp": "2026-11-27T16:53:24.883117+00:00",
-      "category": "Music & Dance",
-      "additional_categories": [
-        "Seasonal Festival",
-        "Family Fun"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Bajkowe Święta – koncert Orkiestry Reprezentacyjnej SGGW",
-          "description": "Święta Bożego Narodzenia zbliżają się wielkimi krokami. To wyjątkowy czas pełen ciepła, radości i rodzinnej atmosfery. Z tej okazji Orkiestra Reprezentacyjna SGGW zaprasza na koncert „Bajkowe Święta”, podczas którego wspólnie przeniesiemy się do świata najpiękniejszych filmowych melodii i świątecznych przebojów.\n\nKoncert odbędzie się o godz. 19:00 w Auli Krystalicznej SGGW. Usłyszymy muzykę i piosenki z kultowych filmów oraz animacji, takich jak „Pinokio”, „Król Lew”, „Iniemamocni” czy „Indiana Jones”. Na programie nie zabraknie także najpiękniejszych utworów kojarzonych ze świątecznym i zimowym okresem, znanych z filmów, programów telewizyjnych oraz świątecznych playlist.\n\nW koncercie wystąpią:\n• Orkiestra Reprezentacyjna SGGW pod dyrekcją Tomasza Labunia\n• Patrycja Kostusiak (śpiew)\n• Roman Kogut (śpiew)\n• Giulia Ferretti (śpiew)\n• Krzysztof Procajło (konferansjer)\n\nWydarzenie jest przeznaczone dla całych rodzin. Najmłodsi usłyszą melodie ze swoich ulubionych bajek, a starsi przeniosą się wspomnieniami do lat dzieciństwa, odnajdując w muzyce świąteczny nastrój i odrobinę magii.\n\nWstęp wolny. Liczbę miejsc ogranicza pojemność Auli Krystalicznej."
-        },
-        "en": {
-          "title": "A Fairy-Tale Christmas – SGGW Representative Orchestra Concert",
-          "description": "Christmas is just around the corner. It is a special time filled with warmth, joy, and a family atmosphere. To celebrate, the SGGW Representative Orchestra invites you to the “A Fairy-Tale Christmas” concert, where together we will be transported to a world of the most beautiful movie melodies and Christmas hits.\n\nThe concert will take place at 7:00 p.m. in the Crystal Auditorium at SGGW. We will hear music and songs from iconic films and animated movies such as “Pinocchio,” “The Lion King,” “The Incredibles,” and “Indiana Jones.” The program will also feature some of the most beautiful pieces associated with the Christmas and winter season, known from films, television programs, and holiday playlists.\n\nPerforming at the concert:\n• SGGW Representative Orchestra conducted by Tomasz Labuń\n• Patrycja Kostusiak (vocals)\n• Ro"
-        },
-        "uk": {
-          "title": "Казкові Свята — концерт Представницького оркестру SGGW",
-          "description": "Різдвяні свята наближаються великими кроками. Це особливий час, сповнений тепла, радості та родинної атмосфери. З цієї нагоди Представницький оркестр SGGW запрошує на концерт «Казкові Свята», під час якого ми разом перенесемося у світ найпрекрасніших мелодій із фільмів і святкових хітів.\n\nКонцерт відбудеться о 19:00 у Кришталевій залі SGGW. Ми почуємо музику та пісні з культових фільмів і анімацій, таких як «Піноккіо», «Король Лев», «Суперсімейка» та «Індіана Джонс». У програмі також будуть найпрекрасніші композиції, що асоціюються зі святковим і зимовим періодом та відомі з фільмів, телевізійних програм і святкових плейлистів.\n\nУ концерті виступлять:\n• Представницький оркестр SGGW під керівництвом Томаша Лабуня\n• Патриція Костусяк (вокал)\n• Ro"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Ursynów",
-      "updated_at": "2026-11-27T16:55:40.758546+00:00"
-    },
     "bombkowe-wi-to-wydarzenie-zimowe-w-vinci-2026-12-11T17:30:00+01:00": {
       "title": "Bombkowe Święto – wydarzenie zimowe w Vinci",
       "date": "2026-12-11T17:30:00+01:00",
@@ -8956,51 +8745,6 @@
       "district": "Żoliborz",
       "updated_at": "2026-12-02T01:59:22.006989+00:00"
     },
-    "zagrajmy-wsp-lnie-w-kosza-zaj-cia-rodzinne-2026-12-08T19:30:00+01:00": {
-      "title": "Zagrajmy wspólnie w kosza – zajęcia rodzinne",
-      "date": "2026-12-08T19:30:00+01:00",
-      "end_date": "2026-12-08T19:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Bezpłatne, rodzinne zajęcia koszykarskie z trenerem w ramach programu AKTYWNA RODZINA Centrum Sportu Wilanów.\n\nZajęcia odbywają się w hali Uprawna 9/17. Termin: wtorki, w godz. 19:30-21:00.\n\nZapisy: e-mail csw@wilanow.pl lub telefon 22 885 00 60 wew. 109.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/63567ca2-0b42-4c68-abd0-c65d0b3907dd/e625de3f-9db1-4aa5-8034-6a6f9be94b0b.jpg",
-      "location": {
-        "name": "Hala sportowa ul. Uprawna 9/17, Warszawa",
-        "district": "Wilanów"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/dla-dzieci/wydarzenie/zagrajmy-wspolnie-w-kosza-zajecia-rodzinne-63567ca2-0b42-4c68-abd0-c65d0b3907dd",
-      "source": "simplygo.pl",
-      "age_hint": "6-12",
-      "age_range": {
-        "min": 6,
-        "max": 12
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/dla-dzieci/wydarzenie/zagrajmy-wspolnie-w-kosza-zajecia-rodzinne-63567ca2-0b42-4c68-abd0-c65d0b3907dd",
-      "scrapped_timestamp": "2026-12-02T01:58:49.617240+00:00",
-      "category": "Sports",
-      "additional_categories": [
-        "Family Fun"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Zagrajmy wspólnie w kosza – zajęcia rodzinne",
-          "description": "Bezpłatne, rodzinne zajęcia koszykarskie z trenerem w ramach programu AKTYWNA RODZINA Centrum Sportu Wilanów.\n\nZajęcia odbywają się w hali Uprawna 9/17. Termin: wtorki, w godz. 19:30-21:00.\n\nZapisy: e-mail csw@wilanow.pl lub telefon 22 885 00 60 wew. 109."
-        },
-        "en": {
-          "title": "Let's Play Basketball Together – Family Sessions",
-          "description": "Free family basketball sessions with a coach as part of the ACTIVE FAMILY program at Wilanów Sports Center.\n\nThe sessions take place at Uprawna 9/17 sports hall. When: Tuesdays, 7:30–9:00 p.m.\n\nRegistration: email csw@wilanow.pl or call 22 885 00 60 ext. 109."
-        },
-        "uk": {
-          "title": "Пограймо разом у баскетбол — сімейні заняття",
-          "description": "Безкоштовні сімейні заняття з баскетболу з тренером у межах програми АКТИВНА РОДИНА Центру спорту Вілянув.\n\nЗаняття відбуваються у спортивному залі за адресою Uprawna 9/17. Час: щовівторка з 19:30 до 21:00.\n\nЗапис: електронною поштою csw@wilanow.pl або за телефоном 22 885 00 60, дод. 109."
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Wilanów",
-      "updated_at": "2026-12-02T01:59:22.007127+00:00"
-    },
     "paj-ki-w-pa-acu-kultury-i-nauki-wystawa-2026-12-31T10:00:00+01:00": {
       "title": "Pająki w Pałacu Kultury i Nauki – wystawa",
       "date": "2026-12-31T10:00:00+01:00",
@@ -9732,48 +9476,6 @@
       },
       "district": "Śródmieście",
       "updated_at": "2026-12-04T15:13:12.425485+00:00"
-    },
-    "spektakl-dla-dzieci-zamieszanie-ze-wi-tami-2026-12-09T11:00:00+01:00": {
-      "title": "Spektakl dla dzieci \"Zamieszanie ze świętami\"",
-      "date": "2026-12-09T11:00:00+01:00",
-      "end_date": "2026-12-09T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "9 grudnia 2026 (środa)\n\ngodz. 11.00\n\nwstęp >> bezpłatne zaproszenia dla widzów indywidualnych dostępne w CePeKa od dnia 04.12.2026 godz. 8:00 <<\n\nLiczba miejsc ograniczona\n\n„Zamieszanie ze świętami” – spektakl dla dzieci. Spektakl w wykonaniu Teatru Itakzagramy.",
-      "image": "https://waw4free.pl/upload/wydarzenia-warszawa-1796387516.webp",
-      "location": {
-        "name": "Centrum Promocji Kultury, ul. Podskarbińska 2",
-        "district": "Praga-Południe"
-      },
-      "url": "https://www.facebook.com/events/4647355652164885/",
-      "source": "waw4free.pl",
-      "real_source": "https://waw4free.pl/",
-      "scrapped_url": "https://www.facebook.com/events/4647355652164885/",
-      "scrapped_timestamp": "2026-12-04T15:05:07.639473+00:00",
-      "category": "Theater",
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Spektakl dla dzieci \"Zamieszanie ze świętami\"",
-          "description": "9 grudnia 2026 (środa)\n\ngodz. 11.00\n\nwstęp >> bezpłatne zaproszenia dla widzów indywidualnych dostępne w CePeKa od dnia 04.12.2026 godz. 8:00 <<\n\nLiczba miejsc ograniczona\n\n„Zamieszanie ze świętami” – spektakl dla dzieci. Spektakl w wykonaniu Teatru Itakzagramy."
-        },
-        "en": {
-          "title": "Children’s play \"Holiday Mix-Up\"",
-          "description": "December 9, 2026 (Wednesday)\n\ntime 11:00\n\nadmission >> free invitations for individual audience members available at CePeKa from 04.12.2026 at 8:00 <<\n\nLimited seating\n\n“Holiday Mix-Up” – a children’s play. Performed by Itakzagramy Theatre."
-        },
-        "uk": {
-          "title": "Вистава для дітей «Переполох зі святами»",
-          "description": "9 грудня 2026 (середа)\n\n11:00\n\nвхід >> безкоштовні запрошення для індивідуальних глядачів доступні в CePeKa з 04.12.2026 з 8:00 <<\n\nКількість місць обмежена\n\n«Переполох зі святами» – вистава для дітей. Вистава у виконанні Театру Itakzagramy."
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Praga-Południe",
-      "updated_at": "2026-12-04T15:13:12.425750+00:00"
     },
     "wi-teczna-aktywno-na-alei-sport-w-miejskich-2026-12-10T17:00:00+01:00": {
       "title": "Świąteczna Aktywność na Alei Sportów Miejskich",
@@ -11665,48 +11367,6 @@
       },
       "district": "okolice Warszawy",
       "updated_at": "2026-12-07T19:17:27.498116+00:00"
-    },
-    "zamieszanie-ze-wi-tami-spektakl-dla-dzieci-2026-12-09T11:00:00+01:00": {
-      "title": "Zamieszanie ze świętami – spektakl dla dzieci",
-      "date": "2026-12-09T11:00:00+01:00",
-      "end_date": "2026-12-09T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Spektakl dla dzieci „Zamieszanie ze świętami” w wykonaniu Teatru Itakzagramy.\n\nSpektakl rozpoczyna się o godz. 11:00.\n\nWstęp na bezpłatne zaproszenia dla widzów indywidualnych. Zaproszenia są dostępne w CePeKa od 04.12.2026 od godz. 8:00. Liczba miejsc jest ograniczona.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/4ea8f337-d3a5-4b58-a134-bc46240446a3/8a68f980-d0e0-45fa-ab75-c7d62343cf49.jpg",
-      "location": {
-        "name": "Centrum Promocji Kultury, ul. Podskarbińska 2, Warszawa",
-        "district": "Praga-Południe"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/dla-dzieci/wydarzenie/zamieszanie-ze-swietami-spektakl-dla-dzieci-4ea8f337-d3a5-4b58-a134-bc46240446a3",
-      "source": "simplygo.pl",
-      "age_hint": "3-8",
-      "age_range": {
-        "min": 3,
-        "max": 8
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/dla-dzieci/wydarzenie/zamieszanie-ze-swietami-spektakl-dla-dzieci-4ea8f337-d3a5-4b58-a134-bc46240446a3",
-      "scrapped_timestamp": "2026-12-07T19:10:04.667393+00:00",
-      "category": "Theater",
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Zamieszanie ze świętami – spektakl dla dzieci",
-          "description": "Spektakl dla dzieci „Zamieszanie ze świętami” w wykonaniu Teatru Itakzagramy.\n\nSpektakl rozpoczyna się o godz. 11:00.\n\nWstęp na bezpłatne zaproszenia dla widzów indywidualnych. Zaproszenia są dostępne w CePeKa od 04.12.2026 od godz. 8:00. Liczba miejsc jest ograniczona."
-        },
-        "en": {
-          "title": "Christmas Confusion – a show for children",
-          "description": "The children’s show “Christmas Confusion,” performed by Teatr Itakzagramy.\n\nThe show starts at 11:00.\n\nAdmission is free with tickets for individual audience members. Tickets are available at CePeKa from 04.12.2026 at 8:00. The number of seats is limited."
-        },
-        "uk": {
-          "title": "Метушня зі святами – вистава для дітей",
-          "description": "Вистава для дітей «Метушня зі святами» у виконанні театру Itakzagramy.\n\nВистава розпочинається об 11:00.\n\nВхід за безкоштовними запрошеннями для індивідуальних глядачів. Запрошення доступні в CePeKa з 04.12.2026 з 8:00. Кількість місць обмежена."
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Praga-Południe",
-      "updated_at": "2026-12-07T19:17:27.498196+00:00"
     },
     "warsztaty-wi-teczne-bombki-stroiki-lampiony-ozdoby-2026-12-11T16:30:00+01:00": {
       "title": "Warsztaty świąteczne – bombki, stroiki, lampiony, ozdoby",
@@ -13609,51 +13269,6 @@
       "district": "Śródmieście",
       "updated_at": "2026-12-08T18:17:59.733829+00:00"
     },
-    "ii-og-lnopolski-festiwal-mitologiczny-dzie-szkolny-w-buw-ie-2026-12-08T10:00:00+01:00": {
-      "title": "II Ogólnopolski Festiwal Mitologiczny. DZIEŃ SZKOLNY w BUW-ie",
-      "date": "2026-12-08T10:00:00+01:00",
-      "end_date": "2026-12-08T10:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Serdecznie zapraszamy do rejestracji na wszystkie wydarzenia DNIA SZKOLNEGO w ramach „II Ogólnopolskiego Festiwalu Mitologicznego. Edycji 2026: Korzenie kultury europejskiej”, który odbędzie się 8 grudnia br. w Bibliotece Uniwersyteckiej w Warszawie (BUW).\n\nJest to dzień festiwalowy przeznaczony specjalnie dla uczniów szkół podstawowych z klas 4–8 (12–15 lat) i liceów z klas 1–4 (15+) oraz ich nauczycieli.\n\nStrona festiwalowa: link\n\nSzczegółowy program DNIA SZKOLNEGO: link\n\nStrona z rejestracją i informacjami organizacyjnymi: link\n\nFormularz rejestracyjny dla szkół: link\n\nSerdecznie zapraszamy Państwa szkoły – całe klasy z nauczycielami do rejestracji i udziału w DNIU SZKOLNYM w BUW-ie, podczas którego odbędą się warsztaty, lekcje biblioteczne, lekcje tematyczne i spotkania autorskie.\n\nKażdy z uczniów uczestniczących w DNIU SZKOLNYM Festiwalu otrzyma publikację towarzysząca wystawie pt. „Niezwykła podróż Odyseusza. Odyseja do kolorowania, oglądania i odkrywania” – będąca połączeniem katalogu z wystawy, mitologicznej kolorowanki i podręcznego kompendium wiedzy o Odysei.\n\nWszystkie wydarzenia w ramach DNIA SZKOLNEGO Festiwalu są nieodpłatne.\n\nRejestracja trwa do piątku 4 grudnia włącznie.\n\nSerdecznie zapraszamy do rejestracji.",
-      "image": "https://waw4free.pl/upload/wydarzenia-warszawa-1000.1795845804.webp",
-      "location": {
-        "name": "ul. Dobra 56/66, Biblioteka Uniwersytecka w Warszawie",
-        "district": "Śródmieście"
-      },
-      "url": "https://festiwalmitologiczny.pl",
-      "source": "waw4free.pl",
-      "real_source": "https://waw4free.pl/",
-      "scrapped_url": "https://festiwalmitologiczny.pl",
-      "scrapped_timestamp": "2026-12-08T18:13:58.119571+00:00",
-      "category": "Educational",
-      "additional_categories": [
-        "Workshops"
-      ],
-      "age_range": {
-        "min": 12,
-        "max": 15
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "II Ogólnopolski Festiwal Mitologiczny. DZIEŃ SZKOLNY w BUW-ie",
-          "description": "Serdecznie zapraszamy do rejestracji na wszystkie wydarzenia DNIA SZKOLNEGO w ramach „II Ogólnopolskiego Festiwalu Mitologicznego. Edycji 2026: Korzenie kultury europejskiej”, który odbędzie się 8 grudnia br. w Bibliotece Uniwersyteckiej w Warszawie (BUW).\n\nJest to dzień festiwalowy przeznaczony specjalnie dla uczniów szkół podstawowych z klas 4–8 (12–15 lat) i liceów z klas 1–4 (15+) oraz ich nauczycieli.\n\nStrona festiwalowa: link\n\nSzczegółowy program DNIA SZKOLNEGO: link\n\nStrona z rejestracją i informacjami organizacyjnymi: link\n\nFormularz rejestracyjny dla szkół: link\n\nSerdecznie zapraszamy Państwa szkoły – całe klasy z nauczycielami do rejestracji i udziału w DNIU SZKOLNYM w BUW-ie, podczas którego odbędą się warsztaty, lekcje biblioteczne, lekcje tematyczne i spotkania autorskie.\n\nKażdy z uczniów uczestniczących w DNIU SZKOLNYM Festiwalu otrzyma publikację towarzysząca wystawie pt. „Niezwykła podróż Odyseusza. Odyseja do kolorowania, oglądania i odkrywania” – będąca połączeniem katalogu z wystawy, mitologicznej kolorowanki i podręcznego kompendium wiedzy o Odysei.\n\nWszystkie wydarzenia w ramach DNIA SZKOLNEGO Festiwalu są nieodpłatne.\n\nRejestracja trwa do piątku 4 grudnia włącznie.\n\nSerdecznie zapraszamy do rejestracji."
-        },
-        "en": {
-          "title": "2nd National Mythology Festival. SCHOOL DAY at BUW",
-          "description": "We cordially invite you to register for all events of SCHOOL DAY as part of the “2nd National Mythology Festival. 2026 Edition: Roots of European Culture”, which will take place on December 8 this year at the University of Warsaw Library (BUW).\n\nThis festival day is intended especially for primary school students in grades 4–8 (ages 12–15) and secondary school students in grades 1–4 (15+) and their teachers.\n\nFestival website: link\n\nDetailed SCHOOL DAY programme: link\n\nWebsite with registration and organizational information: link\n\nRegistration form for schools: link\n\nWe cordially invite your schools—entire classes with their teachers—to register and take part in SCHOOL DAY at BUW, featuring workshops, library lessons, themed lessons and author meetings.\n\nEach"
-        },
-        "uk": {
-          "title": "ІІ Всеукраїнський міфологічний фестиваль. НАВЧАЛЬНИЙ ДЕНЬ у BUW",
-          "description": "Щиро запрошуємо зареєструватися на всі заходи НАВЧАЛЬНОГО ДНЯ в межах «ІІ Всеукраїнського міфологічного фестивалю. Випуск 2026: Корені європейської культури», який відбудеться 8 грудня цього року в Університетській бібліотеці у Варшаві (BUW).\n\nЦе фестивальний день, призначений спеціально для учнів початкових шкіл 4–8 класів (12–15 років) і ліцеїв 1–4 класів (від 15 років), а також їхніх учителів.\n\nСторінка фестивалю: link\n\nДетальна програма НАВЧАЛЬНОГО ДНЯ: link\n\nСторінка з реєстрацією та організаційною інформацією: link\n\nРеєстраційна форма для шкіл: link\n\nЩиро запрошуємо ваші школи — цілі класи разом з учителями — зареєструватися та взяти участь у НАВЧАЛЬНОМУ ДНІ в BUW, під час якого відбудуться майстер-класи, бібліотечні уроки, тематичні заняття та зустрічі з авторами.\n\nКож..."
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Śródmieście",
-      "updated_at": "2026-12-08T18:17:59.733848+00:00"
-    },
     "smog-gaudenty-2026-12-13T16:00:00+01:00": {
       "title": "Smog Gaudenty",
       "date": "2026-12-13T16:00:00+01:00",
@@ -13741,134 +13356,6 @@
       },
       "district": "Włochy",
       "updated_at": "2026-12-08T18:17:59.733878+00:00"
-    },
-    "jarmark-warszawski-na-placu-defilad-jarmark-wi-teczny-2026-12-08T11:00:00+01:00": {
-      "title": "Jarmark Warszawski na Placu Defilad – jarmark świąteczny",
-      "date": "2026-12-08T11:00:00+01:00",
-      "end_date": "2026-12-08T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Jarmark Warszawski na Placu Defilad to miejsce zakupów, smaków i rozrywki w świątecznej atmosferze.\n\nZAKUPY\nPonad 200 wystawców, a wśród nich rękodzieło, rzemiosło, świąteczne dekoracje, regionalne produkty i oryginalne pomysły na prezenty.\n\nSMAKI\nZnane warszawskie koncepty gastronomiczne, świąteczne przysmaki, kuchnie z różnych stron świata, grzane napoje i nowy koncept kulinarny dwóch restauratorów nagrodzonych gwiazdkami Michelin.\n\nDOMEK ŚWIĘTEGO MIKOŁAJA\nŚwięty Mikołaj będzie gościł w swoim domku codziennie. Na najmłodszych czekają spotkania z Mikołajem, pamiątkowe zdjęcia i wyjątkowa świąteczna atmosfera.\n\nROZRYWKA\nKaruzela wieża widokowa, karuzela wenecka, karuzela choinka, karuzela filiżanki, świąteczny labirynt psotnych elfów i weekendowe atrakcje dla całych rodzin.\n\nTERMIN I GODZINY OTWARCIA\n20 listopada 2026 – 6 stycznia 2027. Codziennie 11:00–22:00, z wyjątkami:\n24 grudnia – nieczynne.\n25–26 grudnia – 12:00–22:00.\n31 grudnia – 11:00–18:00.\n1 stycznia – 14:00–22:00.\nGodziny według organizatora: https://www.jarmark.waw.pl/",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/6438f093-a800-47e1-bb0d-3b3632d5153f/4d18fe78-21d5-473a-b505-b1b84fffffcb.jpg",
-      "location": {
-        "name": "Plac Centralny (Plac Defilad), Warszawa",
-        "district": "Śródmieście"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/jarmark-warszawski-na-placu-defilad-jarmark-swiateczny-6438f093-a800-47e1-bb0d-3b3632d5153f",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/jarmark-warszawski-na-placu-defilad-jarmark-swiateczny-6438f093-a800-47e1-bb0d-3b3632d5153f",
-      "scrapped_timestamp": "2026-12-08T18:15:04.932538+00:00",
-      "category": "Seasonal Festival",
-      "additional_categories": [
-        "Family Fun"
-      ],
-      "location_type": "outdoor",
-      "translations": {
-        "pl": {
-          "title": "Jarmark Warszawski na Placu Defilad – jarmark świąteczny",
-          "description": "Jarmark Warszawski na Placu Defilad to miejsce zakupów, smaków i rozrywki w świątecznej atmosferze.\n\nZAKUPY\nPonad 200 wystawców, a wśród nich rękodzieło, rzemiosło, świąteczne dekoracje, regionalne produkty i oryginalne pomysły na prezenty.\n\nSMAKI\nZnane warszawskie koncepty gastronomiczne, świąteczne przysmaki, kuchnie z różnych stron świata, grzane napoje i nowy koncept kulinarny dwóch restauratorów nagrodzonych gwiazdkami Michelin.\n\nDOMEK ŚWIĘTEGO MIKOŁAJA\nŚwięty Mikołaj będzie gościł w swoim domku codziennie. Na najmłodszych czekają spotkania z Mikołajem, pamiątkowe zdjęcia i wyjątkowa świąteczna atmosfera.\n\nROZRYWKA\nKaruzela wieża widokowa, karuzela wenecka, karuzela choinka, karuzela filiżanki, świąteczny labirynt psotnych elfów i weekendowe atrakcje dla całych rodzin.\n\nTERMIN I GODZINY OTWARCIA\n20 listopada 2026 – 6 stycznia 2027. Codziennie 11:00–22:00, z wyjątkami:\n24 grudnia – nieczynne.\n25–26 grudnia – 12:00–22:00.\n31 grudnia – 11:00–18:00.\n1 stycznia – 14:00–22:00.\nGodziny według organizatora: https://www.jarmark.waw.pl/"
-        },
-        "en": {
-          "title": "Warsaw Market at Parade Square – Christmas Market",
-          "description": "The Warsaw Market at Parade Square is a place for shopping, food and entertainment in a festive atmosphere.\n\nSHOPPING\nOver 200 exhibitors, including handmade goods, crafts, Christmas decorations, regional products and original gift ideas.\n\nFOOD\nWell-known Warsaw dining concepts, festive treats, cuisines from around the world, mulled drinks and a new culinary concept by two Michelin-starred restaurateurs.\n\nSANTA’S HOUSE\nSanta Claus will welcome visitors to his house every day. The little ones can look forward to meeting Santa, taking souvenir photos and enjoying a unique festive atmosphere.\n\nENTERTAINMENT\nAn observation tower ride, a Venetian carousel, a Christmas tree carousel, a teacup ride, a festive maze of mischievous elves and weekend attractions for the whole family.\n\nDATE AND HOU"
-        },
-        "uk": {
-          "title": "Варшавський ярмарок на Площі Дефіляд — різдвяний ярмарок",
-          "description": "Варшавський ярмарок на Площі Дефіляд — це місце для покупок, смачних страв і розваг у святковій атмосфері.\n\nПОКУПКИ\nПонад 200 учасників, серед яких майстри ручної роботи, ремісники, продавці святкових прикрас, регіональних продуктів та оригінальних ідей для подарунків.\n\nСМАКИ\nВідомі варшавські гастрономічні заклади, святкові смаколики, кухні з різних куточків світу, гарячі напої та нова кулінарна концепція двох рестораторів, відзначених зірками Michelin.\n\nБУДИНОЧОК СВЯТОГО МИКОЛАЯ\nСвятий Миколай щодня прийматиме гостей у своєму будиночку. На найменших чекають зустрічі з Миколаєм, пам’ятні фотографії та особлива святкова атмосфера.\n\nРОЗВАГИ\nОглядова карусель-вежа, венеційська карусель, карусель-ялинка, карусель-чашки, святковий лабіринт пустотливих ельфів і розваги для всієї родини у вихідні.\n\nДАТА ТА ЧАС"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "district": "Śródmieście",
-      "updated_at": "2026-12-08T18:17:59.733915+00:00"
-    },
-    "dziadek-do-orzech-w-spektakl-baletowy-kr-lewskiego-baletu-klasycznego-2026-12-08T19:30:00+01:00": {
-      "title": "Dziadek do Orzechów – spektakl baletowy Królewskiego Baletu Klasycznego",
-      "date": "2026-12-08T19:30:00+01:00",
-      "end_date": "2026-12-08T19:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Zapraszamy na magiczny spektakl baletowy \"Dziadek do Orzechów\" w wykonaniu renomowanego polskiego zespołu Królewski Balet Klasyczny!\nKrólewski Balet Klasyczny spektakl Dziadek do Orzechów\nTa klasyczna historia o walce między dobrą a złą mocą w połączeniu z piękną muzyką Piotra Czajkowskiego, zachwyci zarówno dzieci, jak i dorosłych. Zobaczysz, jak mała Klara wraz z Dziadkiem do Orzechów, wyrusza w magiczną podróż przez Królestwo Śniegu i Królestwo Słodyczy, aby pokonać Króla Myszy i uwolnić Królestwo Land of Sweets.\nWspaniałe stroje, dynamiczne choreografie oraz niezwykła muzyka sprawią, że ta opowieść o walce dobra ze złem na pewno zostanie z Tobą na długo. Zespół Królewski Balet Klasyczny to grupa wybitnych tancerzy, którzy swoją pasją i zaangażowaniem włożą w każdy krok, aby zaoferować publiczności spektakularne widowisko.\nNie przegap okazji, aby zobaczyć jedno z najpiękniejszych i najbardziej klasycznych dzieł baletowych w wykonaniu Polskiego zespołu Królewski Balet Klasyczny!",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/99be0988-e6c6-4514-b1e1-1e5a18285dc4/52edbfc8-01fd-4ad1-b60c-3f81457e4595.jpg",
-      "location": {
-        "name": "Scena Relax, Warszawa",
-        "district": "Śródmieście"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/dziadek-do-orzechow-spektakl-baletowy-krolewskiego-baletu-klasycznego-99be0988-e6c6-4514-b1e1-1e5a18285dc4",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/dziadek-do-orzechow-spektakl-baletowy-krolewskiego-baletu-klasycznego-99be0988-e6c6-4514-b1e1-1e5a18285dc4",
-      "scrapped_timestamp": "2026-12-08T18:15:20.248579+00:00",
-      "category": "Music & Dance",
-      "additional_categories": [
-        "Theater"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Dziadek do Orzechów – spektakl baletowy Królewskiego Baletu Klasycznego",
-          "description": "Zapraszamy na magiczny spektakl baletowy \"Dziadek do Orzechów\" w wykonaniu renomowanego polskiego zespołu Królewski Balet Klasyczny!\nKrólewski Balet Klasyczny spektakl Dziadek do Orzechów\nTa klasyczna historia o walce między dobrą a złą mocą w połączeniu z piękną muzyką Piotra Czajkowskiego, zachwyci zarówno dzieci, jak i dorosłych. Zobaczysz, jak mała Klara wraz z Dziadkiem do Orzechów, wyrusza w magiczną podróż przez Królestwo Śniegu i Królestwo Słodyczy, aby pokonać Króla Myszy i uwolnić Królestwo Land of Sweets.\nWspaniałe stroje, dynamiczne choreografie oraz niezwykła muzyka sprawią, że ta opowieść o walce dobra ze złem na pewno zostanie z Tobą na długo. Zespół Królewski Balet Klasyczny to grupa wybitnych tancerzy, którzy swoją pasją i zaangażowaniem włożą w każdy krok, aby zaoferować publiczności spektakularne widowisko.\nNie przegap okazji, aby zobaczyć jedno z najpiękniejszych i najbardziej klasycznych dzieł baletowych w wykonaniu Polskiego zespołu Królewski Balet Klasyczny!"
-        },
-        "en": {
-          "title": "The Nutcracker – a ballet performance by the Royal Classical Ballet",
-          "description": "We invite you to a magical ballet performance of \"The Nutcracker\" performed by the renowned Polish company, the Royal Classical Ballet!\nRoyal Classical Ballet performance of The Nutcracker\nThis classic story of the struggle between good and evil, combined with the beautiful music of Pyotr Tchaikovsky, will delight both children and adults. You will see how little Clara, together with the Nutcracker, sets off on a magical journey through the Kingdom of Snow and the Kingdom of Sweets to defeat the Mouse King and free the Kingdom of Land of Sweets.\nMagnificent costumes, dynamic choreography, and extraordinary music will ensure that this tale of the struggle between good and evil stays with you for a long time. The Royal Classical Ballet is a group of outstanding dancers who will put their passion and dedication into every step to offer"
-        },
-        "uk": {
-          "title": "Лускунчик – балетна вистава Королівського класичного балету",
-          "description": "Запрошуємо на чарівну балетну виставу «Лускунчик» у виконанні відомого польського колективу «Королівський класичний балет»!\nВистава «Лускунчик» Королівського класичного балету\nЦя класична історія про боротьбу добра зі злом у поєднанні з прекрасною музикою Петра Чайковського захопить і дітей, і дорослих. Ви побачите, як маленька Клара разом із Лускунчиком вирушає в чарівну подорож Королівством снігу та Королівством солодощів, щоб перемогти Мишачого короля й визволити Королівство солодощів.\nЧудові костюми, динамічні хореографічні постановки та незвичайна музика зроблять цю історію про боротьбу добра зі злом незабутньою. Колектив «Королівський класичний балет» — це група видатних танцівників, які вкладають у кожен крок свою пристрасть і відданість справі, щоб запропонувати"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "district": "Śródmieście",
-      "updated_at": "2026-12-08T18:17:59.733939+00:00"
-    },
-    "kosmopark-interaktywna-wystawa-kosmiczna-w-warszawie-2026-12-09T10:00:00+01:00": {
-      "title": "Kosmopark – interaktywna wystawa kosmiczna w Warszawie",
-      "date": "2026-12-09T10:00:00+01:00",
-      "end_date": "2026-12-09T10:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Poczuj się jak prawdziwy astronauta i odkrywaj tajemnice Wszechświata.\n\nKosmopark to jedyne miejsce w Warszawie, gdzie możesz przeżyć kosmiczną przygodę w ponad 40 interaktywnych strefach, od Marsa, przez Księżyc, po Jowisza i dalej. Dotknij gwiazd, wybierz się w wirtualną podróż po planetach i galaktykach, sprawdź, jak wygląda życie na Międzynarodowej Stacji Kosmicznej i poznaj sekrety czarnych dziur.\n\nNa odwiedzających czeka m.in.:\n• Planetarium – podróż po gwiezdnym niebie i najdalszych zakątkach kosmosu,\n• Ekspedycje VR na Marsa i Księżyc,\n• Czarne dziury i ciemna materia – odkryj tajemnice Wszechświata,\n• Życie w kosmosie – wyzwania astronautów na ISS,\n• Warsztaty dla dzieci – stwórz własny mini-wszechświat,\n• Historia kosmosu – wielkie odkrycia i przełomy w podboju kosmosu.\n\nKosmopark to idealne miejsce na rodzinny wypad, inspirującą wycieczkę szkolną czy wyjątkowe wydarzenie.\n\nBilety:\n• Standard – zwiedzanie wystawy z przewodnikiem,\n• Premium – zwiedzanie, warsztat oraz jedną darmową grę w strefie VR,\n• VIP – zwiedzanie, warsztat i dostęp do strefy VR w cenie.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/d4454bca-3a2b-471d-9d3a-4e6096bc19d8/70eab3fd-09e3-4ca1-9bfd-181c182287d6.jpg",
-      "location": {
-        "name": "Blue City, Al. Jerozolimskie 179, 02-222 Warszawa",
-        "district": "Ochota"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/kosmopark-interaktywna-wystawa-kosmiczna-w-warszawie-d4454bca-3a2b-471d-9d3a-4e6096bc19d8",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/kosmopark-interaktywna-wystawa-kosmiczna-w-warszawie-d4454bca-3a2b-471d-9d3a-4e6096bc19d8",
-      "scrapped_timestamp": "2026-12-08T18:15:40.865832+00:00",
-      "category": "STEM",
-      "additional_categories": [
-        "Educational",
-        "Workshops"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Kosmopark – interaktywna wystawa kosmiczna w Warszawie",
-          "description": "Poczuj się jak prawdziwy astronauta i odkrywaj tajemnice Wszechświata.\n\nKosmopark to jedyne miejsce w Warszawie, gdzie możesz przeżyć kosmiczną przygodę w ponad 40 interaktywnych strefach, od Marsa, przez Księżyc, po Jowisza i dalej. Dotknij gwiazd, wybierz się w wirtualną podróż po planetach i galaktykach, sprawdź, jak wygląda życie na Międzynarodowej Stacji Kosmicznej i poznaj sekrety czarnych dziur.\n\nNa odwiedzających czeka m.in.:\n• Planetarium – podróż po gwiezdnym niebie i najdalszych zakątkach kosmosu,\n• Ekspedycje VR na Marsa i Księżyc,\n• Czarne dziury i ciemna materia – odkryj tajemnice Wszechświata,\n• Życie w kosmosie – wyzwania astronautów na ISS,\n• Warsztaty dla dzieci – stwórz własny mini-wszechświat,\n• Historia kosmosu – wielkie odkrycia i przełomy w podboju kosmosu.\n\nKosmopark to idealne miejsce na rodzinny wypad, inspirującą wycieczkę szkolną czy wyjątkowe wydarzenie.\n\nBilety:\n• Standard – zwiedzanie wystawy z przewodnikiem,\n• Premium – zwiedzanie, warsztat oraz jedną darmową grę w strefie VR,\n• VIP – zwiedzanie, warsztat i dostęp do strefy VR w cenie."
-        },
-        "en": {
-          "title": "Kosmopark – interactive space exhibition in Warsaw",
-          "description": "Feel like a real astronaut and discover the mysteries of the Universe.\n\nKosmopark is the only place in Warsaw where you can embark on a cosmic adventure across more than 40 interactive zones, from Mars and the Moon to Jupiter and beyond. Touch the stars, take a virtual journey through planets and galaxies, see what life is like on the International Space Station, and discover the secrets of black holes.\n\nVisitors can enjoy, among other things:\n• Planetarium – a journey across the starry sky and to the farthest reaches of space,\n• VR expeditions to Mars and the Moon,\n• Black holes and dark matter – discover the mysteries of the Universe,\n• Life in space – the challenges astronauts face on the ISS,\n• Workshops for children – create your own mini-universe,\n• The history of space – great discoveries and milestones in space exploration.\n\nKosmopar"
-        },
-        "uk": {
-          "title": "Космопарк – інтерактивна космічна виставка у Варшаві",
-          "description": "Відчуйте себе справжнім астронавтом і відкривайте таємниці Всесвіту.\n\nКосмопарк — єдине місце у Варшаві, де можна пережити космічну пригоду в понад 40 інтерактивних зонах: від Марса через Місяць до Юпітера й далі. Торкніться зірок, вирушайте у віртуальну подорож планетами й галактиками, дізнайтеся, як виглядає життя на Міжнародній космічній станції, і відкрийте секрети чорних дір.\n\nНа відвідувачів чекає, зокрема:\n• Планетарій – подорож зоряним небом і найвіддаленішими куточками космосу,\n• VR-експедиції на Марс і Місяць,\n• Чорні діри й темна матерія – відкрийте таємниці Всесвіту,\n• Життя в космосі – виклики, з якими стикаються астронавти на МКС,\n• Майстер-класи для дітей – створіть власний міні-всесвіт,\n• Історія космосу – великі відкриття й прориви в освоєнні космосу.\n\nКосмопар"
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://biletyna.pl/event/view/id/724971"
-      },
-      "district": "Ochota",
-      "updated_at": "2026-12-08T18:17:59.733957+00:00"
     }
   }
 }

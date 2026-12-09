@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:42:33.350268+00:00",
+  "updated_at": "2026-12-09T21:08:12.867929+00:00",
   "places": {
     "2progi (poznań)": {
       "district": "Stare Miasto",
@@ -2088,6 +2088,15 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-07T19:42:30.740492+00:00"
+    },
+    "ul. bosa 9": {
+      "name": "Poznań, powiat poznański, województwo wielkopolskie, Polska",
+      "district": "Poznań - Pozostałe",
+      "address": "Poznań, powiat poznański, województwo wielkopolskie, Polska",
+      "normalized": "ul. bosa 9",
+      "lat": 52.4006632,
+      "lng": 16.9197326,
+      "updated_at": "2026-12-09T21:04:29.319332+00:00"
     }
   }
 }

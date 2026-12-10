@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:08:17.902444+00:00",
+  "updated_at": "2026-12-10T22:53:34.297383+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10896,6 +10896,42 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-09T20:36:12.587314+00:00"
+    },
+    "pałac staszica sala lustrzana": {
+      "name": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "district": "Ochota",
+      "address": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "normalized": "pałac staszica sala lustrzana",
+      "lat": 52.2138636,
+      "lng": 21.0037346,
+      "updated_at": "2026-12-10T22:26:19.931212+00:00"
+    },
+    "plac baśniowy": {
+      "name": "Plac Baśniowy",
+      "district": "Ochota",
+      "address": "Plac Baśniowy",
+      "normalized": "plac baśniowy",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-10T22:30:45.267385+00:00"
+    },
+    "hala sportowa koło": {
+      "name": "Hala sportowa Koło, Obozowa 60",
+      "district": "Wola",
+      "address": "Hala sportowa Koło, Obozowa 60",
+      "normalized": "hala sportowa koło",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-10T22:30:45.267651+00:00"
+    },
+    "skwer seniora": {
+      "name": "Skwer Seniora",
+      "district": "Praga-Południe",
+      "address": "Skwer Seniora",
+      "normalized": "skwer seniora",
+      "lat": 0.0,
+      "lng": 0.0,
+      "updated_at": "2026-12-10T22:30:45.267894+00:00"
     }
   }
 }

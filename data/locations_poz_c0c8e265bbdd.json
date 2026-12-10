@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:08:12.867929+00:00",
+  "updated_at": "2026-12-10T22:53:29.194145+00:00",
   "places": {
     "2progi (poznań)": {
       "district": "Stare Miasto",
@@ -2097,6 +2097,33 @@
       "lat": 52.4006632,
       "lng": 16.9197326,
       "updated_at": "2026-12-09T21:04:29.319332+00:00"
+    },
+    "biblioteka raczyńskich pl. wolności 19": {
+      "name": "Biblioteka Raczyńskich, 19, Plac Wolności, Piekary, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-739, Polska",
+      "district": "Stare Miasto",
+      "address": "Biblioteka Raczyńskich, 19, Plac Wolności, Piekary, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-739, Polska",
+      "normalized": "biblioteka raczyńskich pl. wolności 19",
+      "lat": 52.4084386,
+      "lng": 16.9286465,
+      "updated_at": "2026-12-10T22:50:47.120108+00:00"
+    },
+    "plac wolności": {
+      "name": "Plac Wolności, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, Polska",
+      "district": "Stare Miasto",
+      "address": "Plac Wolności, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, Polska",
+      "normalized": "plac wolności",
+      "lat": 52.4081225,
+      "lng": 16.9277159,
+      "updated_at": "2026-12-10T22:51:38.758916+00:00"
+    },
+    "mtp - pawilon 5": {
+      "name": "Pawilon 12 (Pałac Targowy), 14, Głogowska, Łazarz, Poznań, województwo wielkopolskie, 60-700, Polska",
+      "district": "Grunwald",
+      "address": "Pawilon 12 (Pałac Targowy), 14, Głogowska, Łazarz, Poznań, województwo wielkopolskie, 60-700, Polska",
+      "normalized": "mtp - pawilon 5",
+      "lat": 52.4030144,
+      "lng": 16.9079869,
+      "updated_at": "2026-12-10T22:51:46.192580+00:00"
     }
   }
 }

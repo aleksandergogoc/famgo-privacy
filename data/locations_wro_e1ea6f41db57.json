@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:08:16.071577+00:00",
+  "updated_at": "2026-12-10T22:53:32.734751+00:00",
   "places": {
     "aquapark brochów we wrocławiu polna 10": {
       "district": "Stare Miasto",
@@ -3904,6 +3904,42 @@
       "lat": 51.1321094,
       "lng": 16.9875029,
       "updated_at": "2026-12-09T20:39:00.514467+00:00"
+    },
+    "publiczne przedszkole columbus": {
+      "name": "Przedszkole Columbus, Zielna, Psie Pole, Psie Pole-Zawidawie, Wrocław, województwo dolnośląskie, 51-314, Polska",
+      "district": "Psie Pole",
+      "address": "Przedszkole Columbus, Zielna, Psie Pole, Psie Pole-Zawidawie, Wrocław, województwo dolnośląskie, 51-314, Polska",
+      "normalized": "publiczne przedszkole columbus",
+      "lat": 51.1433747,
+      "lng": 17.116735,
+      "updated_at": "2026-12-10T22:30:56.159352+00:00"
+    },
+    "wrocławski ośrodek wspinaczkowy zerwa szczecińska 17d": {
+      "name": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "district": "Śródmieście",
+      "address": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "normalized": "wrocławski ośrodek wspinaczkowy zerwa szczecińska 17d",
+      "lat": 51.112118,
+      "lng": 17.0639117,
+      "updated_at": "2026-12-10T22:31:48.871180+00:00"
+    },
+    "szkoła podstawowa nr 37 im. kardynała stefana wyszyńskiego sarbinowska 10": {
+      "name": "Wrocław, Rogowska, Nowy Dwór, Wrocław, województwo dolnośląskie, 54-438, Polska",
+      "district": "Fabryczna",
+      "address": "Wrocław, Rogowska, Nowy Dwór, Wrocław, województwo dolnośląskie, 54-438, Polska",
+      "normalized": "szkoła podstawowa nr 37 im. kardynała stefana wyszyńskiego sarbinowska 10",
+      "lat": 51.1183985,
+      "lng": 16.9568182,
+      "updated_at": "2026-12-10T22:31:58.577878+00:00"
+    },
+    "szkoła podstawowa nr 91 im. orląt lwowskich stefanii sempołowskiej 54": {
+      "name": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "district": "Śródmieście",
+      "address": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "normalized": "szkoła podstawowa nr 91 im. orląt lwowskich stefanii sempołowskiej 54",
+      "lat": 51.112118,
+      "lng": 17.0639117,
+      "updated_at": "2026-12-10T22:32:20.033802+00:00"
     }
   }
 }

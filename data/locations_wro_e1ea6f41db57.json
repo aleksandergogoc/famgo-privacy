@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:53:32.734751+00:00",
+  "updated_at": "2026-12-11T23:37:35.596428+00:00",
   "places": {
     "aquapark brochów we wrocławiu polna 10": {
       "district": "Stare Miasto",
@@ -3940,6 +3940,33 @@
       "lat": 51.112118,
       "lng": 17.0639117,
       "updated_at": "2026-12-10T22:32:20.033802+00:00"
+    },
+    "golgota wschodu wittiga 10": {
+      "name": "Golgota Wschodu, 10, Edwarda Wittiga, Wittigowo, Dąbie, Biskupin-Sępolno-Dąbie-Bartoszowice, Wrocław, województwo dolnośląskie, 51-628, Polska",
+      "district": "Śródmieście",
+      "address": "Golgota Wschodu, 10, Edwarda Wittiga, Wittigowo, Dąbie, Biskupin-Sępolno-Dąbie-Bartoszowice, Wrocław, województwo dolnośląskie, 51-628, Polska",
+      "normalized": "golgota wschodu wittiga 10",
+      "lat": 51.10273,
+      "lng": 17.0858622,
+      "updated_at": "2026-12-11T23:19:26.984333+00:00"
+    },
+    "centrum handlowe korona (wrocław-kowale)": {
+      "name": "Centrum Handlowe Korona (Wrocław-Kowale)",
+      "district": "Psie Pole",
+      "address": "Centrum Handlowe Korona (Wrocław-Kowale)",
+      "normalized": "centrum handlowe korona (wrocław-kowale)",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-12-11T23:20:55.288501+00:00"
+    },
+    "stary refektarz klasztoru o. dominikanów": {
+      "name": "Refektarz, 2-4, plac Dominikański, Ostrów Tumski, Stare Miasto, Wrocław, województwo dolnośląskie, 50-159, Polska",
+      "district": "Stare Miasto",
+      "address": "Refektarz, 2-4, plac Dominikański, Ostrów Tumski, Stare Miasto, Wrocław, województwo dolnośląskie, 50-159, Polska",
+      "normalized": "stary refektarz klasztoru o. dominikanów",
+      "lat": 51.1092091,
+      "lng": 17.0403065,
+      "updated_at": "2026-12-11T23:21:18.314153+00:00"
     }
   }
 }

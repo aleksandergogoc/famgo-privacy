@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:53:34.297383+00:00",
+  "updated_at": "2026-12-11T23:37:37.072442+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10932,6 +10932,15 @@
       "lat": 0.0,
       "lng": 0.0,
       "updated_at": "2026-12-10T22:30:45.267894+00:00"
+    },
+    "falenica sala plastyczna": {
+      "name": "Kulturoteka w Falenicy, 2, Walcownicza, Falenica, Wawer, Warszawa, województwo mazowieckie, 04-921, Polska",
+      "district": "Wawer",
+      "address": "Kulturoteka w Falenicy, 2, Walcownicza, Falenica, Wawer, Warszawa, województwo mazowieckie, 04-921, Polska",
+      "normalized": "falenica sala plastyczna",
+      "lat": 52.1610494,
+      "lng": 21.2132786,
+      "updated_at": "2026-12-11T23:15:34.791117+00:00"
     }
   }
 }

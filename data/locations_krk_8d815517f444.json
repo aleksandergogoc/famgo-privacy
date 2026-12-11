@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:08:20.391803+00:00",
+  "updated_at": "2026-12-11T23:37:39.594243+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5899,6 +5899,15 @@
       "lat": 50.0323915,
       "lng": 19.9633651,
       "updated_at": "2026-12-09T20:16:09.867863+00:00"
+    },
+    "akademia muzyczna w krakowie": {
+      "name": "43, Świętego Tomasza, Stare Miasto, Kraków, województwo małopolskie, 31-027, Polska",
+      "district": "Stare Miasto",
+      "address": "43, Świętego Tomasza, Stare Miasto, Kraków, województwo małopolskie, 31-027, Polska",
+      "normalized": "akademia muzyczna w krakowie",
+      "lat": 50.0617211,
+      "lng": 19.9432253,
+      "updated_at": "2026-12-11T23:10:21.734072+00:00"
     }
   }
 }

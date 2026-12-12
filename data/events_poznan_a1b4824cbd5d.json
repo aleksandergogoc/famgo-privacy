@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:58:16.490051+00:00",
+  "updated_at": "2026-12-12T21:43:10.470043+00:00",
   "events": {
     "spotkania-dla-dzieci-na-targ-u-pomi-amori-2027-05-23T10:00:00+02:00": {
       "title": "Spotkania dla dzieci na TARG.u / Pomi Amori",
@@ -630,48 +630,6 @@
         "ticket_url": "https://www.kupbilecik.pl/pl/event/221940/poznan/w-poszukiwaniu-swietego-mikolaja-interaktywny-swiateczny-spektakl-dla-dzieci?utm_source=pp&utm_medium=604"
       },
       "updated_at": "2026-10-03T12:02:49.797983+00:00"
-    },
-    "gra-o-dom-2026-12-12T16:00:00+01:00": {
-      "title": "Gra o dom",
-      "date": "2026-12-12T16:00:00+01:00",
-      "end_date": "2026-12-12T16:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Modny i wygodny apartament na osiedlu „Złota Rybka” to przepustka do upragnionego świata i marzenie całej rodziny. No prawie całej. Dla przeciętnego małżeństwa – Irenki (Izabela Dąbrowska) i Marka (Michał Czernecki) oraz ich dzieci – aktywistki Basi (Karolina Charkiewicz) i życiowego ignoranta Kuby (Marcin Stępniak/Jędrzej Wielecki) to nie tylko metry kwadratowe, ale także bilet do klasy wyższej. Aby wygrać taki dom muszą jedynie być idealni – piękni, zamożni, zdolni i delikatnie inteligentni. Rodzinka...",
-      "image": "https://s-nsk.ppstatic.pl/assets/nsk/v1.408.4/images/_sites/logo/png/og_image/naszemiasto.png",
-      "location": {
-        "name": "Collegium Da Vinci - Aula Artis (Poznań)",
-        "district": "Stare Miasto"
-      },
-      "url": "https://poznan.naszemiasto.pl/gra-o-dom/kw/c5-3302137",
-      "source": "naszemiasto.pl",
-      "district": "Stare Miasto",
-      "scrapped_url": "https://poznan.naszemiasto.pl/gra-o-dom/kw/c5-3302137",
-      "scrapped_timestamp": "2026-10-03T12:01:10.571655+00:00",
-      "category": "Theater",
-      "age_range": {
-        "min": 5,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Gra o dom",
-          "description": "Modny i wygodny apartament na osiedlu „Złota Rybka” to przepustka do upragnionego świata i marzenie całej rodziny. No prawie całej. Dla przeciętnego małżeństwa – Irenki (Izabela Dąbrowska) i Marka (Michał Czernecki) oraz ich dzieci – aktywistki Basi (Karolina Charkiewicz) i życiowego ignoranta Kuby (Marcin Stępniak/Jędrzej Wielecki) to nie tylko metry kwadratowe, ale także bilet do klasy wyższej. Aby wygrać taki dom muszą jedynie być idealni – piękni, zamożni, zdolni i delikatnie inteligentni. Rodzinka..."
-        },
-        "en": {
-          "title": "Game for a Home",
-          "description": "A fashionable and comfortable apartment in the \"Golden Fish\" estate is a gateway to the desired world and a dream for the whole family. Well, almost the whole family. For the average couple – Irenka (Izabela Dąbrowska) and Marek (Michał Czernecki) and their children – activist Basia (Karolina Charkiewicz) and life ignoramus Kuba (Marcin Stępniak/Jędrzej Wielecki) it is not just square meters, but also a ticket to a higher class. To win such a home, they only need to be perfect – beautiful, wealthy, talented, and slightly intelligent. The family..."
-        },
-        "uk": {
-          "title": "Гра о дом",
-          "description": "Модна і зручна квартира на житловому комплексі «Золота Рибка» – це перепустка до бажаного світу та мрія всієї родини. Ну, майже всієї. Для звичайної пари – Іренки (Ізабела Домбровська) та Марка (Міхал Чернецький) та їхніх дітей – активістки Баси (Кароліна Харкевич) та життєвого ігноранта Куби (Марцін Степняк/Єнджей Вілецький) це не лише квадратні метри, але й квиток до вищого класу. Щоб виграти такий дім, їм потрібно лише бути ідеальними – красивими, заможними, здібними та трохи розумними. Родинка..."
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://biletyna.pl/spektakl/Rodzina-w-sieci-czyli-polowanie-na-followersow/Poznan?utm_source=polskapress&utm_medium=APIv2&utm_campaign=general"
-      },
-      "updated_at": "2026-10-03T12:02:49.798160+00:00"
     },
     "najnaj-wilda-poznaj-alberta-albertsona-dla-dzieci-3-6-lat-godz-11-00-2027-10-03T11:00:00+02:00": {
       "title": "Najnaj Wilda | Poznaj Alberta Albertsona / dla dzieci 3-6 lat / godz. 11:00",
@@ -1358,50 +1316,6 @@
       },
       "updated_at": "2026-11-10T15:35:51.385673+00:00"
     },
-    "spektakl-baletowy-dziadek-do-orzech-w-premiera-2026-12-12T18:00:00+01:00": {
-      "title": "Spektakl baletowy - Dziadek do orzechów - Premiera!",
-      "date": "2026-12-12T18:00:00+01:00",
-      "end_date": "2026-12-12T18:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Dziadek do orzechów to więcej niż balet, to świąteczna bajka, którą łączy pokolenia, to opowieść, dzięki której powracamy do czasów dzieciństwa i zachwytu nad tym, co prawdziwe i piękne.\nBalet oparty na opowiadaniu E.T.A. Hoffmanna Dziadek do orzechów i król myszy, w czasie świąt Bożego Narodzenia gości na afiszach teatrów na całym świecie, niezmiennie urzekając publiczność. Genialna muzyka Piotra Czajkowskiego tym razem zostanie zaprezentowana w choreograficznej odsłonie Kaloyana Boyadjieva, który przenosi opowieść o Klarze do Christianii w Norwegii, do 1905 roku. Klara jest jakby w zawieszeniu między dzieciństwem i dorosłością, uczestnicząc w wielkiej rodzinnej imprezie bożonarodzeniowej czuje, że tam nie pasuje. Tajemniczy twórca lalek, Drosselmeyer, wręcza jej drewnianą lalkę - dziadka do orzechów, która zamienia się w prawdziwego księcia, kiedy Klara zasypia. Jednak nie tylko lalka ulega przemianie. Goście zmieniają się w szczury i myszy, a świąteczne prezenty ożywają, tańcząc pod rozkazami Drosselmeyera. W świecie, w którym wszystko jest ogromne, większe, niż w rzeczywistości, książę i Klara muszą walczyć ze zwierzętami, na czele których stoi przerażający Król Szczurów...\nWięcej informacji na temat spektaklu i dostępności biletów na stronie Teatru Wielkiego.\n\nmateriały: Teatr Wielki w Poznaniu\n\nBaner\n\nPobierz baner (PNG, 12,53 kB)",
-      "image": "https://www.poznan.pl/mim/wortals/pictures/logotyp-teatru-wielkiego,pic1,1225,0,493275,with-dims,209,209.jpg?_sst=1794239043716",
-      "location": {
-        "name": "Teatr Wielki, ul. Fredry 9, Poznań",
-        "district": "Stare Miasto"
-      },
-      "url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/spektakl-baletowy-dziadek-do-orzechow-premiera,184647.html",
-      "source": "poznan.pl",
-      "district": "Stare Miasto",
-      "scrapped_url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/spektakl-baletowy-dziadek-do-orzechow-premiera,184647.html",
-      "scrapped_timestamp": "2026-11-12T16:03:12.312469+00:00",
-      "category": "Theater",
-      "additional_categories": [
-        "Music & Dance"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Spektakl baletowy - Dziadek do orzechów - Premiera!",
-          "description": "Dziadek do orzechów to więcej niż balet, to świąteczna bajka, którą łączy pokolenia, to opowieść, dzięki której powracamy do czasów dzieciństwa i zachwytu nad tym, co prawdziwe i piękne.\nBalet oparty na opowiadaniu E.T.A. Hoffmanna Dziadek do orzechów i król myszy, w czasie świąt Bożego Narodzenia gości na afiszach teatrów na całym świecie, niezmiennie urzekając publiczność. Genialna muzyka Piotra Czajkowskiego tym razem zostanie zaprezentowana w choreograficznej odsłonie Kaloyana Boyadjieva, który przenosi opowieść o Klarze do Christianii w Norwegii, do 1905 roku. Klara jest jakby w zawieszeniu między dzieciństwem i dorosłością, uczestnicząc w wielkiej rodzinnej imprezie bożonarodzeniowej czuje, że tam nie pasuje. Tajemniczy twórca lalek, Drosselmeyer, wręcza jej drewnianą lalkę - dziadka do orzechów, która zamienia się w prawdziwego księcia, kiedy Klara zasypia. Jednak nie tylko lalka ulega przemianie. Goście zmieniają się w szczury i myszy, a świąteczne prezenty ożywają, tańcząc pod rozkazami Drosselmeyera. W świecie, w którym wszystko jest ogromne, większe, niż w rzeczywistości, książę i Klara muszą walczyć ze zwierzętami, na czele których stoi przerażający Król Szczurów...\nWięcej informacji na temat spektaklu i dostępności biletów na stronie Teatru Wielkiego.\n\nmateriały: Teatr Wielki w Poznaniu\n\nBaner\n\nPobierz baner (PNG, 12,53 kB)"
-        },
-        "en": {
-          "title": "Ballet Performance – The Nutcracker – Premiere!",
-          "description": "The Nutcracker is more than a ballet; it is a Christmas fairy tale that brings generations together, a story that takes us back to childhood and to our wonder at what is true and beautiful.\nThe ballet, based on E.T.A. Hoffmann’s story The Nutcracker and the Mouse King, appears on theatre playbills around the world during the Christmas season, captivating audiences time and again. This time, Pyotr Tchaikovsky’s brilliant music will be presented in a choreographic interpretation by Kaloyan Boyadjiev, who transports Clara’s story to Christiania, Norway, in 1905. Clara is caught somewhere between childhood and adulthood, and as she takes part in a big family Christmas party, she feels she doesn’t belong. The mysterious dollmaker, Drosselmeyer, gives her a wooden doll—the Nutcracker"
-        },
-        "uk": {
-          "title": "Балетна вистава - Лускунчик - Прем'єра!",
-          "description": "Лускунчик — це більше, ніж балет, це різдвяна казка, що об’єднує покоління, це історія, завдяки якій ми повертаємося в часи дитинства й захоплення всім справжнім і прекрасним.\nБалет за повістю Е.Т.А. Гофмана «Лускунчик і Мишачий король» під час різдвяних свят з’являється на афішах театрів у всьому світі, незмінно зачаровуючи публіку. Чудова музика Петра Чайковського цього разу буде представлена в хореографічній версії Калояна Бояджиєва, який переносить історію Клари до Крістіанії в Норвегії, у 1905 рік. Клара ніби перебуває між дитинством і дорослістю, беручи участь у великому сімейному різдвяному святі, вона відчуває, що їй там не місце. Таємничий майстер ляльок Дроссельмаєр дарує їй дерев’яну ляльку — лускунчика"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "updated_at": "2026-11-12T16:06:46.112407+00:00"
-    },
     "spektakl-baletowy-dziadek-do-orzech-w-2026-12-13T11:00:00+01:00": {
       "title": "Spektakl baletowy - Dziadek do orzechów",
       "date": "2026-12-13T11:00:00+01:00",
@@ -1446,48 +1360,6 @@
       },
       "updated_at": "2026-11-13T15:08:09.071204+00:00"
     },
-    "dziadek-do-orzech-w-piotr-czajkowski-2026-12-12T18:00:00+01:00": {
-      "title": "Dziadek do orzechów – Piotr Czajkowski",
-      "date": "2026-12-12T18:00:00+01:00",
-      "end_date": "2026-12-12T18:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Świąteczna magia połączy się z muzyką Piotra Czajkowskiego w spektaklu „Dziadek do orłechów”, przeznaczonym nie tylko dla dzieci.\n\nKlara, będąca w zawieszeniu między dzieciństwem a dorosłością, uczestniczy w wielkiej rodzinnej imprezie bożonarodzeniowej i czuje, że tam nie pasuje. Tajemniczy twórca lalek, Drosselmeyer, wręcza jej drewnianą lalkę, Dziadka do orzechów, która zamienia się w księcia, gdy Klara zasypia.\n\nW magicznym świecie goście zamieniają się w szczury i myszy, a świąteczne prezenty ożywają i tańczą na rozkaz Drosselmeyera. W świecie, w którym wszystko jest ogromne, większe niż w rzeczywistości, książę i Klara muszą walczyć ze zwierzętami, na czele których stoi przerażający Król Szczurów.\n\nEvelina Volodchenko w sezonie 2026/2027 uczestniczy w programie „Tancerz Rezydent”. Rezydencja jest współorganizowana przez Narodowy Instytut Muzyki i Tańca i współfinansowana ze środków Ministerstwa Kultury i Dziedzictwa Narodowego.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/f7bae400-fe09-45c5-993b-bfce8237ffea/8ee806a7-09e6-4fbf-ba11-d16a5ea099ad.jpg",
-      "location": {
-        "name": "Scena Duża, Teatr Wielki im. Stanisława Moniuszki, ul. Fredry 9, 61-701 Poznań",
-        "district": "Stare Miasto"
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/dziadek-do-orzechow-piotr-czajkowski-f7bae400-fe09-45c5-993b-bfce8237ffea",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/dziadek-do-orzechow-piotr-czajkowski-f7bae400-fe09-45c5-993b-bfce8237ffea",
-      "scrapped_timestamp": "2026-11-13T15:07:47.583949+00:00",
-      "category": "Theater",
-      "additional_categories": [
-        "Music & Dance"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Dziadek do orzechów – Piotr Czajkowski",
-          "description": "Świąteczna magia połączy się z muzyką Piotra Czajkowskiego w spektaklu „Dziadek do orłechów”, przeznaczonym nie tylko dla dzieci.\n\nKlara, będąca w zawieszeniu między dzieciństwem a dorosłością, uczestniczy w wielkiej rodzinnej imprezie bożonarodzeniowej i czuje, że tam nie pasuje. Tajemniczy twórca lalek, Drosselmeyer, wręcza jej drewnianą lalkę, Dziadka do orzechów, która zamienia się w księcia, gdy Klara zasypia.\n\nW magicznym świecie goście zamieniają się w szczury i myszy, a świąteczne prezenty ożywają i tańczą na rozkaz Drosselmeyera. W świecie, w którym wszystko jest ogromne, większe niż w rzeczywistości, książę i Klara muszą walczyć ze zwierzętami, na czele których stoi przerażający Król Szczurów.\n\nEvelina Volodchenko w sezonie 2026/2027 uczestniczy w programie „Tancerz Rezydent”. Rezydencja jest współorganizowana przez Narodowy Instytut Muzyki i Tańca i współfinansowana ze środków Ministerstwa Kultury i Dziedzictwa Narodowego."
-        },
-        "en": {
-          "title": "The Nutcracker – Pyotr Tchaikovsky",
-          "description": "Christmas magic will come together with the music of Pyotr Tchaikovsky in the performance “The Nutcracker”, intended not only for children.\n\nClara, caught between childhood and adulthood, attends a big family Christmas party and feels that she doesn’t belong there. The mysterious dollmaker Drosselmeyer gives her a wooden doll, the Nutcracker, which turns into a prince when Clara falls asleep.\n\nIn a magical world, guests turn into rats and mice, while Christmas presents come to life and dance at Drosselmeyer’s command. In a world where everything is enormous, bigger than in reality, the prince and Clara must fight the animals led by the terrifying Rat King.\n\nEvelina Volodchenko is taking part in the “Resident Dancer” program in the 2026/2027 season. Re"
-        },
-        "uk": {
-          "title": "Лускунчик – Пйотр Чайковський",
-          "description": "Різдвяна магія поєднається з музикою Пйотра Чайковського у виставі «Лускунчик», призначеній не лише для дітей.\n\nКлара, яка перебуває на межі між дитинством і дорослістю, бере участь у великому сімейному різдвяному святі й відчуває, що їй там не місце. Таємничий майстер ляльок Дроссельмаєр дарує їй дерев’яну ляльку — Лускунчика, який перетворюється на принца, коли Клара засинає.\n\nУ чарівному світі гості перетворюються на щурів і мишей, а різдвяні подарунки оживають і танцюють за наказом Дроссельмаєра. У світі, де все величезне й більше, ніж у реальності, принц і Клара мають боротися з тваринами на чолі з жахливим Щурячим королем.\n\nЕвеліна Володченко в сезоні 2026/2027 бере участь у програмі «Танцівник-резидент». Ре"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "district": "Stare Miasto",
-      "updated_at": "2026-11-13T15:08:09.071256+00:00"
-    },
     "dziadek-do-orzech-w-w-wykonaniu-kr-lewskiego-baletu-2026-12-14T16:30:00+01:00": {
       "title": "Dziadek do Orzechów w wykonaniu Królewskiego Baletu...",
       "date": "2026-12-14T16:30:00+01:00",
@@ -1531,52 +1403,6 @@
         "is_free": false
       },
       "updated_at": "2026-11-14T14:16:11.252331+00:00"
-    },
-    "warsztaty-ozd-b-wi-tecznych-rodzinne-warsztaty-2026-12-12T12:00:00+01:00": {
-      "title": "Warsztaty ozdób świątecznych – rodzinne warsztaty",
-      "date": "2026-12-12T12:00:00+01:00",
-      "end_date": "2026-12-12T12:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Rodzinne warsztaty robienia pięknych, kolorowych i błyszczących ozdób świątecznych, które przywołują najcieplejsze uczucia i wspomnienia.\n\nWarsztaty są skierowane do dzieci w wieku 4-12 lat oraz ich bliskich dorosłych.\n\nTeatr Animacji zaprasza w weekend 12-13 grudnia 2026. Warsztaty odbywają się po spektaklu „Przypadek Mikołaja Ś.” o godz. 12:00 i 14:00.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/ad98332c-d622-4f02-8762-e72ad1c02146/d347fd33-16cc-48fd-b270-1a768b3c1581.jpg",
-      "location": {
-        "name": "Teatr Animacji",
-        "district": "Stare Miasto"
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/warsztaty-ozdob-swiatecznych-rodzinne-warsztaty-ad98332c-d622-4f02-8762-e72ad1c02146",
-      "source": "simplygo.pl",
-      "age_hint": "4-12",
-      "age_range": {
-        "min": 4,
-        "max": 12
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/warsztaty-ozdob-swiatecznych-rodzinne-warsztaty-ad98332c-d622-4f02-8762-e72ad1c02146",
-      "scrapped_timestamp": "2026-11-14T14:15:41.510131+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Family Fun"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Warsztaty ozdób świątecznych – rodzinne warsztaty",
-          "description": "Rodzinne warsztaty robienia pięknych, kolorowych i błyszczących ozdób świątecznych, które przywołują najcieplejsze uczucia i wspomnienia.\n\nWarsztaty są skierowane do dzieci w wieku 4-12 lat oraz ich bliskich dorosłych.\n\nTeatr Animacji zaprasza w weekend 12-13 grudnia 2026. Warsztaty odbywają się po spektaklu „Przypadek Mikołaja Ś.” o godz. 12:00 i 14:00."
-        },
-        "en": {
-          "title": "Holiday Ornament-Making Workshop – Family Workshop",
-          "description": "Family workshops for making beautiful, colorful, and sparkling holiday ornaments that evoke the warmest feelings and memories.\n\nThe workshops are intended for children aged 4–12 and their adult loved ones.\n\nThe Animation Theatre invites you on the weekend of December 12–13, 2026. Workshops take place after the performance “The Case of Santa Claus” at 12:00 and 14:00."
-        },
-        "uk": {
-          "title": "Майстер-класи зі святкових прикрас — сімейні майстер-класи",
-          "description": "Сімейний майстер-клас із виготовлення красивих, барвистих і блискучих святкових прикрас, які пробуджують найтепліші почуття та спогади.\n\nМайстер-клас призначений для дітей віком 4–12 років та їхніх дорослих близьких.\n\nТеатр анімації запрошує на вихідні 12–13 грудня 2026 року. Майстер-класи відбуваються після вистави «Випадок Миколая С.» о 12:00 та 14:00."
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://www.bilety24.pl/kup-bilet-na-186-warsztaty-swiateczne-143275?id=1020488"
-      },
-      "district": "Stare Miasto",
-      "updated_at": "2026-11-14T14:16:11.252536+00:00"
     },
     "dziadek-do-orzech-w-spektakl-baletowy-2026-12-13T11:00:00+01:00": {
       "title": "Dziadek do orzechów – spektakl baletowy",
@@ -2278,52 +2104,6 @@
       },
       "district": "Wilda",
       "updated_at": "2026-11-18T16:33:05.692050+00:00"
-    },
-    "tajemnice-klimatu-czyli-mali-detektywi-na-tropie-ladu-w-glowego-zaj-cia-dla-dzieci-2026-12-12T11:00:00+01:00": {
-      "title": "Tajemnice klimatu, czyli mali detektywi na tropie śladu węglowego – zajęcia dla dzieci",
-      "date": "2026-12-12T11:00:00+01:00",
-      "end_date": "2026-12-12T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Ekolekcja to zajęcia, na których dzieci zamieniają się w surowych jurorów. Tropiąc historie trzech przedszkolaków, zmierzą ich ślady węglowe. Po drodze pojawi się sporo trudnych słów: ślad węglowy, bioróżnorodność, łańcuch pokarmowy i zrównoważony rozwój. O wszystkim opowie pan Radek.\n\nNa koniec zamkniemy globus w tajemniczej kuli gazów cieplarnianych i zobaczymy, jak działa efekt cieplarniany i globalne ocieplenie. Przyjdź i zostań superbohaterką albo superbohaterem i uratuj świat!\n\nDzieci pozostają pod opieką prowadzącego.\nProwadzenie: Radosław Szymczak\nCzas trwania: 45 minut\nWiek: 3–5 lat\nLiczba miejsc ograniczona",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/babc9f67-5a82-429d-a129-e1d89ac2934f/b3980c2f-8c04-4066-8477-0237e6683f3c.jpg",
-      "location": {
-        "name": "Centrum Kultury ZAMEK w Poznaniu",
-        "district": null
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/tajemnice-klimatu-czyli-mali-detektywi-na-tropie-sladu-weglowego-zajecia-dla-dzieci-babc9f67-5a82-429d-a129-e1d89ac2934f",
-      "source": "simplygo.pl",
-      "age_hint": "3-5",
-      "age_range": {
-        "min": 3,
-        "max": 5
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/tajemnice-klimatu-czyli-mali-detektywi-na-tropie-sladu-weglowego-zajecia-dla-dzieci-babc9f67-5a82-429d-a129-e1d89ac2934f",
-      "scrapped_timestamp": "2026-11-18T16:32:10.893735+00:00",
-      "category": "Educational",
-      "additional_categories": [
-        "STEM",
-        "Nature & Wildlife"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Tajemnice klimatu, czyli mali detektywi na tropie śladu węglowego – zajęcia dla dzieci",
-          "description": "Ekolekcja to zajęcia, na których dzieci zamieniają się w surowych jurorów. Tropiąc historie trzech przedszkolaków, zmierzą ich ślady węglowe. Po drodze pojawi się sporo trudnych słów: ślad węglowy, bioróżnorodność, łańcuch pokarmowy i zrównoważony rozwój. O wszystkim opowie pan Radek.\n\nNa koniec zamkniemy globus w tajemniczej kuli gazów cieplarnianych i zobaczymy, jak działa efekt cieplarniany i globalne ocieplenie. Przyjdź i zostań superbohaterką albo superbohaterem i uratuj świat!\n\nDzieci pozostają pod opieką prowadzącego.\nProwadzenie: Radosław Szymczak\nCzas trwania: 45 minut\nWiek: 3–5 lat\nLiczba miejsc ograniczona"
-        },
-        "en": {
-          "title": "Climate Secrets, or Little Detectives on the Trail of the Carbon Footprint – Activities for Children",
-          "description": "This eco-lesson is a class where children become stern judges. Following the stories of three preschoolers, they will measure their carbon footprints. Along the way, they’ll encounter quite a few tricky words: carbon footprint, biodiversity, food chain, and sustainable development. Mr. Radek will tell them all about it.\n\nAt the end, we’ll enclose the globe in a mysterious sphere of greenhouse gases and see how the greenhouse effect and global warming work. Come and become a superhero and save the world!\n\nChildren remain in the care of the instructor.\nLed by: Radosław Szymczak\nDuration: 45 minutes\nAge: 3–5 years\nLimited places available"
-        },
-        "uk": {
-          "title": "Таємниці клімату, або маленькі детективи на полюванні за вуглецевим слідом — заняття для дітей",
-          "description": "Екозаняття — це заняття, на якому діти перетворюються на суворих суддів. Вистежуючи історії трьох дошкільнят, вони виміряють їхні вуглецеві сліди. На шляху трапиться чимало складних слів: вуглецевий слід, біорізноманіття, харчовий ланцюг і сталий розвиток. Про все розповість пан Радек.\n\nНаприкінці ми помістимо глобус у таємничу кулю парникових газів і побачимо, як діють парниковий ефект і глобальне потепління. Приходь, стань супергероїнею або супергероєм і врятуй світ!\n\nДіти перебувають під наглядом ведучого.\nВедучий: Радослав Шимчак\nТривалість: 45 хвилин\nВік: 3–5 років\nКількість місць обмежена"
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://ckzamek.bilety24.pl/kup-bilety/?id=1021915"
-      },
-      "updated_at": "2026-11-18T16:33:05.692075+00:00"
     },
     "w-poszukiwaniu-wi-tego-miko-aja-interaktywny-spektakl-dla-dzieci-2026-12-17T16:00:00+01:00": {
       "title": "W poszukiwaniu Świętego Mikołaja – interaktywny spektakl dla dzieci",
@@ -3431,49 +3211,6 @@
       "district": "Nowe Miasto",
       "updated_at": "2026-11-23T18:40:41.087227+00:00"
     },
-    "wi-teczne-warsztaty-kreatywne-zawieszki-2026-12-12T15:00:00+01:00": {
-      "title": "Świąteczne warsztaty kreatywne – zawieszki",
-      "date": "2026-12-12T15:00:00+01:00",
-      "end_date": "2026-12-12T15:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Świąteczne warsztaty kreatywne w Muzeum Biżuterii, podczas których uczestnicy przygotują własne dekoracje.\n\nW programie:\n• Zawieszki filcowe: świąteczne kształty, takie jak gwiazdki, choinki czy serduszka, samodzielnie szyte i dekorowane.\n• Zawieszki gliniane: do wyboru malowanie gotowych form lub samodzielne lepienie ozdób z gliny.\n\nWszystkie wykonane podczas warsztatów dekoracje uczestnicy zabierają ze sobą do domu. Mogą stać się oryginalną ozdobą świątecznego wnętrza lub własnoręcznie przygotowanym prezentem dla bliskich.\n\nZajęcia obejmują techniki o różnym stopniu trudności, dlatego są skierowane zarówno do dzieci, jak i dorosłych.\n\nInformacje organizacyjne:\n• Bilety: 50 zł\n• Zapisy: moja@muzeumbizuterii.com\n• Liczba miejsc jest ograniczona, decyduje kolejność zgłoszeń.\n• Dla kogo: dzieci i dorośli.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/13d5917a-b8bb-47f3-8e49-353528bf3258/e6f0e20a-cb26-4409-8c25-20dc1214d34f.jpg",
-      "location": {
-        "name": "Muzeum Biżuterii MoJA ul. 27 Grudnia 17/19, Poznań",
-        "district": "Poznań - Pozostałe"
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/swiateczne-warsztaty-kreatywne-zawieszki-13d5917a-b8bb-47f3-8e49-353528bf3258",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/swiateczne-warsztaty-kreatywne-zawieszki-13d5917a-b8bb-47f3-8e49-353528bf3258",
-      "scrapped_timestamp": "2026-11-23T18:39:53.332494+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Arts",
-        "Seasonal Festival"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Świąteczne warsztaty kreatywne – zawieszki",
-          "description": "Świąteczne warsztaty kreatywne w Muzeum Biżuterii, podczas których uczestnicy przygotują własne dekoracje.\n\nW programie:\n• Zawieszki filcowe: świąteczne kształty, takie jak gwiazdki, choinki czy serduszka, samodzielnie szyte i dekorowane.\n• Zawieszki gliniane: do wyboru malowanie gotowych form lub samodzielne lepienie ozdób z gliny.\n\nWszystkie wykonane podczas warsztatów dekoracje uczestnicy zabierają ze sobą do domu. Mogą stać się oryginalną ozdobą świątecznego wnętrza lub własnoręcznie przygotowanym prezentem dla bliskich.\n\nZajęcia obejmują techniki o różnym stopniu trudności, dlatego są skierowane zarówno do dzieci, jak i dorosłych.\n\nInformacje organizacyjne:\n• Bilety: 50 zł\n• Zapisy: moja@muzeumbizuterii.com\n• Liczba miejsc jest ograniczona, decyduje kolejność zgłoszeń.\n• Dla kogo: dzieci i dorośli."
-        },
-        "en": {
-          "title": "Christmas Creative Workshop – Ornaments",
-          "description": "Christmas creative workshop at the Jewelry Museum, during which participants will make their own decorations.\n\nThe program includes:\n• Felt ornaments: festive shapes such as stars, Christmas trees, or hearts, sewn and decorated by hand.\n• Clay ornaments: choose between painting ready-made shapes or molding decorations from clay yourself.\n\nParticipants will take home all the decorations they make during the workshop. They can become an original decoration for a festive interior or a handmade gift for loved ones.\n\nThe activities involve techniques of varying difficulty, so they are suitable for both children and adults.\n\nPractical information:\n• Tickets: PLN 50\n• Registration: moja@muzeumbizuterii.com\n• Places are limited and allocated in order of registration.\n• For whom: children"
-        },
-        "uk": {
-          "title": "Святкові творчі майстер-класи – підвіски",
-          "description": "Святкові творчі майстер-класи в Музеї ювелірного мистецтва, під час яких учасники створять власні прикраси.\n\nУ програмі:\n• Фетрові підвіски: святкові фігурки, як-от зірочки, ялинки чи сердечка, які учасники самостійно зшиють і прикрасять.\n• Глиняні підвіски: на вибір — розпис готових форм або самостійне ліплення прикрас із глини.\n\nУсі прикраси, виготовлені під час майстер-класів, учасники заберуть із собою додому. Вони можуть стати оригінальною окрасою святкового інтер’єру або подарунком для близьких, зробленим власноруч.\n\nЗаняття передбачають техніки різного рівня складності, тому вони призначені як для дітей, так і для дорослих.\n\nОрганізаційна інформація:\n• Квитки: 50 злотих\n• Запис: moja@muzeumbizuterii.com\n• Кількість місць обмежена, заявки розглядаються в порядку надходження.\n• Для кого: ді"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "district": "Poznań - Pozostałe",
-      "updated_at": "2026-11-23T18:40:41.087282+00:00"
-    },
     "dziadek-do-orzech-w-spektakl-baletowy-2026-12-22T11:00:00+01:00": {
       "title": "Dziadek do orzechów – spektakl baletowy",
       "date": "2026-12-22T11:00:00+01:00",
@@ -3774,48 +3511,6 @@
       },
       "district": "Grunwald",
       "updated_at": "2026-11-26T17:24:03.160865+00:00"
-    },
-    "stacja-spektakl-teatralny-re-barbara-pr-dzy-ska-2026-12-12T19:00:00+01:00": {
-      "title": "stacJA – spektakl teatralny, reż. Barbara Prądzyńska",
-      "date": "2026-12-12T19:00:00+01:00",
-      "end_date": "2026-12-12T19:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Spektakl „stacJA” w reżyserii Barbary Prądzyńskiej, przygotowany przez Studio Teatralne.\n\nA gdyby tak rzucić wszystko i… wsiąść do pociągu byle jakiego? Młoda bohaterka ucieka przed oczekiwaniami świata, przed sobą, przed decyzjami. Podróż okazuje się jednak nie tak przypadkowa, jak się wydaje. Kolejne przedziały zmuszają do szukania odpowiedzi na pytania: Kim jestem? Czego chcę? Dokąd zmierzam?\n\n„stacJA” to klasyczny dramat inicjacyjny przefiltrowany przez wrażliwość współczesnej młodości. Motyw życia jako podróży, pełnej złudzeń, niepokoju, wątpliwości, konfrontacji i odkryć, ukazany został poprzez różnorodne konwencje teatralne.\n\n„Byle gdzie” może okazać się dokładnie tam, gdzie trzeba. Sprawdź, czy to Twoja stacJA.\n\nObsada i zespół:\n• Scenariusz: Zespół\n• Reżyseria i dramaturgia: Barbara Prądzyńska\n• Muzyka i udźwiękowienie: Hubert Wińczyk\n• Kompozycja musicalowa: Maja Karmińska i Tomasz Karmiński\n• Choreografie: Katarzyna Rzetelska, Danka Sikorska\n• Kostiumy i scenografia: Para Boska i zespół\n• Projekcje: Iza Kolka\n• Światła: Rafał Smyk\n• Plakat: Maja Piskorska\n• Zespół: Dawid Biernacki, Oliwia Donarska, Katarzyna Guillon, Maja Karmińska, Justyna Kasprzyk, Piotr Kolaszewski, Sara Nguyen Truong, Barbara Pietryga-Lamperska, Gabriela Serafin, Danka Sikorska, Barbara Starska, Oliwia Staś, Mateusz Stola, Norbert Wyrzykowski\n\nCzas trwania: 60 minut.\nWiek: 12+.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/c2c01a8d-3c36-4a82-a4f4-480af5ff3022/0a06ff3b-49ab-4c2d-bee6-3735b2aa290b.jpg",
-      "location": {
-        "name": "Centrum Kultury ZAMEK w Poznaniu",
-        "district": null
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/stacja-spektakl-teatralny-rez-barbara-pradzynska-c2c01a8d-3c36-4a82-a4f4-480af5ff3022",
-      "source": "simplygo.pl",
-      "age_hint": "12-18",
-      "age_range": {
-        "min": 12,
-        "max": 18
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/stacja-spektakl-teatralny-rez-barbara-pradzynska-c2c01a8d-3c36-4a82-a4f4-480af5ff3022",
-      "scrapped_timestamp": "2026-11-27T17:18:01.439550+00:00",
-      "category": "Theater",
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "stacJA – spektakl teatralny, reż. Barbara Prądzyńska",
-          "description": "Spektakl „stacJA” w reżyserii Barbary Prądzyńskiej, przygotowany przez Studio Teatralne.\n\nA gdyby tak rzucić wszystko i… wsiąść do pociągu byle jakiego? Młoda bohaterka ucieka przed oczekiwaniami świata, przed sobą, przed decyzjami. Podróż okazuje się jednak nie tak przypadkowa, jak się wydaje. Kolejne przedziały zmuszają do szukania odpowiedzi na pytania: Kim jestem? Czego chcę? Dokąd zmierzam?\n\n„stacJA” to klasyczny dramat inicjacyjny przefiltrowany przez wrażliwość współczesnej młodości. Motyw życia jako podróży, pełnej złudzeń, niepokoju, wątpliwości, konfrontacji i odkryć, ukazany został poprzez różnorodne konwencje teatralne.\n\n„Byle gdzie” może okazać się dokładnie tam, gdzie trzeba. Sprawdź, czy to Twoja stacJA.\n\nObsada i zespół:\n• Scenariusz: Zespół\n• Reżyseria i dramaturgia: Barbara Prądzyńska\n• Muzyka i udźwiękowienie: Hubert Wińczyk\n• Kompozycja musicalowa: Maja Karmińska i Tomasz Karmiński\n• Choreografie: Katarzyna Rzetelska, Danka Sikorska\n• Kostiumy i scenografia: Para Boska i zespół\n• Projekcje: Iza Kolka\n• Światła: Rafał Smyk\n• Plakat: Maja Piskorska\n• Zespół: Dawid Biernacki, Oliwia Donarska, Katarzyna Guillon, Maja Karmińska, Justyna Kasprzyk, Piotr Kolaszewski, Sara Nguyen Truong, Barbara Pietryga-Lamperska, Gabriela Serafin, Danka Sikorska, Barbara Starska, Oliwia Staś, Mateusz Stola, Norbert Wyrzykowski\n\nCzas trwania: 60 minut.\nWiek: 12+."
-        },
-        "en": {
-          "title": "stacJA – theatre performance, dir. Barbara Prądzyńska",
-          "description": "The performance “stacJA,” directed by Barbara Prądzyńska and prepared by the Theatre Studio.\n\nWhat if you just left everything behind and… got on any old train? A young heroine escapes the expectations of the world, herself, and her decisions. The journey, however, turns out to be not as accidental as it seems. Each successive compartment forces her to search for answers to the questions: Who am I? What do I want? Where am I headed?\n\n“stacJA” is a classic coming-of-age drama filtered through the sensibility of today’s youth. The motif of life as a journey, full of illusions, unease, doubts, confrontations, and discoveries, is presented through a variety of theatrical conventions.\n\n“Anywhere” may turn out to be exactly where you need to be. Find out if this is your stacJA.\n\nCast and crew:\n• Script: The team\n• Direction and dramaturgy: Barba"
-        },
-        "uk": {
-          "title": "stacJA – театральна вистава, реж. Барбара Прандзиńська",
-          "description": "Вистава «stacJA» режисерки Барбари Прандзиńської, підготовлена Театральною студією.\n\nА що, як усе кинути й… сісти на який-небудь потяг? Молода героїня тікає від очікувань світу, від самої себе, від рішень. Однак подорож виявляється не такою випадковою, як здається. Кожне наступне купе змушує шукати відповіді на запитання: Хто я? Чого я хочу? Куди прямую?\n\n«stacJA» — це класична драма становлення, пропущена крізь чуттєвість сучасної молоді. Мотив життя як подорожі, сповненої ілюзій, тривоги, сумнівів, протистоянь і відкриттів, показано за допомогою різноманітних театральних умовностей.\n\n«Куди завгодно» може виявитися саме тим місцем, де треба бути. Перевір, чи це твоя stacJA.\n\nАкторський склад і команда:\n• Сценарій: колектив\n• Режисура та драматургія: Барба"
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://ckzamek.bilety24.pl/kup-bilety/?id=1027355"
-      },
-      "updated_at": "2026-11-27T17:18:24.934535+00:00"
     },
     "wielka-przygoda-ma-ego-snu-spektakl-familijny-2026-12-18T19:00:00+01:00": {
       "title": "Wielka przygoda Małego Snu – spektakl familijny",
@@ -4209,139 +3904,6 @@
       "district": "Stare Miasto",
       "updated_at": "2026-11-30T19:32:20.558673+00:00"
     },
-    "ekolekcja-tajemnice-klimatu-czyli-mali-detektywi-na-tropie-2026-12-12T11:00:00+01:00": {
-      "title": "Ekolekcja - tajemnice klimatu, czyli mali detektywi na tropie...",
-      "date": "2026-12-12T11:00:00+01:00",
-      "end_date": "2026-12-12T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Czas na ekologiczny egzamin, jakiego nikt jeszcze nie widział! Dzieci zamienią się w surowych jurorów i tropiąc historie trzech przedszkolaków, zmierzą ich ślady węglowe.\nIle trudnych słów! Ślady węglowe, bioróżnorodność, łańcuch pokarmowy i jeszcze zrównoważony rozwój. Nie martw się - o wszystkim opowie pan Radek.\nA na koniec zamkniemy globus w tajemniczej kuli gazów cieplarnianych. Zobaczysz, jak działa efekt cieplarniany i globalne ocieplenie - tak, to też trudne słowa, ale na pokładzie\nPrzyjdź i zostań superbohaterką albo superbohater i uratuj świat!\nDzieci pozostają pod opieką prowadzącego.\nprowadzenie: Radosław Szymczak\nczas trwania: 45'\nwiek: 3‒5 lat\nliczba miejsc ograniczona\n\nZobacz ckzamek.pl/\n\nBaner\n\nPobierz baner (PNG, 4,18 kB)",
-      "image": "https://www.poznan.pl/mim/wortals/pictures/grafika,pic1,1225,0,507393,with-dims,209,209.jpg?_sst=1796127419993",
-      "location": {
-        "name": "CK Zamek, Bawialnia, ul. Św. Marcin 80/82",
-        "district": "Stare Miasto"
-      },
-      "url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/ekolekcja-tajemnice-klimatu-czyli-mali-detektywi-na-tropie-sladu-weglowego,189958.html",
-      "source": "poznan.pl",
-      "district": "Stare Miasto",
-      "scrapped_url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/ekolekcja-tajemnice-klimatu-czyli-mali-detektywi-na-tropie-sladu-weglowego,189958.html",
-      "scrapped_timestamp": "2026-12-02T02:30:54.756668+00:00",
-      "category": "Educational",
-      "additional_categories": [
-        "STEM"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 6
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Ekolekcja - tajemnice klimatu, czyli mali detektywi na tropie...",
-          "description": "Czas na ekologiczny egzamin, jakiego nikt jeszcze nie widział! Dzieci zamienią się w surowych jurorów i tropiąc historie trzech przedszkolaków, zmierzą ich ślady węglowe.\nIle trudnych słów! Ślady węglowe, bioróżnorodność, łańcuch pokarmowy i jeszcze zrównoważony rozwój. Nie martw się - o wszystkim opowie pan Radek.\nA na koniec zamkniemy globus w tajemniczej kuli gazów cieplarnianych. Zobaczysz, jak działa efekt cieplarniany i globalne ocieplenie - tak, to też trudne słowa, ale na pokładzie\nPrzyjdź i zostań superbohaterką albo superbohater i uratuj świat!\nDzieci pozostają pod opieką prowadzącego.\nprowadzenie: Radosław Szymczak\nczas trwania: 45'\nwiek: 3‒5 lat\nliczba miejsc ograniczona\n\nZobacz ckzamek.pl/\n\nBaner\n\nPobierz baner (PNG, 4,18 kB)"
-        },
-        "en": {
-          "title": "Eco-lesson – climate secrets, or little detectives on the trail...",
-          "description": "Time for an eco-exam like no one has ever seen before! The children will become strict judges and, by following the stories of three preschoolers, measure their carbon footprints.\nSo many difficult words! Carbon footprints, biodiversity, the food chain, and sustainable development too. Don’t worry — Mr. Radek will explain it all.\nAnd at the end, we’ll enclose the globe in a mysterious sphere of greenhouse gases. You’ll see how the greenhouse effect and global warming work — yes, those are difficult words too, but on board\nCome along and become a superheroine or superhero and save the world!\nChildren remain under the care of the instructor.\nled by: Radosław Szymczak\nduration: 45'\nage: 3‒5 years\nlimited places available\n\nSee ckzamek.pl/\n\nBanner\n\nDownload banner (PNG, 4.18 kB)"
-        },
-        "uk": {
-          "title": "Ekolekcja - tajemnice klimatu, czyli mali detektywi na tropie...",
-          "description": "Czas na ekologiczny egzamin, jakiego nikt jeszcze nie widział! Dzieci zamienią się w surowych jurorów i tropiąc historie trzech przedszkolaków, zmierzą ich ślady węglowe.\nIle trudnych słów! Ślady węglowe, bioróżnorodność, łańcuch pokarmowy i jeszcze zrównoważony rozwój. Nie martw się - o wszystkim opowie pan Radek.\nA na koniec zamkniemy globus w tajemniczej kuli gazów cieplarnianych. Zobaczysz, jak działa efekt cieplarniany i globalne ocieplenie - tak, to też trudne słowa, ale na pokładzie\nPrzyjdź i zostań superbohaterką albo superbohater i uratuj świat!\nDzieci pozostają pod opieką prowadzącego.\nprowadzenie: Radosław Szymczak\nczas trwania: 45'\nwiek: 3‒5 lat\nliczba miejsc ograniczona\n\nZobacz ckzamek.pl/\n\nBaner\n\nPobierz baner (PNG, 4,18 kB)"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "updated_at": "2026-12-02T02:33:02.130884+00:00"
-    },
-    "spektakl-przypadek-miko-aja-2026-12-12T11:00:00+01:00": {
-      "title": "Spektakl - Przypadek Mikołaja Ś.",
-      "date": "2026-12-12T11:00:00+01:00",
-      "end_date": "2026-12-12T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Świąteczny musical, pełen niezwykłych zwrotów akcji, zabawnych nieporozumień i znanych wszystkim bohaterów Bożego Narodzenia, którzy muszą zmierzyć się z nie lada wyzwaniem... Został jeden dzień do Świąt, a Szef Wszystkich Szefów, Święty Mikołaj stracił pamięć! Nie wie kim jest, nie wie gdzie jest i po co, a dopóki sobie tego nie przypomni, Święta na całym świecie stoją pod znakiem zapytania! Na ratunek Mikołajowi w te pędy ruszają jego dzielne Elfy, zapraszając do pomocy m.in. takie postaci, jak Stary Piernik, nieco sfrustrowany swoim miejscem w zaprzęgu renifer (bynajmniej nie Rudolf), znoszona Skarpetka, marząca, by być tą świąteczną i pełną prezentów, a nawet różnej maści chóry: pierogów, śledzi czy orzechów włoskich. W przypadek Mikołaja angażuje się niezliczona ilość bożonarodzeniowych istot i na szczęście, jak to w takich historiach bywa, wszystko kończy się dobrze, a Mikołaj wraz z przyjaciółmi i całą zgromadzoną w teatrze widownią, przypominają sobie w czym tak naprawdę tkwi duch i magia Bożego Narodzenia. I niekoniecznie chodzi tu o prezenty! Spektakl wypełniają piosenki, nawiązujące do świetnie wszystkim znanych szlagierów, a także te zupełnie nowe i od razu wpadające w ucho. W tej opowieści nie sposób się nudzić, a z teatru wychodzi się z sercem przepełnionym świątecznym ciepełkiem.\n\ntekst: Malina Prześluga\nkoncepcja: Malina Prześluga, Artur Romański\nreżyseria: Julia Szmyt\nscenografia: Igor Fijałkowski\nmuzyka: Piotr Klimek\naranżacja i orkiestracja: Michał Wereda\n\nczas trwania: 60 min.\nrekomendowany wiek widzów: od 4 lat.\n\nWięcej informacji o cenie i dostępnosci biletów na stronie Teatru Animacji\n\nmateriały: Teatr Animacji w Poznaniu\n\nZobacz www.teatranimacji.pl\n\nBaner\n\nPobierz baner (PNG, 580,86 kB)",
-      "image": "https://www.poznan.pl/mim/wortals/pictures/grafika-do-spektaklu,pic1,1225,0,507988,with-dims,209,209.jpg?_sst=1796127419993",
-      "location": {
-        "name": "Teatr Animacji, ul. Św. Marcin 80/82 (budynek CK Zamek), Poznań",
-        "district": "Stare Miasto"
-      },
-      "url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/spektakl-przypadek-mikolaja-s,190151.html",
-      "source": "poznan.pl",
-      "district": "Stare Miasto",
-      "scrapped_url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/spektakl-przypadek-mikolaja-s,190151.html",
-      "scrapped_timestamp": "2026-12-02T02:31:06.330300+00:00",
-      "category": "Theater",
-      "additional_categories": [
-        "Music & Dance",
-        "Seasonal Festival"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Spektakl - Przypadek Mikołaja Ś.",
-          "description": "Świąteczny musical, pełen niezwykłych zwrotów akcji, zabawnych nieporozumień i znanych wszystkim bohaterów Bożego Narodzenia, którzy muszą zmierzyć się z nie lada wyzwaniem... Został jeden dzień do Świąt, a Szef Wszystkich Szefów, Święty Mikołaj stracił pamięć! Nie wie kim jest, nie wie gdzie jest i po co, a dopóki sobie tego nie przypomni, Święta na całym świecie stoją pod znakiem zapytania! Na ratunek Mikołajowi w te pędy ruszają jego dzielne Elfy, zapraszając do pomocy m.in. takie postaci, jak Stary Piernik, nieco sfrustrowany swoim miejscem w zaprzęgu renifer (bynajmniej nie Rudolf), znoszona Skarpetka, marząca, by być tą świąteczną i pełną prezentów, a nawet różnej maści chóry: pierogów, śledzi czy orzechów włoskich. W przypadek Mikołaja angażuje się niezliczona ilość bożonarodzeniowych istot i na szczęście, jak to w takich historiach bywa, wszystko kończy się dobrze, a Mikołaj wraz z przyjaciółmi i całą zgromadzoną w teatrze widownią, przypominają sobie w czym tak naprawdę tkwi duch i magia Bożego Narodzenia. I niekoniecznie chodzi tu o prezenty! Spektakl wypełniają piosenki, nawiązujące do świetnie wszystkim znanych szlagierów, a także te zupełnie nowe i od razu wpadające w ucho. W tej opowieści nie sposób się nudzić, a z teatru wychodzi się z sercem przepełnionym świątecznym ciepełkiem.\n\ntekst: Malina Prześluga\nkoncepcja: Malina Prześluga, Artur Romański\nreżyseria: Julia Szmyt\nscenografia: Igor Fijałkowski\nmuzyka: Piotr Klimek\naranżacja i orkiestracja: Michał Wereda\n\nczas trwania: 60 min.\nrekomendowany wiek widzów: od 4 lat.\n\nWięcej informacji o cenie i dostępnosci biletów na stronie Teatru Animacji\n\nmateriały: Teatr Animacji w Poznaniu\n\nZobacz www.teatranimacji.pl\n\nBaner\n\nPobierz baner (PNG, 580,86 kB)"
-        },
-        "en": {
-          "title": "Play - The Case of Nicholas S.",
-          "description": "A Christmas musical, full of extraordinary twists and turns, amusing misunderstandings, and familiar Christmas characters who must face quite a challenge... There is just one day left until Christmas, and the Boss of All Bosses, Santa Claus, has lost his memory! He doesn’t know who he is, where he is, or why, and until he remembers, Christmas around the world hangs in the balance! His brave Elves rush to Santa’s rescue, inviting such characters to help as Old Gingerbread, a reindeer somewhat frustrated with his place in the sleigh (and definitely not Rudolph), a worn-out Sock dreaming of being the Christmas kind, full of presents, and even various choirs: of pierogi, herrings, or walnuts. An innumerable number of Christmas..."
-        },
-        "uk": {
-          "title": "Вистава — Випадок Миколая С.",
-          "description": "Святковий мюзикл, сповнений неймовірних поворотів подій, кумедних непорозумінь і знайомих усім героїв Різдва, яким доведеться зіткнутися з неабияким викликом... До Різдва залишився один день, а Шеф усіх Шефів, Святий Миколай, утратив пам’ять! Він не знає, хто він, де він і навіщо, а доки не згадає, Різдво в усьому світі під питанням! На допомогу Миколаю миттю поспішають його відважні Ельфи, запрошуючи долучитися до них, зокрема, таких персонажів, як Старий Пряник, дещо розчарований своїм місцем у запрягу олень (аж ніяк не Рудольф), зношена Шкарпетка, яка мріє бути тією самою різдвяною й повною подарунків, і навіть різноманітні хори: вареників, оселедців чи волоських горіхів. У справу Миколая залучається незліченна кількість різдвяних"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "updated_at": "2026-12-02T02:33:02.130899+00:00"
-    },
-    "wi-teczne-warsztaty-kreatywne-2026-12-12T15:00:00+01:00": {
-      "title": "Świąteczne warsztaty kreatywne",
-      "date": "2026-12-12T15:00:00+01:00",
-      "end_date": "2026-12-12T15:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "W programie świątecznych warsztatów kreatywnych w Muzeum Biżuterii znalazły się zajęcia z tworzenia własnych dekoracji. Uczestnicy będą mogli przygotować:\n\n**Zawieszki filcowe** - świąteczne kształty, takie jak gwiazdki, choinki czy serduszka, które będą samodzielnie szyte i dekorowane.\n\n**Zawieszki gliniane** - do wyboru będzie malowanie gotowych form lub samodzielne lepienie ozdób z gliny.\n\nWszystkie wykonane podczas warsztatów dekoracje uczestnicy zabiorą ze sobą do domu. Mogą one stać się oryginalną ozdobą świątecznego wnętrza lub własnoręcznie przygotowanym prezentem dla bliskich.\n\nZajęcia obejmują techniki o różnym stopniu trudności, dlatego są skierowane zarówno do dzieci, jak i dorosłych. Nie zabraknie kolorów, kreatywnych pomysłów i świątecznych inspiracji!\n\n**Informacje organizacyjne:**\n\n• **Bilety:** 50 zł\n• **Zapisy:** moja@muzeumbizuterii.com\n• **Liczba miejsc:** ograniczona, decyduje kolejność zgłoszeń.\n• **Dla kogo:** dzieci i dorośli.\n\nZałącznik\n\n• 4 (2).png\n\n Pobierz dokument\n(PNG , 0.22kB\n)",
-      "image": "https://www.poznan.pl/mim/wspolne/.images2010/css/uniwersalna_08.png",
-      "location": {
-        "name": "Muzeum Biżuterii MoJA ul. 27 Grudnia 17/19, Poznań",
-        "district": "Poznań - Pozostałe"
-      },
-      "url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/swiateczne-warsztaty-kreatywne,190014.html",
-      "source": "poznan.pl",
-      "district": "Poznań - Pozostałe",
-      "scrapped_url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/swiateczne-warsztaty-kreatywne,190014.html",
-      "scrapped_timestamp": "2026-12-02T02:31:15.348313+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Arts"
-      ],
-      "age_range": {
-        "min": 5,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Świąteczne warsztaty kreatywne",
-          "description": "W programie świątecznych warsztatów kreatywnych w Muzeum Biżuterii znalazły się zajęcia z tworzenia własnych dekoracji. Uczestnicy będą mogli przygotować:\n\n**Zawieszki filcowe** - świąteczne kształty, takie jak gwiazdki, choinki czy serduszka, które będą samodzielnie szyte i dekorowane.\n\n**Zawieszki gliniane** - do wyboru będzie malowanie gotowych form lub samodzielne lepienie ozdób z gliny.\n\nWszystkie wykonane podczas warsztatów dekoracje uczestnicy zabiorą ze sobą do domu. Mogą one stać się oryginalną ozdobą świątecznego wnętrza lub własnoręcznie przygotowanym prezentem dla bliskich.\n\nZajęcia obejmują techniki o różnym stopniu trudności, dlatego są skierowane zarówno do dzieci, jak i dorosłych. Nie zabraknie kolorów, kreatywnych pomysłów i świątecznych inspiracji!\n\n**Informacje organizacyjne:**\n\n• **Bilety:** 50 zł\n• **Zapisy:** moja@muzeumbizuterii.com\n• **Liczba miejsc:** ograniczona, decyduje kolejność zgłoszeń.\n• **Dla kogo:** dzieci i dorośli.\n\nZałącznik\n\n• 4 (2).png\n\n Pobierz dokument\n(PNG , 0.22kB\n)"
-        },
-        "en": {
-          "title": "Christmas Creative Workshops",
-          "description": "The program of Christmas creative workshops at the Jewelry Museum includes activities in which participants can make their own decorations. Participants will be able to create:\n\n**Felt ornaments** - festive shapes such as stars, Christmas trees, or hearts, which they will sew and decorate themselves.\n\n**Clay ornaments** - participants can choose between painting ready-made forms or molding decorations from clay themselves.\n\nParticipants will take home all the decorations they make during the workshops. They can become an original decoration for a festive interior or a handmade gift for loved ones.\n\nThe activities include techniques of varying difficulty, so they are intended for both children and adults. There will be plenty of colors, creative ideas, and festive inspiration!\n\n**Organizational information"
-        },
-        "uk": {
-          "title": "Святкові творчі майстер-класи",
-          "description": "У програмі святкових творчих майстер-класів у Музеї ювелірних прикрас — заняття зі створення власних декорацій. Учасники зможуть підготувати:\n\n**Фетрові підвіски** - святкові фігурки, як-от зірочки, ялинки чи сердечка, які можна буде самостійно зшити й прикрасити.\n\n**Глиняні підвіски** - на вибір буде розпис готових форм або самостійне ліплення прикрас із глини.\n\nУсі декорації, виготовлені під час майстер-класів, учасники заберуть із собою додому. Вони можуть стати оригінальною прикрасою святкового інтер’єру або подарунком для близьких, зробленим власноруч.\n\nЗаняття передбачають техніки різного рівня складності, тому вони підходять і дітям, і дорослим. Не бракуватиме барв, творчих ідей і святкового натхнення!\n\n**Інформація організац"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "updated_at": "2026-12-02T02:33:02.130912+00:00"
-    },
     "9-00-pierniki-naturalnie-kupuj-wiadomie-2026-12-19T09:00:00+01:00": {
       "title": "9:00 | PIERNIKI | Naturalnie! #kupujświadomie",
       "date": "2026-12-19T09:00:00+01:00",
@@ -4387,98 +3949,6 @@
         "is_free": true
       },
       "updated_at": "2026-12-02T02:33:02.130949+00:00"
-    },
-    "9-00-zakwas-na-barszcz-naturalnie-kupuj-wiadomie-2026-12-12T09:00:00+01:00": {
-      "title": "9:00 | ZAKWAS NA BARSZCZ | Naturalnie! #kupujświadomie",
-      "date": "2026-12-12T09:00:00+01:00",
-      "end_date": "2026-12-12T09:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "w ramach cyklu „Naturalnie! Pracownia świadomego jedzenia #kupujświadomie”, realizowanego we współpracy z Krajowym Ośrodkiem Wsparcia Rolnictwa (KOWR). ✨\n\nŚwięta coraz bliżej, a my zapraszamy na kolejne spotkanie z cyklu „Naturalnie! Pracownia świadomego jedzenia”. Tym razem bohaterem będzie burak i to, co można z niego wyczarować: domowy zakwas na wigilijny barszcz! 🤩\n\nNa to spotkanie zaprosiliśmy Naturalne Kiszonki, a dzieci na godzinę staną się małymi mistrzami kiszenia. Własnoręcznie przygotują zakwas w słoiku i zabiorą go do domu, żeby obserwować, jak dzień po dniu nabiera koloru i smaku. To idealny moment, bo do Wigilii zdąży się ukisić! 🤔\n\nPrzy okazji odkryjemy tajemnice fermentacji. Dlaczego w słoiku pojawiają się bąbelki? Kto tam pracuje, choć go nie widać? Do czego potrzebne są sól i czosnek? I jak kiszono warzywa w czasach naszych babć? Dzieci przekonają się też, że na dobre rzeczy warto trochę poczekać.\n\n📅 Termin: 12 grudnia\n\n📍 Miejsce: TARG., ul. Dolna Wilda 89\n\n👧 Wiek: 6–12 lat\n\n⏱ Godz. 9:00 / Czas trwania: 60 minut\n\n💰 Udział: bezpłatny\n\n✍ Zapisy: TUTAJ\n\nliczba miejsc ograniczona\n\nJeśli dziecko ma alergie pokarmowe, prosimy o informację przy zapisie.",
-      "image": "https://www.targ.poznan.pl/wp-content/uploads/2026/12/Naturalnie-Pracownia-Swiadomego-Jedzenia-4-5-1.png",
-      "location": {
-        "name": "TARG, ul. Dolna Wilda, Poznań",
-        "district": "Wilda"
-      },
-      "url": "https://www.targ.poznan.pl/produkt/900-zakwas-na-barszcz-naturalnie-kupujswiadomie/",
-      "source": "targ.poznan.pl",
-      "age_hint": "6-9",
-      "district": "Wilda",
-      "scrapped_url": "https://www.targ.poznan.pl/produkt/900-zakwas-na-barszcz-naturalnie-kupujswiadomie/",
-      "scrapped_timestamp": "2026-12-02T02:31:44.118829+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "STEM",
-        "Educational"
-      ],
-      "age_range": {
-        "min": 6,
-        "max": 9
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "9:00 | ZAKWAS NA BARSZCZ | Naturalnie! #kupujświadomie",
-          "description": "w ramach cyklu „Naturalnie! Pracownia świadomego jedzenia #kupujświadomie”, realizowanego we współpracy z Krajowym Ośrodkiem Wsparcia Rolnictwa (KOWR). ✨\n\nŚwięta coraz bliżej, a my zapraszamy na kolejne spotkanie z cyklu „Naturalnie! Pracownia świadomego jedzenia”. Tym razem bohaterem będzie burak i to, co można z niego wyczarować: domowy zakwas na wigilijny barszcz! 🤩\n\nNa to spotkanie zaprosiliśmy Naturalne Kiszonki, a dzieci na godzinę staną się małymi mistrzami kiszenia. Własnoręcznie przygotują zakwas w słoiku i zabiorą go do domu, żeby obserwować, jak dzień po dniu nabiera koloru i smaku. To idealny moment, bo do Wigilii zdąży się ukisić! 🤔\n\nPrzy okazji odkryjemy tajemnice fermentacji. Dlaczego w słoiku pojawiają się bąbelki? Kto tam pracuje, choć go nie widać? Do czego potrzebne są sól i czosnek? I jak kiszono warzywa w czasach naszych babć? Dzieci przekonają się też, że na dobre rzeczy warto trochę poczekać.\n\n📅 Termin: 12 grudnia\n\n📍 Miejsce: TARG., ul. Dolna Wilda 89\n\n👧 Wiek: 6–12 lat\n\n⏱ Godz. 9:00 / Czas trwania: 60 minut\n\n💰 Udział: bezpłatny\n\n✍ Zapisy: TUTAJ\n\nliczba miejsc ograniczona\n\nJeśli dziecko ma alergie pokarmowe, prosimy o informację przy zapisie."
-        },
-        "en": {
-          "title": "9:00 | BEET SOUP SOURDOUGH STARTER | Naturally! #shopconsciously",
-          "description": "as part of the “Naturally! Conscious Eating Workshop #shopconsciously” series, organized in cooperation with the National Support Centre for Agriculture (KOWR). ✨\n\nThe holidays are getting closer, and we’re inviting you to another event in the “Naturally! Conscious Eating Workshop” series. This time, our star will be the beetroot and all the things you can make with it: homemade sourdough starter for Christmas Eve beet soup! 🤩\n\nWe’ve invited Naturalne Kiszonki to this event, and the children will become little fermentation masters for an hour. They’ll make their own starter in a jar and take it home, so they can watch it gain color and flavor day by day. It’s perfect timing, because it will have time to ferment before Christmas Eve! 🤔\n\nAlong the way, we’ll uncover the secrets of fermentation. Why do bubbles appear in the jar? Who’s working in there, even though we can’t see them? What are s"
-        },
-        "uk": {
-          "title": "9:00 | ЗАКВАСКА ДЛЯ БОРЩУ | Природно! #kupujświadomie",
-          "description": "у межах циклу «Природно! Майстерня свідомого харчування #kupujświadomie», що проводиться у співпраці з Національним центром підтримки сільського господарства (KOWR). ✨\n\nСвята все ближче, тож запрошуємо на наступну зустріч із циклу «Природно! Майстерня свідомого харчування». Цього разу героєм стане буряк і те, що з нього можна приготувати: домашню закваску для різдвяного борщу! 🤩\n\nНа цю зустріч ми запросили Naturalne Kiszonki, а діти на годину стануть маленькими майстрами квашення. Вони власноруч приготують закваску в банці й заберуть її додому, щоб спостерігати, як день за днем вона набирає кольору й смаку. Це ідеальний момент, адже до Святвечора вона встигне закваситися! 🤔\n\nЗаодно ми відкриємо таємниці ферментації. Чому в банці з’являються бульбашки? Хто там працює, хоча його не видно? Для чого потрібні с"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-02T02:33:02.130966+00:00"
-    },
-    "10-30-najnaj-wilda-literatura-warsztaty-zakamarki-2026-12-12T10:30:00+01:00": {
-      "title": "10:30 | Najnaj Wilda |  literatura / warsztaty / Zakamarki",
-      "date": "2026-12-12T10:30:00+01:00",
-      "end_date": "2026-12-12T10:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Zapraszamy najmłodszych na wyjątkowe świąteczne spotkanie inspirowane książką „Boże Narodzenie w Bullerbyn” Astrid Lindgren. 📖 Tym razem TARG. 👉 zamieni się w małe Bullerbyn, a dzieci poczują, jak wyglądają przygotowania do świąt w ukochanej książce dzieciństwa! 👏\n\nRazem z dziećmi z Bullerbyn wyruszymy w podróż do zimowej Szwecji. ➡️ Porozmawiamy o świątecznych tradycjach i porównamy, jak Boże Narodzenie obchodzi się w Szwecji, a jak w Polsce. Co pojawia się na świątecznym stole? Kto przynosi prezenty? 🎁 Jak pachną święta i na co czeka się najbardziej? A które zwyczaje znamy z własnych domów?\n\nZaczniemy od wspólnej lektury, a potem razem ozdobimy choinkę, by poczuć magię świąt. Będzie dużo ciepła, wspólnego odkrywania i radości z bycia razem! 🎄Partnerem warsztatów jest Wydawnictwo Zakamarki, poznańskie wydawnictwo, które od blisko 20 lat wydaje cenione na całym świecie książki dla dzieci, zachęcające do wspólnego czytania i odkrywania świata. 📚\n\nPo warsztatach zapraszamy do zostania z nami na dłużej, odwiedzenia stoisk lokalnych wystawców, zrobienia zakupów i spędzenia czasu w wyjątkowej atmosferze TARG.u! 🛒\n\n📆 Termin: sobota, 12 grudnia\n\n📍 Miejsce: TARG., ul. Dolna Wilda 89\n\n🧒 Wiek: 3–7 lat\n\n⏰ Godz. 10:30\n\n➡️ Udział: bezpłatny\n\nZapisy: TUTAJ\n\nliczba miejsc ograniczona\n\nProjekt dofinansowany przez Miasto Poznań\n\n#poznanwspiera",
-      "image": "https://www.targ.poznan.pl/wp-content/uploads/2026/11/2.png",
-      "location": {
-        "name": "TARG, ul. Dolna Wilda, Poznań",
-        "district": "Wilda"
-      },
-      "url": "https://www.targ.poznan.pl/produkt/1030-najnaj-wilda-literatura-warsztaty-zakamarki/",
-      "source": "targ.poznan.pl",
-      "age_hint": "3-6",
-      "district": "Wilda",
-      "scrapped_url": "https://www.targ.poznan.pl/produkt/1030-najnaj-wilda-literatura-warsztaty-zakamarki/",
-      "scrapped_timestamp": "2026-12-02T02:32:07.669606+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Storytime",
-        "Seasonal Festival"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 6
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "10:30 | Najnaj Wilda |  literatura / warsztaty / Zakamarki",
-          "description": "Zapraszamy najmłodszych na wyjątkowe świąteczne spotkanie inspirowane książką „Boże Narodzenie w Bullerbyn” Astrid Lindgren. 📖 Tym razem TARG. 👉 zamieni się w małe Bullerbyn, a dzieci poczują, jak wyglądają przygotowania do świąt w ukochanej książce dzieciństwa! 👏\n\nRazem z dziećmi z Bullerbyn wyruszymy w podróż do zimowej Szwecji. ➡️ Porozmawiamy o świątecznych tradycjach i porównamy, jak Boże Narodzenie obchodzi się w Szwecji, a jak w Polsce. Co pojawia się na świątecznym stole? Kto przynosi prezenty? 🎁 Jak pachną święta i na co czeka się najbardziej? A które zwyczaje znamy z własnych domów?\n\nZaczniemy od wspólnej lektury, a potem razem ozdobimy choinkę, by poczuć magię świąt. Będzie dużo ciepła, wspólnego odkrywania i radości z bycia razem! 🎄Partnerem warsztatów jest Wydawnictwo Zakamarki, poznańskie wydawnictwo, które od blisko 20 lat wydaje cenione na całym świecie książki dla dzieci, zachęcające do wspólnego czytania i odkrywania świata. 📚\n\nPo warsztatach zapraszamy do zostania z nami na dłużej, odwiedzenia stoisk lokalnych wystawców, zrobienia zakupów i spędzenia czasu w wyjątkowej atmosferze TARG.u! 🛒\n\n📆 Termin: sobota, 12 grudnia\n\n📍 Miejsce: TARG., ul. Dolna Wilda 89\n\n🧒 Wiek: 3–7 lat\n\n⏰ Godz. 10:30\n\n➡️ Udział: bezpłatny\n\nZapisy: TUTAJ\n\nliczba miejsc ograniczona\n\nProjekt dofinansowany przez Miasto Poznań\n\n#poznanwspiera"
-        },
-        "en": {
-          "title": "10:30 | Najnaj Wilda | literature / workshops / Zakamarki",
-          "description": "We invite the youngest children to a special Christmas gathering inspired by Astrid Lindgren’s book “Christmas in Bullerbyn.” 📖 This time, TARG. 👉 will turn into a little Bullerbyn, and the children will get a taste of what preparations for the holidays are like in a beloved childhood book! 👏\n\nTogether with the children of Bullerbyn, we’ll set off on a journey to wintry Sweden. ➡️ We’ll talk about Christmas traditions and compare how Christmas is celebrated in Sweden and in Poland. What’s on the holiday table? Who brings the presents? 🎁 What do the holidays smell like, and what are we most looking forward to? And which traditions do we know from our own homes?\n\nWe’ll start by reading together, then we’ll decorate a Christmas tree to feel the magic of the holidays. There’ll be lots of warmth, discovering things together, and the joy of being together! 🎄The workshop is sponsored by Zakamarki Publishing House."
-        },
-        "uk": {
-          "title": "10:30 | Najnaj Wilda | література / майстер-класи / Zakamarki",
-          "description": "Запрошуємо найменших на особливу різдвяну зустріч за мотивами книжки Астрід Ліндґрен «Різдво в Буллербю». 📖 Цього разу TARG. 👉 перетвориться на маленьке Буллербю, а діти відчують, як готуються до свят у своїй улюбленій книжці дитинства! 👏\n\nРазом із дітьми з Буллербю вирушимо в подорож до зимової Швеції. ➡️ Поговоримо про різдвяні традиції та порівняємо, як святкують Різдво у Швеції та Польщі. Що ставлять на святковий стіл? Хто приносить подарунки? 🎁 Який аромат мають свята і на що чекають найбільше? А які звичаї знайомі нам із власних домівок?\n\nПочнемо зі спільного читання, а потім разом прикрасимо ялинку, щоб відчути магію свят. Буде багато тепла, спільних відкриттів і радості від того, що ми разом! 🎄Партнер майстер-класу — видавництво Zakamarki"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-02T02:33:02.131005+00:00"
     },
     "sylwester-w-teatrze-muzycznym-komedia-musicalowa-2026-12-31T15:00:00+01:00": {
       "title": "Sylwester w Teatrze Muzycznym – komedia musicalowa",
@@ -4748,47 +4218,6 @@
       "district": "Stare Miasto",
       "updated_at": "2026-12-03T07:33:56.281633+00:00"
     },
-    "wi-teczne-klasyki-koncert-przy-wiecach-2026-12-12T18:00:00+01:00": {
-      "title": "Świąteczne Klasyki – koncert przy świecach",
-      "date": "2026-12-12T18:00:00+01:00",
-      "end_date": "2026-12-12T18:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Candle Live Music zaprasza na Koncert Świąteczny przy blasku świec, który przenosi w świat najpiękniejszych zimowych melodii w instrumentalnej odsłonie. W kameralnej przestrzeni, wypełnionej ciepłym światłem tysiąca świec, zabrzmią subtelne aranżacje ponadczasowych utworów, takich jak „Silent Night”, „Jingle Bells”, „White Christmas” czy „Last Christmas”.\n\nKoncert daje możliwość chwilowego zatrzymania się w biegu codzienności, złapania oddechu i poczucia magii nadchodzących Świąt. Przytulna atmosfera i wirtuozowskie brzmienia mają dostarczyć głębokich wzruszeń oraz pozwolić celebrować bliskość w najpiękniejszym okresie w roku.\n\nCandle Live Music należy do pionierów, którzy przynieśli koncerty przy świecach do Polski, łącząc muzykę na żywo z oprawą wizualną. Na scenach występują artyści związani z polskimi filharmoniami, operami i innymi renomowanymi instytucjami muzycznymi. Za nami tysiące wydarzeń i setki tysięcy słuchaczy, a ocena 4,8/5 w Google potwierdza, że te spotkania pozostają w pamięci na długo.\n\nProgram:\n• „Last Christmas”\n• „Jingle bells”\n• „All I want for Christmas is you”\n• „Let it Snow! Let it Snow! Let it Snow”\n• „Merry Christmas Everyone”\n• „Cicha noc”\n• i wiele innych\n\nProgram może ulec małym modyfikacjom.\n\nInformacje dodatkowe:\n• Drzwi otwierane są 30 minut przed rozpoczęciem koncertu. Prosimy o wcześniejsze przybycie, w celu wskazania miejsca odpowiadającego zakupionej strefie.\n• Z szacunku do uczestników i muzyków osoby spóźnione mogą nie zostać wpuszczone na salę po rozpoczęciu koncertu, aby nie zakłócać jego przebiegu.\n• Minimalny wiek gości to 8 lat. Osoby poniżej 16. roku życia prosimy o przybycie w towarzystwie dorosłego.\n• Czas trwania koncertu to około 60 minut.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/93527672-158a-46a9-8347-384c0469094f/c78d82c9-5815-4e94-a827-193b019d5095.jpg",
-      "location": {
-        "name": "Uniwersytet im. Adama Mickiewicza w Poznaniu, ul. Wieniawskiego 1, Poznań",
-        "district": null
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/swiateczne-klasyki-koncert-przy-swiecach-93527672-158a-46a9-8347-384c0469094f",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/swiateczne-klasyki-koncert-przy-swiecach-93527672-158a-46a9-8347-384c0469094f",
-      "scrapped_timestamp": "2026-12-03T07:33:24.425628+00:00",
-      "category": "Music & Dance",
-      "additional_categories": [
-        "Seasonal Festival"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Świąteczne Klasyki – koncert przy świecach",
-          "description": "Candle Live Music zaprasza na Koncert Świąteczny przy blasku świec, który przenosi w świat najpiękniejszych zimowych melodii w instrumentalnej odsłonie. W kameralnej przestrzeni, wypełnionej ciepłym światłem tysiąca świec, zabrzmią subtelne aranżacje ponadczasowych utworów, takich jak „Silent Night”, „Jingle Bells”, „White Christmas” czy „Last Christmas”.\n\nKoncert daje możliwość chwilowego zatrzymania się w biegu codzienności, złapania oddechu i poczucia magii nadchodzących Świąt. Przytulna atmosfera i wirtuozowskie brzmienia mają dostarczyć głębokich wzruszeń oraz pozwolić celebrować bliskość w najpiękniejszym okresie w roku.\n\nCandle Live Music należy do pionierów, którzy przynieśli koncerty przy świecach do Polski, łącząc muzykę na żywo z oprawą wizualną. Na scenach występują artyści związani z polskimi filharmoniami, operami i innymi renomowanymi instytucjami muzycznymi. Za nami tysiące wydarzeń i setki tysięcy słuchaczy, a ocena 4,8/5 w Google potwierdza, że te spotkania pozostają w pamięci na długo.\n\nProgram:\n• „Last Christmas”\n• „Jingle bells”\n• „All I want for Christmas is you”\n• „Let it Snow! Let it Snow! Let it Snow”\n• „Merry Christmas Everyone”\n• „Cicha noc”\n• i wiele innych\n\nProgram może ulec małym modyfikacjom.\n\nInformacje dodatkowe:\n• Drzwi otwierane są 30 minut przed rozpoczęciem koncertu. Prosimy o wcześniejsze przybycie, w celu wskazania miejsca odpowiadającego zakupionej strefie.\n• Z szacunku do uczestników i muzyków osoby spóźnione mogą nie zostać wpuszczone na salę po rozpoczęciu koncertu, aby nie zakłócać jego przebiegu.\n• Minimalny wiek gości to 8 lat. Osoby poniżej 16. roku życia prosimy o przybycie w towarzystwie dorosłego.\n• Czas trwania koncertu to około 60 minut."
-        },
-        "en": {
-          "title": "Christmas Classics – a candlelit concert",
-          "description": "Candle Live Music invites you to a Christmas Concert by candlelight, transporting you into a world of the most beautiful winter melodies performed instrumentally. In an intimate space filled with the warm glow of a thousand candles, subtle arrangements of timeless songs such as “Silent Night”, “Jingle Bells”, “White Christmas” and “Last Christmas” will fill the air.\n\nThe concert offers a chance to pause for a moment in the rush of everyday life, catch your breath and feel the magic of the approaching Christmas season. The cozy atmosphere and virtuoso performances are intended to move you deeply and allow you to celebrate togetherness during the most beautiful time of the year.\n\nCandle Live Music is among the pioneers who brought candlelit concerts to Poland, combining live music with visual presentation. Artists associated"
-        },
-        "uk": {
-          "title": "Різдвяна класика – концерт при свічках",
-          "description": "Candle Live Music запрошує на різдвяний концерт у сяйві свічок, який переносить у світ найпрекрасніших зимових мелодій в інструментальному виконанні. У камерному просторі, наповненому теплим світлом тисячі свічок, прозвучать витончені аранжування позачасових творів, таких як «Silent Night», «Jingle Bells», «White Christmas» чи «Last Christmas».\n\nКонцерт дає змогу на мить зупинитися в повсякденній метушні, перевести подих і відчути магію прийдешніх свят. Затишна атмосфера та віртуозне звучання мають подарувати глибокі зворушення й дати змогу відсвяткувати близькість у найпрекраснішу пору року.\n\nCandle Live Music належить до піонерів, які привезли концерти при свічках до Польщі, поєднавши живу музику з візуальним оформленням. На сценах виступають артисти, пов’язані"
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "updated_at": "2026-12-03T07:33:56.281669+00:00"
-    },
     "rozta-czone-elfy-wi-teczna-misja-spektakl-interaktywny-dla-dzieci-2026-12-19T12:00:00+01:00": {
       "title": "Roztańczone elfy: świąteczna misja – spektakl interaktywny dla dzieci",
       "date": "2026-12-19T12:00:00+01:00",
@@ -5053,47 +4482,6 @@
       },
       "updated_at": "2026-12-06T16:27:05.932957+00:00"
     },
-    "wielkie-sprz-tanie-g-rczynki-2026-12-12T12:00:00+01:00": {
-      "title": "Wielkie sprzątanie Górczynki",
-      "date": "2026-12-12T12:00:00+01:00",
-      "end_date": "2026-12-12T12:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Razem z przyjaciółmi Górczyńskiego Ogrodu Społecznego \"Nad Górczynką\" organizatorzy zapraszają na wielkie przedświąteczne sprzątanie rzeczki. Tym razem chcą się rozprawić z zalegającą od lat pianką poliuretanową, której warstwa szczelnie przykrywa fragment koryta Górczynki. Warto zabrać ze sobą przyjaciół, sąsiadów i znajomych. Im więcej nas będzie, tym więcej uda nam się zrobić. Każda para rąk się liczy!\n\nOrganizatorzy polecają ciepło się ubrać, zabrać solidne buty i dobry humor. Rękawice i worki będą czekały na miejscu. Przygotowano również nasiona roślin miododajnych w ramach upominku. Tym samym w grudniu można pomóc Górczynce, a wiosną pszczołom, motylom i innym zapylaczom.\n\nBaner\n\nPobierz baner (PNG, 2,46 MB)",
-      "image": "https://www.poznan.pl/mim/wortals/pictures/plakat-wydarzenia,pic1,1225,0,509197,with-dims,209,209.jpg?_sst=1796647709765",
-      "location": {
-        "name": "Ogród Społeczny nad Górczynką, ul. Dmowskiego 105, Poznań",
-        "district": "Grunwald"
-      },
-      "url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/wielkie-sprzatanie-gorczynki,190600.html",
-      "source": "poznan.pl",
-      "district": "Grunwald",
-      "scrapped_url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/2026-12-12/wielkie-sprzatanie-gorczynki,190600.html",
-      "scrapped_timestamp": "2026-12-07T19:40:49.978900+00:00",
-      "category": "Nature & Wildlife",
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "outdoor",
-      "translations": {
-        "pl": {
-          "title": "Wielkie sprzątanie Górczynki",
-          "description": "Razem z przyjaciółmi Górczyńskiego Ogrodu Społecznego \"Nad Górczynką\" organizatorzy zapraszają na wielkie przedświąteczne sprzątanie rzeczki. Tym razem chcą się rozprawić z zalegającą od lat pianką poliuretanową, której warstwa szczelnie przykrywa fragment koryta Górczynki. Warto zabrać ze sobą przyjaciół, sąsiadów i znajomych. Im więcej nas będzie, tym więcej uda nam się zrobić. Każda para rąk się liczy!\n\nOrganizatorzy polecają ciepło się ubrać, zabrać solidne buty i dobry humor. Rękawice i worki będą czekały na miejscu. Przygotowano również nasiona roślin miododajnych w ramach upominku. Tym samym w grudniu można pomóc Górczynce, a wiosną pszczołom, motylom i innym zapylaczom.\n\nBaner\n\nPobierz baner (PNG, 2,46 MB)"
-        },
-        "en": {
-          "title": "Great cleanup of Górczynka",
-          "description": "Together with friends of the “Nad Górczynką” Górczynski Community Garden, the organizers invite you to a big pre-holiday cleanup of the stream. This time, they want to tackle the polyurethane foam that has been lying there for years, with a layer that tightly covers part of Górczynka’s bed. It’s worth bringing friends, neighbors, and acquaintances along. The more of us there are, the more we’ll be able to get done. Every pair of hands counts!\n\nThe organizers recommend dressing warmly, bringing sturdy shoes, and having a good sense of humor. Gloves and bags will be waiting at the site. Seeds of honey-bearing plants have also been prepared as a gift. This way, in December you can help Górczynka, and in spring the bees, butterflies, and other pollinators.\n\nBanner\n\nDownload banner (PNG, 2.46 MB)"
-        },
-        "uk": {
-          "title": "Велике прибирання Ґурчинки",
-          "description": "Разом із друзями Гурчинського громадського саду «Над Ґурчинкою» організатори запрошують на велике передсвяткове прибирання струмка. Цього разу вони хочуть позбутися пінополіуретану, що накопичувався роками й щільним шаром покриває частину русла Ґурчинки. Варто взяти із собою друзів, сусідів і знайомих. Чим більше нас буде, тим більше ми зможемо зробити. Кожна пара рук важлива!\n\nОрганізатори радять тепло одягнутися, взути міцне взуття й узяти із собою гарний настрій. Рукавички та мішки чекатимуть на місці. Також підготували насіння медоносних рослин у подарунок. Так у грудні можна допомогти Ґурчинці, а навесні — бджолам, метеликам та іншим запилювачам.\n\nБанер\n\nЗавантажити банер (PNG, 2,46 МБ)"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-07T19:42:31.160646+00:00"
-    },
     "pi-ca-kr-lewna-balet-klasyczny-2027-01-05T19:00:00+01:00": {
       "title": "Śpiąca Królewna – balet klasyczny",
       "date": "2027-01-05T19:00:00+01:00",
@@ -5136,52 +4524,6 @@
       },
       "district": "Stare Miasto",
       "updated_at": "2026-12-07T19:42:31.160881+00:00"
-    },
-    "przypadek-miko-aja-wi-teczny-musical-2026-12-12T11:00:00+01:00": {
-      "title": "Przypadek Mikołaja Ś. – świąteczny musical",
-      "date": "2026-12-12T11:00:00+01:00",
-      "end_date": "2026-12-12T11:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Świąteczny musical pełen zaskakujących zwrotów akcji, zabawnych nieporozumień i znanych bohaterów Bożego Narodzenia, którzy muszą zmierzyć się z nie lada wyzwaniem.\n\nZostał jeden dzień do świąt, a Szef Wszystkich Szefów, Święty Mikołaj, stracił pamięć! Nie wie, kim jest, nie wie, gdzie jest i po co, a dopóki sobie tego nie przypomni, święta na całym świecie stoją pod znakiem zapytania. Na ratunek Mikołajowi w te pędy ruszają jego dzielne Elfy, zapraszając do pomocy m.in. takie postaci jak:\n• Stary Piernik, nieco sfrustrowany swoim miejscem w zaprzęgu renifer (bynajmniej nie Rudolf),\n• znoszona Skarpetka, marząca, by być tą świąteczną i pełną prezentów,\n• chóry różnej maści: pierogów, śledzi czy orzechów włoskich.\n\nW przypadku Mikołaja angażuje się niezliczona ilość bożonarodzeniowych istot. Na szczęście, jak to w takich historiach bywa, wszystko kończy się dobrze, a Mikołaj wraz z przyjaciółmi i całą zgromadzoną w teatrze widownią przypominają sobie, w czym tak naprawdę tkwi duch i magia Bożego Narodzenia. I niekoniecznie chodzi tu o prezenty!\n\nSpektakl wypełniają piosenki nawiązujące do świetnie wszystkim znanych szlagierów, a także te zupełnie nowe, od razu wpadające w ucho. Z teatru wychodzi się z sercem przepełnionym świątecznym ciepełkiem.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/d36a9ad4-daf9-499f-b9a6-ff67a6d7464e/37d39bd9-736e-4678-bcb5-577d0f6b4abd.jpg",
-      "location": {
-        "name": "Teatr Animacji",
-        "district": "Stare Miasto"
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/przypadek-mikolaja-s-swiateczny-musical-d36a9ad4-daf9-499f-b9a6-ff67a6d7464e",
-      "source": "simplygo.pl",
-      "age_hint": "4-12",
-      "age_range": {
-        "min": 4,
-        "max": 12
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/dla-dzieci/wydarzenie/przypadek-mikolaja-s-swiateczny-musical-d36a9ad4-daf9-499f-b9a6-ff67a6d7464e",
-      "scrapped_timestamp": "2026-12-08T18:50:05.231708+00:00",
-      "category": "Theater",
-      "additional_categories": [
-        "Music & Dance"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Przypadek Mikołaja Ś. – świąteczny musical",
-          "description": "Świąteczny musical pełen zaskakujących zwrotów akcji, zabawnych nieporozumień i znanych bohaterów Bożego Narodzenia, którzy muszą zmierzyć się z nie lada wyzwaniem.\n\nZostał jeden dzień do świąt, a Szef Wszystkich Szefów, Święty Mikołaj, stracił pamięć! Nie wie, kim jest, nie wie, gdzie jest i po co, a dopóki sobie tego nie przypomni, święta na całym świecie stoją pod znakiem zapytania. Na ratunek Mikołajowi w te pędy ruszają jego dzielne Elfy, zapraszając do pomocy m.in. takie postaci jak:\n• Stary Piernik, nieco sfrustrowany swoim miejscem w zaprzęgu renifer (bynajmniej nie Rudolf),\n• znoszona Skarpetka, marząca, by być tą świąteczną i pełną prezentów,\n• chóry różnej maści: pierogów, śledzi czy orzechów włoskich.\n\nW przypadku Mikołaja angażuje się niezliczona ilość bożonarodzeniowych istot. Na szczęście, jak to w takich historiach bywa, wszystko kończy się dobrze, a Mikołaj wraz z przyjaciółmi i całą zgromadzoną w teatrze widownią przypominają sobie, w czym tak naprawdę tkwi duch i magia Bożego Narodzenia. I niekoniecznie chodzi tu o prezenty!\n\nSpektakl wypełniają piosenki nawiązujące do świetnie wszystkim znanych szlagierów, a także te zupełnie nowe, od razu wpadające w ucho. Z teatru wychodzi się z sercem przepełnionym świątecznym ciepełkiem."
-        },
-        "en": {
-          "title": "The Case of Nicholas S. – a Christmas musical",
-          "description": "A Christmas musical full of surprising twists, amusing misunderstandings, and familiar Christmas characters who must face quite a challenge.\n\nThere’s one day left until Christmas, and the Boss of All Bosses, Santa Claus, has lost his memory! He doesn’t know who he is, where he is, or why—and until he remembers, Christmas around the world hangs in the balance. His brave Elves rush to Santa’s rescue, enlisting the help of characters such as:\n• Old Gingerbread, a reindeer in the sleigh who’s somewhat frustrated with his place (and certainly not Rudolph),\n• a worn-out Sock, dreaming of being the Christmas one, full of presents,\n• choirs of all kinds: pierogi, herring, or walnuts.\n\nCountless Christmas creatures get involved in Santa’s case"
-        },
-        "uk": {
-          "title": "Справа Миколая С. – різдвяний мюзикл",
-          "description": "Різдвяний мюзикл, сповнений несподіваних поворотів сюжету, кумедних непорозумінь і знайомих героїв Різдва, яким доведеться зіткнутися з неабияким викликом.\n\nДо Різдва залишився один день, а Бос усіх босів, Святий Миколай, втратив пам’ять! Він не знає, хто він, де він і навіщо, а доки не згадає, Різдво в усьому світі під загрозою. На допомогу Миколаю прожогом поспішають його відважні Ельфи, запрошуючи допомогти, зокрема, таких персонажів, як:\n• Старий Пряник, трохи розчарований своїм місцем у запрягу оленів (аж ніяк не Рудольф),\n• пошарпана Шкарпетка, яка мріє стати тією самою різдвяною шкарпеткою, повною подарунків,\n• хори різних мастей: вареників, оселедців чи волоських горіхів.\n\nУ справу Миколая залучається незліченна кількість різдвяних істот"
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://www.bilety24.pl/kup-bilet-na-186-przypadek-mikolaja-s--95767?id=967135#overall"
-      },
-      "district": "Stare Miasto",
-      "updated_at": "2026-12-08T18:50:30.193040+00:00"
     },
     "spektakl-przypadek-miko-aja-2026-12-13T11:00:00+01:00": {
       "title": "Spektakl - Przypadek Mikołaja Ś.",
@@ -5359,48 +4701,6 @@
       },
       "updated_at": "2026-12-09T21:08:10.730485+00:00"
     },
-    "wigilia-ze-smoleniem-charytatywne-spotkanie-wi-teczne-2026-12-12T12:00:00+01:00": {
-      "title": "Wigilia ze Smoleniem – charytatywne spotkanie świąteczne",
-      "date": "2026-12-12T12:00:00+01:00",
-      "end_date": "2026-12-12T12:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Szóste, charytatywne spotkanie świąteczne „Wigilia ze Smoleniem” odbędzie się na Skwerze Bohdana Smolenia w Poznaniu. Start o godzinie 12:00. Wstęp wolny.\n\nWcześniej, o godzinie 11:00, w Kościele pw. Bożego Ciała w Poznaniu odprawiona zostanie Msza św. w intencji Bohdana Smolenia.\n\nWydarzenie objęte jest patronatem honorowym Marszałka Województwa Wielkopolskiego Marka Woźniaka, Prezydenta Miasta Poznania Jacka Jaśkowiaka i Starosty Poznańskiego Jana Grabkowskiego.\n\nW koncercie kolęd i pastorałek wystąpią:\n• Dominika Narożna,\n• Zespół Tańca Ludowego Poligrodzianie,\n• Rokietnicka Orkiestra Dęta,\n• chór Zespołu Szkół Przemysłu Spożywczego w Poznaniu,\n• Aniołki św. Elżbiety.\n\nWigilijne, świąteczne potrawy przygotują i rozdadzą:\n• Elżbieteńskie Centrum Pomocy Ubogim,\n• Green Parking,\n• Restauracja Amici Miei,\n• Zespół Szkół Przemysłu Spożywczego im. J. J. Śniadeckich w Poznaniu,\n• Instytut Skrzynki,\n• Dwór Skrzynki,\n• DĘBSKI-SAD.\n\nUpominki dla najmłodszych przekazali:\n• CzuCzu,\n• Wydawnictwo Media Rodzina,\n• Powiat Poznański,\n• Caritas Poznań,\n• EDAL,\n• Colian,\n• Aksam oraz Miasto Bielsko-Biała.\n\nFirma Global Pet's Food Sp. z o. o. przekaże świąteczne paczki z produktami dla psów i kotów.\n\nUczniowie Zespołu Szkół Młodzieżowych im. Władysława Reymonta w Poznaniu zaprezentują happening kabaretowy, w którym ubiorą Bohdana Smolenia w zimowy strój.\n\nPatronat medialny sprawują: TVP3 Poznań, TVP Info, Radio Poznań, Radio Emaus, Głos Wielkopolski, portal naszemiasto.pl oraz portal Codziennypoznan.pl.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/49b602bf-7774-48da-84ff-11cdaab18328/fce2392b-e604-4d5d-829a-dc2f3a5e340e.jpg",
-      "location": {
-        "name": "Skwer Bohdana Smolenia w Poznaniu ul. Rybaki/Strzałowa.",
-        "district": null
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/wigilia-ze-smoleniem-charytatywne-spotkanie-swiateczne-49b602bf-7774-48da-84ff-11cdaab18328",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/wigilia-ze-smoleniem-charytatywne-spotkanie-swiateczne-49b602bf-7774-48da-84ff-11cdaab18328",
-      "scrapped_timestamp": "2026-12-09T21:07:12.799336+00:00",
-      "category": "Seasonal Festival",
-      "additional_categories": [
-        "Music & Dance",
-        "Family Fun"
-      ],
-      "location_type": "outdoor",
-      "translations": {
-        "pl": {
-          "title": "Wigilia ze Smoleniem – charytatywne spotkanie świąteczne",
-          "description": "Szóste, charytatywne spotkanie świąteczne „Wigilia ze Smoleniem” odbędzie się na Skwerze Bohdana Smolenia w Poznaniu. Start o godzinie 12:00. Wstęp wolny.\n\nWcześniej, o godzinie 11:00, w Kościele pw. Bożego Ciała w Poznaniu odprawiona zostanie Msza św. w intencji Bohdana Smolenia.\n\nWydarzenie objęte jest patronatem honorowym Marszałka Województwa Wielkopolskiego Marka Woźniaka, Prezydenta Miasta Poznania Jacka Jaśkowiaka i Starosty Poznańskiego Jana Grabkowskiego.\n\nW koncercie kolęd i pastorałek wystąpią:\n• Dominika Narożna,\n• Zespół Tańca Ludowego Poligrodzianie,\n• Rokietnicka Orkiestra Dęta,\n• chór Zespołu Szkół Przemysłu Spożywczego w Poznaniu,\n• Aniołki św. Elżbiety.\n\nWigilijne, świąteczne potrawy przygotują i rozdadzą:\n• Elżbieteńskie Centrum Pomocy Ubogim,\n• Green Parking,\n• Restauracja Amici Miei,\n• Zespół Szkół Przemysłu Spożywczego im. J. J. Śniadeckich w Poznaniu,\n• Instytut Skrzynki,\n• Dwór Skrzynki,\n• DĘBSKI-SAD.\n\nUpominki dla najmłodszych przekazali:\n• CzuCzu,\n• Wydawnictwo Media Rodzina,\n• Powiat Poznański,\n• Caritas Poznań,\n• EDAL,\n• Colian,\n• Aksam oraz Miasto Bielsko-Biała.\n\nFirma Global Pet's Food Sp. z o. o. przekaże świąteczne paczki z produktami dla psów i kotów.\n\nUczniowie Zespołu Szkół Młodzieżowych im. Władysława Reymonta w Poznaniu zaprezentują happening kabaretowy, w którym ubiorą Bohdana Smolenia w zimowy strój.\n\nPatronat medialny sprawują: TVP3 Poznań, TVP Info, Radio Poznań, Radio Emaus, Głos Wielkopolski, portal naszemiasto.pl oraz portal Codziennypoznan.pl."
-        },
-        "en": {
-          "title": "Christmas Eve with Smoleń – charitable Christmas gathering",
-          "description": "The sixth charitable Christmas gathering, “Christmas Eve with Smoleń,” will take place at Bohdan Smoleń Square in Poznań. It starts at 12:00. Admission is free.\n\nEarlier, at 11:00, a Holy Mass for Bohdan Smoleń will be held at the Corpus Christi Church in Poznań.\n\nThe event is held under the honorary patronage of Greater Poland Voivodeship Marshal Marek Woźniak, Poznań Mayor Jacek Jaśkowiak, and Poznań County Head Jan Grabkowski.\n\nThe following performers will take part in a concert of Christmas carols and pastoral songs:\n• Dominika Narożna,\n• Poligrodzianie Folk Dance Ensemble,\n• Rokietnica Brass Band,\n• the choir of the Food Industry School Complex in Poznań,\n• St. Elizabeth’s Angels.\n\nChristmas Eve festive dishes will be prepared and distributed by:\n• Elżbietańskie Center for Helping the Poor,\n• Green Parking,\n• Restaura"
-        },
-        "uk": {
-          "title": "Святвечір зі Смоленем – благодійна різдвяна зустріч",
-          "description": "Шоста благодійна різдвяна зустріч «Святвечір зі Смоленем» відбудеться на сквері Богдана Смоленя в Познані. Початок о 12:00. Вхід вільний.\n\nРаніше, о 11:00, у костелі Божого Тіла в Познані відбудеться меса за Богдана Смоленя.\n\nЗахід проходить під почесним патронатом маршалка Великопольського воєводства Марека Возьняка, президента міста Познань Яцека Яськовяка та старости Познанського повіту Яна Ґрабковського.\n\nУ концерті колядок і пасторалей виступлять:\n• Домініка Нарожна,\n• Народний танцювальний ансамбль «Поліґродзяне»,\n• Рокетницький духовий оркестр,\n• хор Комплексу шкіл харчової промисловості в Познані,\n• Ангелятка св. Єлизавети.\n\nСвятвечірні різдвяні страви приготують і роздадуть:\n• Ельжбєтанський центр допомоги бідним,\n• Green Parking,\n• Restaura"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-09T21:08:10.730548+00:00"
-    },
     "obchody-108-rocznicy-powstania-wielkopolskiego-program-2026-12-27T11:15:00+01:00": {
       "title": "Obchody 108. rocznicy Powstania Wielkopolskiego – program",
       "date": "2026-12-27T11:15:00+01:00",
@@ -5489,49 +4789,6 @@
       },
       "district": "Stare Miasto",
       "updated_at": "2026-12-09T21:08:10.730605+00:00"
-    },
-    "rodzinne-warsztaty-zimowe-w-muzeum-literackim-henryka-2026-12-12T09:30:00+01:00": {
-      "title": "Rodzinne warsztaty zimowe w Muzeum Literackim Henryka...",
-      "date": "2026-12-12T09:30:00+01:00",
-      "end_date": "2026-12-12T09:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Jak przygotować wyjątkowe ozdoby na świąteczne drzewko? Najlepiej własnoręcznie! Muzeum Literackie Henryka Sienkiewicza zaprasza dzieci wraz z rodzinami na warsztaty zimowe \"Świąteczny zakątek\", które odbędą się w sobotę o godz. 9.30.\n\nPodczas spotkania uczestnicy poznają różne techniki artystyczne i wykonają oryginalne dekoracje świąteczne. W programie znajdą się m.in. papierowe bombki, rustykalne zawieszki, znane wielu osobom z dzieciństwa, a także ozdoby inspirowane naturą. Wykorzystane zostaną leśne skarby, takie jak szyszki, gałązki i orzechy.\n\nOrganizatorzy zapewniają wszystkie niezbędne materiały i narzędzia, a także dobrą zabawę i mnóstwo twórczych inspiracji. Własnoręcznie wykonane dekoracje uczestnicy będą mogli zabrać do domu i ozdobić nimi świąteczne drzewko.\n\n**Termin:** sobota, godz. 9.30\n**Miejsce:** Muzeum Literackie Henryka Sienkiewicza w Poznaniu\n\n**Obowiązują wcześniejsze zapisy**\n\n• telefonicznie: 61 852 89 71,\n• mailowo: rezerwacja.muzeumhs@bracz.edu.pl.\n\nTo doskonała okazja do wspólnego, rodzinnego przygotowania się do świąt i stworzenia niepowtarzalnych dekoracji.\n\nBaner\n\nPobierz baner (JPEG, 398,52 kB)",
-      "image": "https://www.poznan.pl/mim/wortals/pictures/rodzinne-warsztaty-zimowe-w-muzeum-literackim-henryka-sienkiewic,pic1,1225,0,509855,with-dims,209,209.jpg?_sst=1796900825762",
-      "location": {
-        "name": "Muzeum Literackie Henryka Sienkiewicza w Poznaniu przy Starym Rynku 84"
-      },
-      "url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/rodzinne-warsztaty-zimowe-w-muzeum-literackim-henryka-sienkiewicza,190806.html",
-      "source": "poznan.pl",
-      "scrapped_url": "https://www.poznan.pl/mim/wortals/lato/events/dziecko,c,44520/rodzinne-warsztaty-zimowe-w-muzeum-literackim-henryka-sienkiewicza,190806.html",
-      "scrapped_timestamp": "2026-12-10T22:52:21.338167+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Arts",
-        "Family Fun"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Rodzinne warsztaty zimowe w Muzeum Literackim Henryka...",
-          "description": "Jak przygotować wyjątkowe ozdoby na świąteczne drzewko? Najlepiej własnoręcznie! Muzeum Literackie Henryka Sienkiewicza zaprasza dzieci wraz z rodzinami na warsztaty zimowe \"Świąteczny zakątek\", które odbędą się w sobotę o godz. 9.30.\n\nPodczas spotkania uczestnicy poznają różne techniki artystyczne i wykonają oryginalne dekoracje świąteczne. W programie znajdą się m.in. papierowe bombki, rustykalne zawieszki, znane wielu osobom z dzieciństwa, a także ozdoby inspirowane naturą. Wykorzystane zostaną leśne skarby, takie jak szyszki, gałązki i orzechy.\n\nOrganizatorzy zapewniają wszystkie niezbędne materiały i narzędzia, a także dobrą zabawę i mnóstwo twórczych inspiracji. Własnoręcznie wykonane dekoracje uczestnicy będą mogli zabrać do domu i ozdobić nimi świąteczne drzewko.\n\n**Termin:** sobota, godz. 9.30\n**Miejsce:** Muzeum Literackie Henryka Sienkiewicza w Poznaniu\n\n**Obowiązują wcześniejsze zapisy**\n\n• telefonicznie: 61 852 89 71,\n• mailowo: rezerwacja.muzeumhs@bracz.edu.pl.\n\nTo doskonała okazja do wspólnego, rodzinnego przygotowania się do świąt i stworzenia niepowtarzalnych dekoracji.\n\nBaner\n\nPobierz baner (JPEG, 398,52 kB)"
-        },
-        "en": {
-          "title": "Family Winter Workshops at the Henryk Sienkiewicz Literary Museum...",
-          "description": "How to prepare unique decorations for the Christmas tree? Best of all, by hand! The Henryk Sienkiewicz Literary Museum invites children and their families to winter workshops, “Christmas Corner,” which will take place on Saturday at 9:30 a.m.\n\nDuring the event, participants will learn various artistic techniques and make original Christmas decorations. The program will include paper baubles, rustic ornaments familiar to many from childhood, as well as decorations inspired by nature. Forest treasures such as pine cones, twigs, and nuts will be used.\n\nThe organizers provide all the necessary materials and tools, as well as fun and plenty of creative inspiration. Participants will be able to take their handmade decorations home and use them to decorate their Christmas tree.\n\n**Date:** Saturday"
-        },
-        "uk": {
-          "title": "Родинні зимові майстер-класи в Літературному музеї Генрика...",
-          "description": "Як підготувати особливі прикраси для святкового деревця? Найкраще власноруч! Літературний музей Генрика Сенкевича запрошує дітей разом із родинами на зимові майстер-класи «Святковий куточок», які відбудуться в суботу о 9:30.\n\nПід час зустрічі учасники познайомляться з різними художніми техніками та виготовлять оригінальні святкові прикраси. У програмі будуть, зокрема, паперові ялинкові кульки, рустикальні підвіски, знайомі багатьом із дитинства, а також прикраси, натхненні природою. Використовуватимуться лісові скарби, такі як шишки, гілочки та горіхи.\n\nОрганізатори забезпечують усі необхідні матеріали й інструменти, а також гарний настрій і безліч творчих ідей. Виготовлені власноруч прикраси учасники зможуть забрати додому й прикрасити ними святкове деревце.\n\n**Дата:** субот"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-10T22:53:26.513104+00:00"
     },
     "oprowadzanie-po-muzeum-bi-uterii-moja-2026-12-13T13:00:00+01:00": {
       "title": "Oprowadzanie po Muzeum Biżuterii MoJA",

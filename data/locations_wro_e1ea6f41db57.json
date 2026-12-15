@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:37:35.596428+00:00",
+  "updated_at": "2026-12-15T01:30:15.977241+00:00",
   "places": {
     "aquapark brochów we wrocławiu polna 10": {
       "district": "Stare Miasto",
@@ -3967,6 +3967,24 @@
       "lat": 51.1092091,
       "lng": 17.0403065,
       "updated_at": "2026-12-11T23:21:18.314153+00:00"
+    },
+    "wrocławskie centrum kongresowe (rctb) (wrocław-plac grunwaldzki)": {
+      "name": "Wrocławskie Centrum Kongresowe (RCTB) (Wrocław-Plac Grunwaldzki)",
+      "district": "Śródmieście",
+      "address": "Wrocławskie Centrum Kongresowe (RCTB) (Wrocław-Plac Grunwaldzki)",
+      "normalized": "wrocławskie centrum kongresowe (rctb) (wrocław-plac grunwaldzki)",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-12-15T01:11:10.558723+00:00"
+    },
+    "plac nowy targ wrocław": {
+      "name": "Plac Nowy Targ, Ostrów Tumski, Stare Miasto, Wrocław, województwo dolnośląskie, 50-144, Polska",
+      "district": "Stare Miasto",
+      "address": "Plac Nowy Targ, Ostrów Tumski, Stare Miasto, Wrocław, województwo dolnośląskie, 50-144, Polska",
+      "normalized": "plac nowy targ wrocław",
+      "lat": 51.111171,
+      "lng": 17.0383976,
+      "updated_at": "2026-12-15T01:11:19.829569+00:00"
     }
   }
 }

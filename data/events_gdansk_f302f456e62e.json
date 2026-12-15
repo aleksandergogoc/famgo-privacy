@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:59:59.730653+00:00",
+  "updated_at": "2026-12-15T00:48:37.360551+00:00",
   "events": {
     "niedzielne-bufety-rodzinne-2026-12-20T13:00:00+01:00": {
       "title": "Niedzielne bufety rodzinne",
@@ -741,95 +741,6 @@
       },
       "updated_at": "2026-11-24T18:04:40.867035+00:00"
     },
-    "kartki-wi-teczne-2026-12-14T17:30:00+01:00": {
-      "title": "Kartki świąteczne",
-      "date": "2026-12-14T17:30:00+01:00",
-      "end_date": "2026-12-14T17:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Własnoręcznie przygotowana kartka to miły sposób na przekazanie świątecznych życzeń. Zapraszamy na warsztaty, podczas których stworzymy kartki dla bliskich.\n\nBędziemy dobierać kolory, wymyślać wzory i tworzyć własne kompozycje. Gotowe kartki zabierzecie do domu. Możecie wysłać je rodzinie lub przyjaciołom albo dołączyć do świątecznych prezentów.\n\nWarsztaty są otwarte dla osób w każdym wieku.",
-      "image": "https://image.cloudgdansk.pl/w/950/20261796122417.jpg?v=1796177834",
-      "location": {
-        "name": "GAK. Scena Muzyczna, ul. Nowiny 2b, Gdańsk",
-        "lat": 54.3217194,
-        "lng": 18.6277218
-      },
-      "url": "https://www.gdansk.pl/wydarzenia/kartki-swiateczne,w,43988",
-      "source": "gdansk.pl",
-      "scrapped_url": "https://www.gdansk.pl/wydarzenia/kartki-swiateczne,w,43988",
-      "scrapped_timestamp": "2026-12-02T02:19:15.323877+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Arts",
-        "Seasonal Festival"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Kartki świąteczne",
-          "description": "Własnoręcznie przygotowana kartka to miły sposób na przekazanie świątecznych życzeń. Zapraszamy na warsztaty, podczas których stworzymy kartki dla bliskich.\n\nBędziemy dobierać kolory, wymyślać wzory i tworzyć własne kompozycje. Gotowe kartki zabierzecie do domu. Możecie wysłać je rodzinie lub przyjaciołom albo dołączyć do świątecznych prezentów.\n\nWarsztaty są otwarte dla osób w każdym wieku."
-        },
-        "en": {
-          "title": "Christmas Cards",
-          "description": "A handmade card is a lovely way to share holiday wishes. Join us for a workshop where we’ll create cards for loved ones.\n\nWe’ll choose colors, come up with designs, and create our own compositions. You’ll take your finished cards home. You can send them to family or friends, or add them to your holiday gifts.\n\nThe workshop is open to people of all ages."
-        },
-        "uk": {
-          "title": "Різдвяні листівки",
-          "description": "Власноруч виготовлена листівка — приємний спосіб передати святкові побажання. Запрошуємо на майстер-клас, під час якого створимо листівки для близьких.\n\nМи добиратимемо кольори, вигадуватимемо візерунки та створюватимемо власні композиції. Готові листівки ви заберете додому. Можете надіслати їх рідним або друзям чи додати до святкових подарунків.\n\nМайстер-клас відкритий для людей будь-якого віку."
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-02T02:21:38.769862+00:00"
-    },
-    "pierniki-w-plamie-2026-12-14T17:30:00+01:00": {
-      "title": "Pierniki w Plamie",
-      "date": "2026-12-14T17:30:00+01:00",
-      "end_date": "2026-12-14T17:30:00+01:00",
-      "startTimeKnown": true,
-      "description": "Zapraszamy do Plamy na wspólne dekorowanie świątecznych pierników! Za pomocą lukru i różnych dodatków stworzymy własne wzory i ozdoby. To okazja do rodzinnego spędzenia czasu, wspólnej zabawy i przygotowania słodkich dekoracji na święta.\n\nZe względu na ograniczoną przestrzeń warsztaty odbędą się w dwóch turach:\n\n• Pierwsza tura: godz. 17:30–18:30.\n• Druga tura: godz. 19:00–20:00.\n\nSpotkanie należy do cyklu „Sąsiadówka w blokowisku”.\n\nObowiązują zapisy przez formularz",
-      "image": "https://image.cloudgdansk.pl/w/950/20261796122655.jpg?v=1796177836",
-      "location": {
-        "name": "GAK. Plama, ul. Pilotów 11, Gdańsk",
-        "lat": 54.392322,
-        "lng": 18.591597
-      },
-      "url": "https://www.gdansk.pl/wydarzenia/pierniki-w-plamie,w,43989",
-      "source": "gdansk.pl",
-      "scrapped_url": "https://www.gdansk.pl/wydarzenia/pierniki-w-plamie,w,43989",
-      "scrapped_timestamp": "2026-12-02T02:19:21.659788+00:00",
-      "category": "Workshops",
-      "additional_categories": [
-        "Family Fun"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Pierniki w Plamie",
-          "description": "Zapraszamy do Plamy na wspólne dekorowanie świątecznych pierników! Za pomocą lukru i różnych dodatków stworzymy własne wzory i ozdoby. To okazja do rodzinnego spędzenia czasu, wspólnej zabawy i przygotowania słodkich dekoracji na święta.\n\nZe względu na ograniczoną przestrzeń warsztaty odbędą się w dwóch turach:\n\n• Pierwsza tura: godz. 17:30–18:30.\n• Druga tura: godz. 19:00–20:00.\n\nSpotkanie należy do cyklu „Sąsiadówka w blokowisku”.\n\nObowiązują zapisy przez formularz"
-        },
-        "en": {
-          "title": "Gingerbread at Plama",
-          "description": "Join us at Plama to decorate holiday gingerbread together! Using icing and various toppings, we’ll create our own designs and decorations. It’s a chance to spend time together as a family, have fun and prepare sweet decorations for the holidays.\n\nDue to limited space, the workshops will take place in two sessions:\n\n• First session: 17:30–18:30.\n• Second session: 19:00–20:00.\n\nThe event is part of the “Neighbors’ Gathering in the Apartment Blocks” series.\n\nRegistration is required via the form"
-        },
-        "uk": {
-          "title": "Пряники у «Плямі»",
-          "description": "Запрошуємо до «Плями» разом прикрашати святкові пряники! За допомогою глазурі та різноманітних додатків ми створимо власні візерунки й прикраси. Це чудова нагода провести час із родиною, разом розважитися та підготувати солодкі прикраси до свят.\n\nЧерез обмежений простір майстер-класи відбудуться у дві зміни:\n\n• Перша зміна: 17:30–18:30.\n• Друга зміна: 19:00–20:00.\n\nЗустріч є частиною циклу «Сусідська зустріч у багатоповерхівці».\n\nПотрібна попередня реєстрація через форму"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-02T02:21:38.769876+00:00"
-    },
     "choinkowe-zawieszki-2026-12-16T17:00:00+01:00": {
       "title": "Choinkowe zawieszki",
       "date": "2026-12-16T17:00:00+01:00",
@@ -873,47 +784,6 @@
         "is_free": true
       },
       "updated_at": "2026-12-02T02:21:38.769890+00:00"
-    },
-    "strych-gra-2026-12-14T18:00:00+01:00": {
-      "title": "Strych Gra",
-      "date": "2026-12-14T18:00:00+01:00",
-      "end_date": "2026-12-14T18:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Grasz na instrumencie lub lubisz po prostu śpiewać? Wpadnij do nas na darmowe wspólne śpiewogranie. Spotykamy się na klimatycznym strychu w Domu Sąsiedzkim Jaśkowa 7. Nie potrzebna jest znajomość nut czy zaawansowanych umiejętności, każdy jest mile widziany!",
-      "image": "https://jestemzgdanska.bifrost.lepsze.it/res/168686001/168686048/IMG_6218.png?width=1200",
-      "location": {
-        "name": "Jaśkowa Dolina 7",
-        "district": "Wrzeszcz"
-      },
-      "url": "https://jestemzgdanska.pl/pl/wydarzenia/strych-gra-168686190?dataFiltra=2026-12-04",
-      "source": "jestemzgdanska.pl",
-      "district": "Wrzeszcz",
-      "scrapped_url": "https://jestemzgdanska.pl/pl/wydarzenia/strych-gra-168686190?dataFiltra=2026-12-04",
-      "scrapped_timestamp": "2026-12-04T15:40:28.704131+00:00",
-      "category": "Music & Dance",
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Strych Gra",
-          "description": "Grasz na instrumencie lub lubisz po prostu śpiewać? Wpadnij do nas na darmowe wspólne śpiewogranie. Spotykamy się na klimatycznym strychu w Domu Sąsiedzkim Jaśkowa 7. Nie potrzebna jest znajomość nut czy zaawansowanych umiejętności, każdy jest mile widziany!"
-        },
-        "en": {
-          "title": "Attic Jam",
-          "description": "Do you play an instrument or simply enjoy singing? Drop by for a free group singalong and jam. We meet in the atmospheric attic at Jaśkowa 7 Neighborhood House. You don’t need to know how to read music or have advanced skills—everyone is welcome!"
-        },
-        "uk": {
-          "title": "Горище грає",
-          "description": "Граєш на інструменті або просто любиш співати? Завітай до нас на безкоштовне спільне співання й музикування. Зустрічаємося на атмосферному горищі в Сусідському домі Jaśkowa 7. Знати ноти чи мати просунуті навички не потрібно, раді кожному!"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-04T15:42:59.392030+00:00"
     },
     "fundacja-hospicyjna-na-jarmarku-bo-onarodzeniowym-2026-12-20T16:00:00+01:00": {
       "title": "Fundacja Hospicyjna na Jarmarku Bożonarodzeniowym",
@@ -1356,50 +1226,6 @@
         "is_free": false
       },
       "updated_at": "2026-12-09T21:00:31.194648+00:00"
-    },
-    "wystawa-plakat-w-filmowych-70-lat-dkfu-ak-2026-12-14T19:00:00+01:00": {
-      "title": "Wystawa plakatów filmowych: 70 lat DKFu ŻAK",
-      "date": "2026-12-14T19:00:00+01:00",
-      "end_date": "2026-12-14T19:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Plakat filmowy ma przed sobą całkiem niewdzięczne zadanie. Musi zmieścić w jednym obrazie historię, która trwa czasem dwie godziny, ma kilkunastu bohaterów, kilka wątków i zakończenie, którego lepiej nie zdradzać. Do tego powinien przyciągnąć uwagę, wzbudzić ciekawość i sprawić, że ktoś kupi bilet. Nic dziwnego, że przez lata wykształcił własny zestaw sprawdzonych chwytów: wielkie twarze aktorów, dramatyczne spojrzenia, tajemnicze sylwetki na tle zachodzącego słońca i kompozycje, które obiecują widzowi dokładnie to, czego spodziewa się po konkretnym gatunku. Ale plakat filmowy może być czymś znacznie więcej niż reklamową miniaturą filmu. Może wyciągać z fabuły pojedynczy motyw, bawić się konwencją, puszczać oko do widza albo kompletnie wyprowadzać go w pole. Nie musi pokazywać głównych bohaterów ani najważniejszych scen. Czasem jeden symbol, nieoczywiste skojarzenie czy pozornie niewinny detal potrafią powiedzieć o filmie więcej niż cały zestaw promocyjnych fotosów. W Polsce plakat filmowy doczekał się statusu osobnej dziedziny sztuki. Twórcy Polskiej Szkoły Plakatu udowodnili, że film można interpretować, a nie tylko ilustrować. Zamiast wiernie odtwarzać ekranową rzeczywistość, proponowali autorskie komentarze, metafory i wizualne zagadki. Pokazali, że plakat może być nie tylko zaproszeniem do kina, ale też autonomicznym dziełem, które nie potrzebuje filmu, by bronić się na ścianie.\n\nZ okazji 70-lecia Dyskusyjnego Klubu Filmowego ŻAK zaprosiliśmy dwanaścioro artystek i artystów do stworzenia własnych plakatów inspirowanych kinem. Każda z zaproszonych osób otrzymała wolną rękę i mogła zaproponować własny język wizualny oraz osobistą interpretację wybranego tytułu. Przez cały jubileuszowy rok kolejnym filmowym spotkaniom towarzyszyły nowe prace, powstające w najróżniejszych technikach: od ręcznie malowanych gwaszy, przez fotograficzne kolaże, ilustracje i rysunek węglem, aż po grafikę cyfrową i techniki mieszane. Dwanaście osób, dwanaście różnych wrażliwości i dwanaście autorskich spojrzeń na kino.\n\nAutorzy i autorki prac:\n\n**Milena Krasnopiórko, Paulina Litaniuk (SVP), Anna Lubińska, Adela Madej, Katarzyna Mazur, Alinka Pralinka, Karl Nesser, Kasia Odo, Patrycja Podkościelny, Małgorzata Sawicz aka gosha savage, Wiktor Stribog, Olga Yatsechko**",
-      "image": "https://jestemzgdanska.bifrost.lepsze.it/res/168850899/168850969/zak_dkf_plakat_wystawa.jpg?width=1200",
-      "location": {
-        "name": "Grunwaldzka 197",
-        "district": "Wrzeszcz"
-      },
-      "url": "https://jestemzgdanska.pl/pl/wydarzenia/wystawa-plakatow-filmowych:-70-lat-dkfu-zak-168850983?dataFiltra=2026-12-10",
-      "source": "jestemzgdanska.pl",
-      "district": "Wrzeszcz",
-      "scrapped_url": "https://jestemzgdanska.pl/pl/wydarzenia/wystawa-plakatow-filmowych:-70-lat-dkfu-zak-168850983?dataFiltra=2026-12-10",
-      "scrapped_timestamp": "2026-12-10T22:45:55.088829+00:00",
-      "category": "Arts",
-      "additional_categories": [
-        "Cinema"
-      ],
-      "age_range": {
-        "min": 3,
-        "max": 12
-      },
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Wystawa plakatów filmowych: 70 lat DKFu ŻAK",
-          "description": "Plakat filmowy ma przed sobą całkiem niewdzięczne zadanie. Musi zmieścić w jednym obrazie historię, która trwa czasem dwie godziny, ma kilkunastu bohaterów, kilka wątków i zakończenie, którego lepiej nie zdradzać. Do tego powinien przyciągnąć uwagę, wzbudzić ciekawość i sprawić, że ktoś kupi bilet. Nic dziwnego, że przez lata wykształcił własny zestaw sprawdzonych chwytów: wielkie twarze aktorów, dramatyczne spojrzenia, tajemnicze sylwetki na tle zachodzącego słońca i kompozycje, które obiecują widzowi dokładnie to, czego spodziewa się po konkretnym gatunku. Ale plakat filmowy może być czymś znacznie więcej niż reklamową miniaturą filmu. Może wyciągać z fabuły pojedynczy motyw, bawić się konwencją, puszczać oko do widza albo kompletnie wyprowadzać go w pole. Nie musi pokazywać głównych bohaterów ani najważniejszych scen. Czasem jeden symbol, nieoczywiste skojarzenie czy pozornie niewinny detal potrafią powiedzieć o filmie więcej niż cały zestaw promocyjnych fotosów. W Polsce plakat filmowy doczekał się statusu osobnej dziedziny sztuki. Twórcy Polskiej Szkoły Plakatu udowodnili, że film można interpretować, a nie tylko ilustrować. Zamiast wiernie odtwarzać ekranową rzeczywistość, proponowali autorskie komentarze, metafory i wizualne zagadki. Pokazali, że plakat może być nie tylko zaproszeniem do kina, ale też autonomicznym dziełem, które nie potrzebuje filmu, by bronić się na ścianie.\n\nZ okazji 70-lecia Dyskusyjnego Klubu Filmowego ŻAK zaprosiliśmy dwanaścioro artystek i artystów do stworzenia własnych plakatów inspirowanych kinem. Każda z zaproszonych osób otrzymała wolną rękę i mogła zaproponować własny język wizualny oraz osobistą interpretację wybranego tytułu. Przez cały jubileuszowy rok kolejnym filmowym spotkaniom towarzyszyły nowe prace, powstające w najróżniejszych technikach: od ręcznie malowanych gwaszy, przez fotograficzne kolaże, ilustracje i rysunek węglem, aż po grafikę cyfrową i techniki mieszane. Dwanaście osób, dwanaście różnych wrażliwości i dwanaście autorskich spojrzeń na kino.\n\nAutorzy i autorki prac:\n\n**Milena Krasnopiórko, Paulina Litaniuk (SVP), Anna Lubińska, Adela Madej, Katarzyna Mazur, Alinka Pralinka, Karl Nesser, Kasia Odo, Patrycja Podkościelny, Małgorzata Sawicz aka gosha savage, Wiktor Stribog, Olga Yatsechko**"
-        },
-        "en": {
-          "title": "Film Poster Exhibition: 70 Years of DKF ŻAK",
-          "description": "A film poster has a rather thankless task ahead of it. It has to fit into a single image a story that sometimes lasts two hours, has a dozen or so characters, several plotlines and an ending that’s better not to give away. On top of that, it should attract attention, spark curiosity and make someone buy a ticket. It’s no wonder that over the years it has developed its own set of tried-and-tested tricks: actors’ faces writ large, dramatic gazes, mysterious silhouettes against a sunset and compositions that promise viewers exactly what they expect from a particular genre. But a film poster can be much more than a miniature advertisement for a film. It can draw a single motif out of the plot, play with conventions, wink at the viewer or completely lead them astray. It doesn’t have to show the main characters"
-        },
-        "uk": {
-          "title": "Виставка кіноафіш: 70 років DKF ŻAK",
-          "description": "Перед кіноафішею стоїть доволі невдячне завдання. Вона має вмістити в одному зображенні історію, яка часом триває дві години, має десяток героїв, кілька сюжетних ліній і фінал, який краще не розкривати. До того ж вона має привернути увагу, зацікавити й спонукати когось купити квиток. Не дивно, що з роками сформувався власний набір перевірених прийомів: великі обличчя акторів, драматичні погляди, таємничі силуети на тлі призахідного сонця та композиції, які обіцяють глядачеві саме те, чого він очікує від конкретного жанру. Але кіноафіша може бути чимось значно більшим, ніж рекламною мініатюрою фільму. Вона може вихопити з сюжету окремий мотив, погратися з умовностями, підморгнути глядачеві або геть збити його з пантелику. Вона не мусить показувати головних геро"
-        }
-      },
-      "admission": {
-        "is_free": true
-      },
-      "updated_at": "2026-12-10T22:47:58.579744+00:00"
     },
     "wystawa-plakat-w-filmowych-70-lat-dkfu-ak-2026-12-15T19:00:00+01:00": {
       "title": "Wystawa plakatów filmowych: 70 lat DKFu ŻAK",

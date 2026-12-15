@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:37:37.072442+00:00",
+  "updated_at": "2026-12-15T01:30:18.076333+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10941,6 +10941,24 @@
       "lat": 52.1610494,
       "lng": 21.2132786,
       "updated_at": "2026-12-11T23:15:34.791117+00:00"
+    },
+    "olkuska 7": {
+      "name": "7, Olkuska, Henryków, Wierzbno, Mokotów, Warszawa, województwo mazowieckie, 02-604, Polska",
+      "district": "Mokotów",
+      "address": "7, Olkuska, Henryków, Wierzbno, Mokotów, Warszawa, województwo mazowieckie, 02-604, Polska",
+      "normalized": "olkuska 7",
+      "lat": 52.1989675,
+      "lng": 21.0225793,
+      "updated_at": "2026-12-15T01:03:40.148768+00:00"
+    },
+    "ul. krakowskie przedmieście": {
+      "name": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "district": "Ochota",
+      "address": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "normalized": "ul. krakowskie przedmieście",
+      "lat": 52.2138636,
+      "lng": 21.0037346,
+      "updated_at": "2026-12-15T01:03:51.552672+00:00"
     }
   }
 }

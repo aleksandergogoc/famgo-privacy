@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:42:26.975775+00:00",
+  "updated_at": "2026-12-16T17:44:48.130254+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10968,6 +10968,24 @@
       "lat": 52.2549287,
       "lng": 21.0057387,
       "updated_at": "2026-12-16T02:15:23.719020+00:00"
+    },
+    "kościół ewangelicko-reformowany": {
+      "name": "Kościół Ewangelicko-Reformowany, 74, Aleja „Solidarności”, Muranów, Śródmieście, Warszawa, województwo mazowieckie, 00-145, Polska",
+      "district": "Śródmieście",
+      "address": "Kościół Ewangelicko-Reformowany, 74, Aleja „Solidarności”, Muranów, Śródmieście, Warszawa, województwo mazowieckie, 00-145, Polska",
+      "normalized": "kościół ewangelicko-reformowany",
+      "lat": 52.2440218,
+      "lng": 20.9983076,
+      "updated_at": "2026-12-16T17:14:27.835532+00:00"
+    },
+    "krakowskie przedmieście _ karowa": {
+      "name": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "district": "Ochota",
+      "address": "Biblioteka Narodowa, 213, Aleja Niepodległości, Kolonia Staszica, Filtry, Ochota, Warszawa, województwo mazowieckie, 02-086, Polska",
+      "normalized": "krakowskie przedmieście _ karowa",
+      "lat": 52.2138636,
+      "lng": 21.0037346,
+      "updated_at": "2026-12-16T17:14:52.261749+00:00"
     }
   }
 }

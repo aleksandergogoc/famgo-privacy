@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:53:29.194145+00:00",
+  "updated_at": "2026-12-16T02:42:25.266074+00:00",
   "places": {
     "2progi (poznań)": {
       "district": "Stare Miasto",
@@ -2124,6 +2124,15 @@
       "lat": 52.4030144,
       "lng": 16.9079869,
       "updated_at": "2026-12-10T22:51:46.192580+00:00"
+    },
+    "smardzewska 24": {
+      "name": "Smardzewska, Osiedle Mikołaja Kopernika, Grunwald Południe, Grunwald, Poznań, województwo wielkopolskie, 60-159, Polska",
+      "district": "Grunwald",
+      "address": "Smardzewska, Osiedle Mikołaja Kopernika, Grunwald Południe, Grunwald, Poznań, województwo wielkopolskie, 60-159, Polska",
+      "normalized": "smardzewska 24",
+      "lat": 52.3895154,
+      "lng": 16.859701,
+      "updated_at": "2026-12-16T02:40:12.770186+00:00"
     }
   }
 }

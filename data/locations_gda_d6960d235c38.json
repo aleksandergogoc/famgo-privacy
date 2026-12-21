@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:53:30.871656+00:00",
+  "updated_at": "2026-12-21T15:20:07.302470+00:00",
   "places": {
     "scena teatralna not": {
       "district": "Śródmieście",
@@ -2078,6 +2078,15 @@
       "lat": 54.383434,
       "lng": 18.474832,
       "updated_at": "2026-12-10T22:45:19.391954+00:00"
+    },
+    "bazylika mariacka w gdańsku": {
+      "name": "Bazylika Konkatedralna Wniebowzięcia Najświętszej Maryi Panny, 5, Podkramarska, Zamczysko, Główne Miasto, Śródmieście, Gdańsk, województwo pomorskie, 80-834, Polska",
+      "district": "Śródmieście",
+      "address": "Bazylika Konkatedralna Wniebowzięcia Najświętszej Maryi Panny, 5, Podkramarska, Zamczysko, Główne Miasto, Śródmieście, Gdańsk, województwo pomorskie, 80-834, Polska",
+      "normalized": "bazylika mariacka w gdańsku",
+      "lat": 54.3498079,
+      "lng": 18.6530094,
+      "updated_at": "2026-12-21T15:13:35.693781+00:00"
     }
   }
 }

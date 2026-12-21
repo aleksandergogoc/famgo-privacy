@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:44:48.130254+00:00",
+  "updated_at": "2026-12-21T15:20:10.145645+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -10986,6 +10986,33 @@
       "lat": 52.2138636,
       "lng": 21.0037346,
       "updated_at": "2026-12-16T17:14:52.261749+00:00"
+    },
+    "capitol - scena duża": {
+      "name": "Ulica Marszałkowska, 45/49, Marszałkowska, Krucza, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-648, Polska",
+      "district": "Śródmieście",
+      "address": "Ulica Marszałkowska, 45/49, Marszałkowska, Krucza, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-648, Polska",
+      "normalized": "capitol - scena duża",
+      "lat": 52.2206236,
+      "lng": 21.0172444,
+      "updated_at": "2026-12-21T14:50:55.291454+00:00"
+    },
+    "ul. ukryty raj 1": {
+      "name": "U3, Żwirki i Wigury, Nowy Służewiec, Okęcie, Włochy, Warszawa, województwo mazowieckie, 00-906, Polska",
+      "district": "Włochy",
+      "address": "U3, Żwirki i Wigury, Nowy Służewiec, Okęcie, Włochy, Warszawa, województwo mazowieckie, 00-906, Polska",
+      "normalized": "ul. ukryty raj 1",
+      "lat": 52.1749114,
+      "lng": 20.9706356,
+      "updated_at": "2026-12-21T14:51:21.420756+00:00"
+    },
+    "dom sztuki na ursynowie": {
+      "name": "Dom Sztuki, 14, Wiolinowa, Wysoki Ursynów, Ursynów Północny, Ursynów, Warszawa, województwo mazowieckie, 02-785, Polska",
+      "district": "Ursynów",
+      "address": "Dom Sztuki, 14, Wiolinowa, Wysoki Ursynów, Ursynów Północny, Ursynów, Warszawa, województwo mazowieckie, 02-785, Polska",
+      "normalized": "dom sztuki na ursynowie",
+      "lat": 52.1614066,
+      "lng": 21.0268164,
+      "updated_at": "2026-12-21T14:51:45.563099+00:00"
     }
   }
 }

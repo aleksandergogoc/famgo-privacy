@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:27:05.395325+00:00",
+  "updated_at": "2026-12-23T14:20:50.014857+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5926,6 +5926,24 @@
       "lat": 50.0778968,
       "lng": 20.0020612,
       "updated_at": "2026-12-17T12:44:06.731667+00:00"
+    },
+    "szpitalna 8": {
+      "name": "8, Szpitalna, Stare Miasto, Kraków, województwo małopolskie, 31-024, Polska",
+      "district": "Stare Miasto",
+      "address": "8, Szpitalna, Stare Miasto, Kraków, województwo małopolskie, 31-024, Polska",
+      "normalized": "szpitalna 8",
+      "lat": 50.062164,
+      "lng": 19.9406416,
+      "updated_at": "2026-12-23T13:32:36.497971+00:00"
+    },
+    "salwator krakow": {
+      "name": "Salwator, Zwierzyniec, Kraków, województwo małopolskie, 30-201, Polska",
+      "district": "Zwierzyniec",
+      "address": "Salwator, Zwierzyniec, Kraków, województwo małopolskie, 30-201, Polska",
+      "normalized": "salwator krakow",
+      "lat": 50.05284,
+      "lng": 19.9129654,
+      "updated_at": "2026-12-23T13:32:48.093951+00:00"
     }
   }
 }

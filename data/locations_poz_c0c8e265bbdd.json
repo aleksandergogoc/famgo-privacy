@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:10:49.788455+00:00",
+  "updated_at": "2026-12-23T14:20:44.771878+00:00",
   "places": {
     "2progi (poznań)": {
       "district": "Stare Miasto",
@@ -2151,6 +2151,15 @@
       "lat": 52.3875316,
       "lng": 16.9850564,
       "updated_at": "2026-12-18T13:07:59.718992+00:00"
+    },
+    "stary rynek": {
+      "name": "Stary Rynek, Garbary, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-772, Polska",
+      "district": "Stare Miasto",
+      "address": "Stary Rynek, Garbary, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-772, Polska",
+      "normalized": "stary rynek",
+      "lat": 52.4082892,
+      "lng": 16.933598,
+      "updated_at": "2026-12-23T14:17:46.966358+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:20:10.145645+00:00",
+  "updated_at": "2026-12-23T14:20:48.465785+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -11013,6 +11013,24 @@
       "lat": 52.1614066,
       "lng": 21.0268164,
       "updated_at": "2026-12-21T14:51:45.563099+00:00"
+    },
+    "dkp-pałacyk konopackiego sala widowiskowa - 1": {
+      "name": "Pałacyk Konopackiego, 11/13, Strzelecka, Nowa Praga, Praga-Północ, Warszawa, województwo mazowieckie, 03-433, Polska",
+      "district": "Praga-Północ",
+      "address": "Pałacyk Konopackiego, 11/13, Strzelecka, Nowa Praga, Praga-Północ, Warszawa, województwo mazowieckie, 03-433, Polska",
+      "normalized": "dkp-pałacyk konopackiego sala widowiskowa - 1",
+      "lat": 52.2614898,
+      "lng": 21.0395614,
+      "updated_at": "2026-12-23T13:42:43.217823+00:00"
+    },
+    "sala widowiskowa radosna": {
+      "name": "11, Radosna, Wilanów Wysoki, Wilanów, Warszawa, województwo mazowieckie, 02-956, Polska",
+      "district": "Wilanów",
+      "address": "11, Radosna, Wilanów Wysoki, Wilanów, Warszawa, województwo mazowieckie, 02-956, Polska",
+      "normalized": "sala widowiskowa radosna",
+      "lat": 52.1735638,
+      "lng": 21.0678324,
+      "updated_at": "2026-12-23T13:42:54.091586+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:34:19.661806+00:00",
+  "updated_at": "2026-12-23T14:20:47.067797+00:00",
   "places": {
     "\"bibuła\" – tajna drukarnia józefa i marii piłsudskich (łódź": {
       "district": "Bałuty",
@@ -1260,6 +1260,24 @@
       "lat": 51.7639028,
       "lng": 19.5368495,
       "updated_at": "2026-12-20T12:20:11.305957+00:00"
+    },
+    "andrzeja sacharowa 18": {
+      "name": "18, Andrzeja Sacharowa, Widzew Wschód, Widzew-Wschód, Widzew Wschód, Łódź-Widzew, Łódź, województwo łódzkie, 92-525, Polska",
+      "district": "Widzew",
+      "address": "18, Andrzeja Sacharowa, Widzew Wschód, Widzew-Wschód, Widzew Wschód, Łódź-Widzew, Łódź, województwo łódzkie, 92-525, Polska",
+      "normalized": "andrzeja sacharowa 18",
+      "lat": 51.7587735,
+      "lng": 19.5381862,
+      "updated_at": "2026-12-23T14:03:04.501108+00:00"
+    },
+    "targowa 1_3": {
+      "name": "EC1 Łódź, 1/3, Targowa, Fabryczna, Stary Widzew, Łódź-Śródmieście, Łódź-Widzew, Łódź, województwo łódzkie, 90-022, Polska",
+      "district": "Widzew",
+      "address": "EC1 Łódź, 1/3, Targowa, Fabryczna, Stary Widzew, Łódź-Śródmieście, Łódź-Widzew, Łódź, województwo łódzkie, 90-022, Polska",
+      "normalized": "targowa 1_3",
+      "lat": 51.7674784,
+      "lng": 19.4686027,
+      "updated_at": "2026-12-23T14:03:34.673474+00:00"
     }
   }
 }

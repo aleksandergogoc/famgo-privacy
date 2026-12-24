@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:14:24.461345+00:00",
+  "updated_at": "2026-12-24T13:24:19.920850+00:00",
   "events": {
     "spotkania-dla-dzieci-na-targ-u-pomi-amori-2027-05-23T10:00:00+02:00": {
       "title": "Spotkania dla dzieci na TARG.u / Pomi Amori",
@@ -1260,50 +1260,6 @@
         "is_free": false
       },
       "updated_at": "2026-11-23T18:40:41.087113+00:00"
-    },
-    "teatr-piasku-wi-teczny-koncert-kol-d-2026-12-23T19:00:00+01:00": {
-      "title": "Teatr Piasku – Świąteczny Koncert Kolęd",
-      "date": "2026-12-23T19:00:00+01:00",
-      "end_date": "2026-12-23T19:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Bożonarodzeniowa historia malowana piaskiem w połączeniu z grą na harfie i śpiewem kolęd. Teatr Piasku Tetiany Galitsyny przedstawia artystyczne widowisko sztuk wizualnych, połączone z magicznym wykonaniem kolęd na harfie oraz innych instrumentach muzycznych i śpiewaniem kolęd!\nZapraszamy na \"Świąteczny Koncert Kolęd\"! Przeżyj razem z nami wyjątkową malowaną piaskiem historię Bożego Narodzenia. Zobacz na żywo w swoim mieście świąteczne przedstawienie pełne ciepła i emocji!",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/a8ff1352-7643-46aa-a345-5aedf3de2302/1119cee0-58f4-4163-9e38-45f39240a53f.jpg",
-      "location": {
-        "name": "Collegium Da Vinci - Aula Artis, ul. gen. Tadeusza Kutrzeby 10, 61-719 Poznań",
-        "district": "Stare Miasto"
-      },
-      "url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/teatr-piasku-swiateczny-koncert-koled-a8ff1352-7643-46aa-a345-5aedf3de2302",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/poznan/rozrywka/wydarzenie/teatr-piasku-swiateczny-koncert-koled-a8ff1352-7643-46aa-a345-5aedf3de2302",
-      "scrapped_timestamp": "2026-11-23T18:40:25.995491+00:00",
-      "category": "Theater",
-      "additional_categories": [
-        "Arts",
-        "Music & Dance"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Teatr Piasku – Świąteczny Koncert Kolęd",
-          "description": "Bożonarodzeniowa historia malowana piaskiem w połączeniu z grą na harfie i śpiewem kolęd. Teatr Piasku Tetiany Galitsyny przedstawia artystyczne widowisko sztuk wizualnych, połączone z magicznym wykonaniem kolęd na harfie oraz innych instrumentach muzycznych i śpiewaniem kolęd!\nZapraszamy na \"Świąteczny Koncert Kolęd\"! Przeżyj razem z nami wyjątkową malowaną piaskiem historię Bożego Narodzenia. Zobacz na żywo w swoim mieście świąteczne przedstawienie pełne ciepła i emocji!"
-        },
-        "en": {
-          "title": "Sand Theater – Christmas Carol Concert",
-          "description": "A Christmas story painted in sand, combined with harp music and carol singing. Tetiana Galitsyna's Sand Theater presents an artistic visual spectacle, combined with a magical performance of carols on the harp and other musical instruments, along with carol singing!\nWe invite you to the “Christmas Carol Concert”! Experience with us a unique sand-painted story of Christmas. See a festive show full of warmth and emotion live in your city!"
-        },
-        "uk": {
-          "title": "Театр піску – Різдвяний концерт колядок",
-          "description": "Різдвяна історія, намальована піском, у поєднанні з грою на арфі та співом колядок. Театр піску Тетяни Галіциної представляє мистецьке видовище візуальних мистецтв, поєднане з магічним виконанням колядок на арфі та інших музичних інструментах і співом колядок!\nЗапрошуємо на «Різдвяний концерт колядок»! Переживіть разом із нами особливу історію Різдва, намальовану піском. Побачте наживо у своєму місті святкову виставу, сповнену тепла й емоцій!"
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://www.kupbilecik.pl/pl/event/228965/poznan/teatr-piasku-swiateczny-koncert-koled?utm_source=pp&utm_medium=604"
-      },
-      "district": "Stare Miasto",
-      "updated_at": "2026-11-23T18:40:41.087319+00:00"
     },
     "kol-dy-wiata-koncert-tgd-2026-12-26T17:00:00+01:00": {
       "title": "Kolędy Świata – koncert TGD",

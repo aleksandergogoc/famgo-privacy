@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:29:51.287294+00:00",
+  "updated_at": "2026-12-25T14:14:12.717908+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -11040,6 +11040,24 @@
       "lat": 52.1530829,
       "lng": 21.1104411,
       "updated_at": "2026-12-24T13:54:14.699109+00:00"
+    },
+    "krakowskie przedmieście 26_28": {
+      "name": "Pałac Kazimierzowski, 26/28, Krakowskie Przedmieście, Powiśle-Skarpa, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-325, Polska",
+      "district": "Śródmieście",
+      "address": "Pałac Kazimierzowski, 26/28, Krakowskie Przedmieście, Powiśle-Skarpa, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-325, Polska",
+      "normalized": "krakowskie przedmieście 26_28",
+      "lat": 52.2406625,
+      "lng": 21.0202847,
+      "updated_at": "2026-12-25T13:31:47.526327+00:00"
+    },
+    "świętokrzyska _ emilii plater": {
+      "name": "Emilii Plater - Świętokrzyska, Emilii Plater, Żelazna Brama, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-116, Polska",
+      "district": "Śródmieście",
+      "address": "Emilii Plater - Świętokrzyska, Emilii Plater, Żelazna Brama, Śródmieście Północne, Śródmieście, Warszawa, województwo mazowieckie, 00-116, Polska",
+      "normalized": "świętokrzyska _ emilii plater",
+      "lat": 52.2337521,
+      "lng": 21.0027859,
+      "updated_at": "2026-12-25T13:32:03.834940+00:00"
     }
   }
 }

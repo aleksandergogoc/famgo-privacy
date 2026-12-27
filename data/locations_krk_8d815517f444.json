@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:20:50.014857+00:00",
+  "updated_at": "2026-12-27T14:02:43.345660+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5944,6 +5944,15 @@
       "lat": 50.05284,
       "lng": 19.9129654,
       "updated_at": "2026-12-23T13:32:48.093951+00:00"
+    },
+    "kameralna": {
+      "name": "232, Aleja Jana Pawła II, Nowa Huta, Kraków, województwo małopolskie, 31-982, Polska",
+      "district": "Nowa Huta",
+      "address": "232, Aleja Jana Pawła II, Nowa Huta, Kraków, województwo małopolskie, 31-982, Polska",
+      "normalized": "kameralna",
+      "lat": 50.0707937,
+      "lng": 20.0348285,
+      "updated_at": "2026-12-27T13:08:04.724642+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:02:41.412056+00:00",
+  "updated_at": "2026-12-28T16:58:05.349828+00:00",
   "places": {
     "\"baba dżaga\"": {
       "district": "Białołęka",
@@ -11067,6 +11067,24 @@
       "lat": 52.2274112,
       "lng": 21.0078118,
       "updated_at": "2026-12-27T13:21:52.604709+00:00"
+    },
+    "metro trocka": {
+      "name": "Metro Trocka, Unicka, Targówek Mieszkaniowy, Targówek, Warszawa, województwo mazowieckie, 03-563, Polska",
+      "district": "Targówek",
+      "address": "Metro Trocka, Unicka, Targówek Mieszkaniowy, Targówek, Warszawa, województwo mazowieckie, 03-563, Polska",
+      "normalized": "metro trocka",
+      "lat": 52.2757538,
+      "lng": 21.0561899,
+      "updated_at": "2026-12-28T16:12:35.610806+00:00"
+    },
+    "ulica odolańska 11": {
+      "name": "Mokotów, Warszawa, województwo mazowieckie, Polska",
+      "district": "Mokotów",
+      "address": "Mokotów, Warszawa, województwo mazowieckie, Polska",
+      "normalized": "ulica odolańska 11",
+      "lat": 52.1936725,
+      "lng": 21.0444282,
+      "updated_at": "2026-12-28T16:13:52.754231+00:00"
     }
   }
 }

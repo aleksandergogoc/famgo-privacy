@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:02:43.345660+00:00",
+  "updated_at": "2026-12-30T14:59:29.150484+00:00",
   "places": {
     "30-376 kraków": {
       "district": "Dębniki",
@@ -5953,6 +5953,15 @@
       "lat": 50.0707937,
       "lng": 20.0348285,
       "updated_at": "2026-12-27T13:08:04.724642+00:00"
+    },
+    "ice kraków sala teatralna": {
+      "name": "Płaszów Niemiecki nazistowski obóz koncentracyjny, Abrahama, Stare Podgórze, Podgórze, Kraków, województwo małopolskie, 30-555, Polska",
+      "district": "Podgórze",
+      "address": "Płaszów Niemiecki nazistowski obóz koncentracyjny, Abrahama, Stare Podgórze, Podgórze, Kraków, województwo małopolskie, 30-555, Polska",
+      "normalized": "ice kraków sala teatralna",
+      "lat": 50.0323915,
+      "lng": 19.9633651,
+      "updated_at": "2026-12-30T13:57:44.465415+00:00"
     }
   }
 }

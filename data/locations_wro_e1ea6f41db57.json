@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:20:08.736522+00:00",
+  "updated_at": "2026-12-30T14:59:26.055502+00:00",
   "places": {
     "aquapark brochów we wrocławiu polna 10": {
       "district": "Stare Miasto",
@@ -4030,6 +4030,51 @@
       "lat": 51.108897,
       "lng": 17.0817737,
       "updated_at": "2026-12-21T15:00:18.789509+00:00"
+    },
+    "uniwersytet przyrodniczy we wrocławiu norwida 25": {
+      "name": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "district": "Śródmieście",
+      "address": "McKinsey & Company Wroclaw Knowledge Center, 23-27, plac Grunwaldzki, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-365, Polska",
+      "normalized": "uniwersytet przyrodniczy we wrocławiu norwida 25",
+      "lat": 51.112118,
+      "lng": 17.0639117,
+      "updated_at": "2026-12-30T14:27:37.416805+00:00"
+    },
+    "kino helios magnolia": {
+      "name": "Kino Helios Magnolia",
+      "district": "Krzyki",
+      "address": "Kino Helios Magnolia",
+      "normalized": "kino helios magnolia",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-12-30T14:28:43.173812+00:00"
+    },
+    "aula leopoldina – muzeum uniwersytetu wrocławskiego": {
+      "name": "Muzeum Uniwersytetu Wrocławskiego, 1, Plac Uniwersytecki, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-137, Polska",
+      "district": "Stare Miasto",
+      "address": "Muzeum Uniwersytetu Wrocławskiego, 1, Plac Uniwersytecki, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-137, Polska",
+      "normalized": "aula leopoldina – muzeum uniwersytetu wrocławskiego",
+      "lat": 51.1138648,
+      "lng": 17.0335707,
+      "updated_at": "2026-12-30T14:28:59.326390+00:00"
+    },
+    "uniwersytet przyrodniczy we wrocławiu": {
+      "name": "25, Cypriana Kamila Norwida, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-375, Polska",
+      "district": "Śródmieście",
+      "address": "25, Cypriana Kamila Norwida, Plac Grunwaldzki, Wrocław, województwo dolnośląskie, 50-375, Polska",
+      "normalized": "uniwersytet przyrodniczy we wrocławiu",
+      "lat": 51.1113126,
+      "lng": 17.0639417,
+      "updated_at": "2026-12-30T14:29:17.024799+00:00"
+    },
+    "z miłości": {
+      "name": "Z Miłości, 2, Kazimierza Jagiellończyka, Nadodrze, Wrocław, województwo dolnośląskie, 50-240, Polska",
+      "district": "Śródmieście",
+      "address": "Z Miłości, 2, Kazimierza Jagiellończyka, Nadodrze, Wrocław, województwo dolnośląskie, 50-240, Polska",
+      "normalized": "z miłości",
+      "lat": 51.1211857,
+      "lng": 17.0323937,
+      "updated_at": "2026-12-30T14:29:28.889140+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:20:47.067797+00:00",
+  "updated_at": "2026-12-30T14:59:24.517637+00:00",
   "places": {
     "\"bibuła\" – tajna drukarnia józefa i marii piłsudskich (łódź": {
       "district": "Bałuty",
@@ -1278,6 +1278,15 @@
       "lat": 51.7674784,
       "lng": 19.4686027,
       "updated_at": "2026-12-23T14:03:34.673474+00:00"
+    },
+    "restauracja manuarte": {
+      "name": "Restauracja Manuarte, ul. Drewnowska 58D, 91-002 Łódź",
+      "district": "Bałuty",
+      "address": "Restauracja Manuarte, ul. Drewnowska 58D, 91-002 Łódź",
+      "normalized": "restauracja manuarte",
+      "lat": 0,
+      "lng": 0,
+      "updated_at": "2026-12-30T14:39:10.115838+00:00"
     }
   }
 }

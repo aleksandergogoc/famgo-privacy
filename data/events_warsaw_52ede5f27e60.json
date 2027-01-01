@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:59:42.442359+00:00",
+  "updated_at": "2027-01-01T14:38:07.981811+00:00",
   "events": {
     "pinokio-2027-01-16T10:30:00+01:00": {
       "title": "Pinokio",
@@ -2096,51 +2096,6 @@
       "district": "Śródmieście",
       "updated_at": "2026-11-29T15:40:42.860541+00:00"
     },
-    "sylwester-dla-dzieci-u-s-odziak-w-super-bal-2026-12-31T18:00:00+01:00": {
-      "title": "Sylwester dla dzieci u Słodziaków – Super Bal",
-      "date": "2026-12-31T18:00:00+01:00",
-      "end_date": "2026-12-31T18:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Super Bal dla dzieci w klubie Słodziaki, na bal sylwestrowy.\nRodzice, którzy wybierają się na Bal Sylwestrowy, mogą zabrać dzieci do Słodziaków. Zapraszamy wszystkie dzieci do zabawy w ten jedyny wieczór w roku.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/b1b47329-17fa-4547-b020-effaa9a7e36d/d1804d15-9d44-4180-a0b0-a0c112992ee7.jpg",
-      "location": {
-        "name": "Słodziaki - klub malucha",
-        "district": null
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/dla-dzieci/wydarzenie/sylwester-dla-dzieci-u-slodziakow-super-bal-b1b47329-17fa-4547-b020-effaa9a7e36d",
-      "source": "simplygo.pl",
-      "age_hint": "1-6",
-      "age_range": {
-        "min": 1,
-        "max": 6
-      },
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/dla-dzieci/wydarzenie/sylwester-dla-dzieci-u-slodziakow-super-bal-b1b47329-17fa-4547-b020-effaa9a7e36d",
-      "scrapped_timestamp": "2026-12-02T01:59:13.472033+00:00",
-      "category": "Seasonal Festival",
-      "additional_categories": [
-        "Family Fun",
-        "Music & Dance"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Sylwester dla dzieci u Słodziaków – Super Bal",
-          "description": "Super Bal dla dzieci w klubie Słodziaki, na bal sylwestrowy.\nRodzice, którzy wybierają się na Bal Sylwestrowy, mogą zabrać dzieci do Słodziaków. Zapraszamy wszystkie dzieci do zabawy w ten jedyny wieczór w roku."
-        },
-        "en": {
-          "title": "New Year's Eve for Kids at Słodziaki – Super Party",
-          "description": "Super party for kids at the Słodziaki club, for New Year's Eve.\nParents who are going to the New Year's Eve Ball can bring their children to Słodziaki. We invite all children to come and have fun on this one special evening of the year."
-        },
-        "uk": {
-          "title": "Новорічна вечірка для дітей у «Слодзяках» – Супербал",
-          "description": "Супербал для дітей у клубі «Слодзяки» на новорічну вечірку.\nБатьки, які збираються на Новорічний бал, можуть привести дітей до «Слодзяків». Запрошуємо всіх дітей розважитися цього єдиного вечора року."
-        }
-      },
-      "admission": {
-        "is_free": false
-      },
-      "updated_at": "2026-12-02T01:59:22.007177+00:00"
-    },
     "gra-o-dom-2027-02-20T16:30:00+01:00": {
       "title": "Gra o dom",
       "date": "2027-02-20T16:30:00+01:00",
@@ -2801,49 +2756,6 @@
         "ticket_url": "https://biletyna.pl/event/view/id/727747"
       },
       "updated_at": "2026-12-07T19:17:27.498825+00:00"
-    },
-    "sylwester-w-terminalu-koncert-do-piewu-i-ta-ca-2026-12-31T18:00:00+01:00": {
-      "title": "Sylwester w Terminalu – koncert do śpiewu i tańca",
-      "date": "2026-12-31T18:00:00+01:00",
-      "end_date": "2026-12-31T18:00:00+01:00",
-      "startTimeKnown": true,
-      "description": "Sylwester w Terminalu to koncert do śpiewu i tańca w Terminalu Kultury Gocław w Warszawie, na którym pożegnamy stary rok w rytmie największych przebojów i przywitamy nowy w dobrym nastroju.\n\nNa scenie zabrzmią polskie i zagraniczne przeboje, ponadczasowe piosenki i taneczne rytmy, które łączą pokolenia. Nie zabraknie utworów, które wszyscy znamy, nucimy pod nosem i przy których trudno usiedzieć w miejscu.\n\nNie trzeba znać wszystkich słów. Przygotowane zostaną wyświetlane teksty piosenek, żeby każdy mógł dołączyć do wspólnego śpiewania. Będzie też przestrzeń do tańca.\n\nO muzyczne emocje zadbają artyści, którzy poprowadzą publiczność przez różne style i muzyczne dekady. W przerwie koncertu zaprosimy wszystkich na wspólny noworoczny toast.\n\nCzas trwania: około 2 godzin, z przerwą na toast.\nWydarzenie dla osób w każdym wieku.",
-      "image": "https://simplygo-thumbnails.s3.amazonaws.com/activities/d125e919-1673-48cb-b2a2-9edeb7cc2f05/5191c571-6204-436b-8f8e-a91a0e9da1dc.jpg",
-      "location": {
-        "name": "Terminal Kultury Gocław, ul. Jana Nowaka-Jeziorańskiego 24, 03-982 Warszawa",
-        "district": "Praga-Południe"
-      },
-      "url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/sylwester-w-terminalu-koncert-do-spiewu-i-tanca-d125e919-1673-48cb-b2a2-9edeb7cc2f05",
-      "source": "simplygo.pl",
-      "age_hint": null,
-      "age_range": null,
-      "scrapped_url": "https://simplygo.pl/wydarzenia/warszawa/rozrywka/wydarzenie/sylwester-w-terminalu-koncert-do-spiewu-i-tanca-d125e919-1673-48cb-b2a2-9edeb7cc2f05",
-      "scrapped_timestamp": "2026-12-07T19:16:34.420516+00:00",
-      "category": "Music & Dance",
-      "additional_categories": [
-        "Seasonal Festival"
-      ],
-      "location_type": "indoor",
-      "translations": {
-        "pl": {
-          "title": "Sylwester w Terminalu – koncert do śpiewu i tańca",
-          "description": "Sylwester w Terminalu to koncert do śpiewu i tańca w Terminalu Kultury Gocław w Warszawie, na którym pożegnamy stary rok w rytmie największych przebojów i przywitamy nowy w dobrym nastroju.\n\nNa scenie zabrzmią polskie i zagraniczne przeboje, ponadczasowe piosenki i taneczne rytmy, które łączą pokolenia. Nie zabraknie utworów, które wszyscy znamy, nucimy pod nosem i przy których trudno usiedzieć w miejscu.\n\nNie trzeba znać wszystkich słów. Przygotowane zostaną wyświetlane teksty piosenek, żeby każdy mógł dołączyć do wspólnego śpiewania. Będzie też przestrzeń do tańca.\n\nO muzyczne emocje zadbają artyści, którzy poprowadzą publiczność przez różne style i muzyczne dekady. W przerwie koncertu zaprosimy wszystkich na wspólny noworoczny toast.\n\nCzas trwania: około 2 godzin, z przerwą na toast.\nWydarzenie dla osób w każdym wieku."
-        },
-        "en": {
-          "title": "New Year's Eve at the Terminal – a concert for singing and dancing",
-          "description": "New Year's Eve at the Terminal is a concert for singing and dancing at Terminal Kultury Gocław in Warsaw, where we'll bid farewell to the old year to the rhythm of the greatest hits and welcome the new year in a cheerful mood.\n\nPolish and international hits, timeless songs and dance rhythms that bring generations together will ring out on stage. There will be plenty of songs we all know, hum under our breath and can't help moving to.\n\nYou don't need to know all the words. Lyrics will be displayed so everyone can join in the sing-along. There will also be space to dance.\n\nThe artists will take care of the musical excitement, guiding the audience through different styles and musical decades. During the concert break, we'll invite everyone to raise a New Year's toast together.\n\nDuration: approximately 2 hours, with a break for a toast.\nYou"
-        },
-        "uk": {
-          "title": "Новорічна ніч у Терміналі – концерт для співу й танців",
-          "description": "Новорічна ніч у Терміналі — це концерт для співу й танців у Терміналі культури Гоцлав у Варшаві, де ми попрощаємося зі старим роком під ритми найбільших хітів і зустрінемо новий у гарному настрої.\n\nНа сцені прозвучать польські та закордонні хіти, позачасові пісні й танцювальні ритми, що об’єднують покоління. Не бракуватиме композицій, які ми всі знаємо, наспівуємо собі під ніс і під які важко всидіти на місці.\n\nНе обов’язково знати всі слова. Будуть підготовлені тексти пісень, які транслюватимуться на екрані, щоб кожен міг долучитися до спільного співу. Також буде простір для танців.\n\nПро музичні емоції подбають артисти, які проведуть глядачів крізь різні стилі й музичні десятиліття. Під час перерви в концерті запросимо всіх на спільний новорічний тост.\n\nТривалість: близько 2 годин, із перервою на тост.\nВи"
-        }
-      },
-      "admission": {
-        "is_free": false,
-        "ticket_url": "https://biletyna.pl/event/view/id/719739"
-      },
-      "district": "Praga-Południe",
-      "updated_at": "2026-12-07T19:17:27.498947+00:00"
     },
     "tgd-kol-dy-wiata-koncert-kol-dowy-2027-01-02T16:00:00+01:00": {
       "title": "TGD Kolędy Świata – koncert kolędowy",
